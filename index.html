@@ -266,6 +266,7 @@
     .project-card[data-glow="gold"]::after   { background: radial-gradient(ellipse 80% 50% at 50% 100%, rgba(245,197,24,.08) 0%, transparent 70%); }
     .project-card[data-glow="blue"]::after   { background: radial-gradient(ellipse 80% 50% at 50% 100%, rgba(74,158,255,.08)  0%, transparent 70%); }
     .project-card[data-glow="cyan"]::after   { background: radial-gradient(ellipse 80% 50% at 50% 100%, rgba(232,24,46,.08)   0%, transparent 70%); }
+    .project-card[data-glow="green"]::after  { background: radial-gradient(ellipse 80% 50% at 50% 100%, rgba(16,185,129,.08) 0%, transparent 70%); }
     .project-card[data-glow="orange"]::after { background: radial-gradient(ellipse 80% 50% at 50% 100%, rgba(255,107,53,.08)  0%, transparent 70%); }
     .project-card:hover::after { opacity: 1; }
 
@@ -309,12 +310,15 @@
     .project-card[data-glow="gold"]:hover   .card-arrow { color: #F5C518; }
     .project-card[data-glow="blue"]:hover   .card-arrow { color: #4A9EFF; }
     .project-card[data-glow="cyan"]:hover   .card-arrow { color: #E8182E; }
+    .project-card[data-glow="green"]:hover  .card-arrow { color: #10B981; }
     .project-card[data-glow="orange"]:hover .card-arrow { color: #FF6B35; }
 
     .bg-kakao  { background: linear-gradient(135deg,#0A0A0F,#18150A); position:relative; }
     .bg-remote { background: linear-gradient(135deg,#08080F,#080D18); position:relative; }
     .bg-plana  { background: linear-gradient(135deg,#050C12,#07101A); position:relative; }
     .bg-pick   { background: linear-gradient(135deg,#0D0806,#180D08); position:relative; }
+    .bg-roai   { background: linear-gradient(135deg,#050F0C,#08180F); position:relative; }
+    .bg-roai::after   { content:''; position:absolute; inset:0; background:radial-gradient(ellipse 70% 80% at 90% 100%,rgba(16,185,129,.15)  0%,transparent 65%); }
     .bg-kakao::after  { content:''; position:absolute; inset:0; background:radial-gradient(ellipse 70% 80% at 90% 100%,rgba(245,197,24,.15) 0%,transparent 65%); }
     .bg-remote::after { content:''; position:absolute; inset:0; background:radial-gradient(ellipse 70% 80% at 90% 100%,rgba(74,158,255,.12)  0%,transparent 65%); }
     .bg-plana::after  { content:''; position:absolute; inset:0; background:radial-gradient(ellipse 70% 80% at 90% 100%,rgba(232,24,46,.12)   0%,transparent 65%); }
@@ -491,21 +495,21 @@
     <div class="projects-grid">
 
       <!-- 01 Kakao -->
-      <a href="/case-study-kakao" class="project-card reveal" data-glow="gold">
+      <a href="/case-study-roai" class="project-card reveal" data-glow="green">
         <div class="card-img">
-          <div class="card-img-inner bg-kakao"><img src="./thumb-kakao.jpg" alt="AV Adoption Growth" /><span class="card-ghost">AV</span></div>
+          <div class="card-img-inner bg-roai"><img src="./thumb-autospot.jpg" alt="AutoSpot Factory Builder" /><span class="card-ghost">3D</span></div>
           <div class="card-badges">
-            <span class="badge">PM Growth Study</span>
+            <span class="badge">Product Manager</span>
             <span class="badge badge-year">2026</span>
           </div>
         </div>
         <div class="card-body">
-          <div class="card-accent-line" style="background:#F5C518;"></div>
-          <div class="card-co" data-i18n="p1.co">KakaoMobility · 역기획</div>
-          <h3 class="card-title">AV Adoption Growth Case</h3>
-          <p class="card-q" data-i18n="p1.q">Q. 어떻게 해야 자율주행 차량의 재이용률 / 서비스구독률을 높일 수 있을까?</p>
+          <div class="card-accent-line" style="background:#10B981;"></div>
+          <div class="card-co" data-i18n="p6.co">AutoSpot · Product Manager · 🔒 Private</div>
+          <h3 class="card-title">Factory Builder Panel 3D UX Overhaul</h3>
+          <p class="card-q" data-i18n="p6.q">Factory Builder 3D 패널 UX를 개편해 툴 등록 시간을 55% 줄이다</p>
           <div class="card-footer">
-            <span class="card-metrics">Ride Completion 96% · CS −35%</span>
+            <span class="card-metrics">Tool Registration Time −55%</span>
             <span class="card-arrow"><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
           </div>
         </div>
@@ -701,6 +705,8 @@
       'section.work':  'Selected Projects',
       'p1.co': 'KakaoMobility · 역기획',
       'p1.q':  'Q. 어떻게 해야 자율주행 차량의 재이용률 / 서비스구독률을 높일 수 있을까?',
+      'p6.co': 'AutoSpot · Product Manager · 🔒 Private',
+      'p6.q':  'Factory Builder 3D 패널 UX를 개편해 툴 등록 시간을 55% 줄이다',
       'p2.badge': 'UX Research · 논문',
       'p2.co': 'Intermedia Lab · 발표논문',
       'p2.q':  '초보 운전자를 보조하는 음성 AI 서비스 설계',
@@ -736,6 +742,8 @@
       'section.work':  'Selected Projects',
       'p1.co': 'KakaoMobility · Reverse Engineering',
       'p1.q':  'Q. How can we increase AV re-usage rate and service subscription rate?',
+      'p6.co': 'AutoSpot · Product Manager · 🔒 Private',
+      'p6.q':  'Overhauled the Factory Builder 3D panel UX to cut tool registration time by 55%',
       'p2.badge': 'UX Research · Publication',
       'p2.co': 'Intermedia Lab · Published Paper',
       'p2.q':  'Designing a Voice AI service to assist novice drivers',
