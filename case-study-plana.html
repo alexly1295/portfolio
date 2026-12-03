@@ -261,6 +261,13 @@
     /* ctx-label */
     .ctx-label{font-size:10px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--text-3);display:flex;align-items:center;gap:12px;margin:32px 0 16px;}
     .ctx-label::after{content:'';flex:1;height:1px;background:var(--border);}
+    .fig{margin:28px 0;}
+    .fig img{width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--border);cursor:none;}
+    .fig figcaption{font-size:12px;color:var(--text-3);line-height:1.65;margin-top:10px;}
+    .fig figcaption strong{color:var(--text-2);font-weight:500;}
+    #lb{position:fixed;inset:0;z-index:500;background:rgba(6,7,10,.94);display:none;align-items:center;justify-content:center;padding:32px;cursor:none;}
+    #lb.on{display:flex;}
+    #lb img{max-width:96vw;max-height:92vh;object-fit:contain;border-radius:8px;}
   </style>
   <script src="image-protect.js" defer></script>
   <script src="lang-persist.js" defer></script>
@@ -293,19 +300,19 @@
     <div class="cs-hero-bg"></div>
     <img class="cs-hero-img" src="./thumb-plana.jpg" alt="" />
     <div class="cs-hero-num" aria-hidden="true">03</div>
-    <p class="cs-sub">PLANA · UAM Cockpit UX · 2022–2023</p>
-    <div class="cs-eyebrow" data-i18n="hero.eyebrow">Explainable UI · OODA Loop · Autocorrection Strategy</div>
-    <h1 data-i18n="hero.h1">조종사는 정보를 <em>탐색</em>하면 안 된다.<br>정보가 조종사를 <em>찾아와야</em> 한다.</h1>
+    <p class="cs-sub" data-i18n="hero.sub">PLANA · FLYpad · UAM 단일 조종사 Cockpit UX · 2022.06 – 2023.10</p>
+    <div class="cs-eyebrow" data-i18n="hero.eyebrow">UAM 모빌리티 · 반응형 Cockpit UX · VR 비행 시뮬레이션</div>
+    <h1 data-i18n="hero.h1">반응형 UX cockpit 패널로<br><em>비상 상황 후 루트 복귀 시간 약 25% 단축</em></h1>
     <p class="cs-hero-q" data-i18n="hero.q">
-      UAM 단일 조종사 환경에서 시각 클러터로 인한 OODA 루프 병목을 분석하고,
-      비행 맥락 기반 자동 보정 전략(Autocorrection Strategy)을 적용해
-      Safe Mission Completion Rate 95%를 달성한 Flypad UX 설계
+      기존 컨트롤 패드는 드론 조작용이라 조종사의 빠른 비상 대응에 한계가 있었습니다.
+      비상 상태를 HMI가 먼저 알려주는 반응형 패널을 설계했고,
+      VR 비교 테스트에서 정상 루트 복귀 시간이 약 32초에서 24초로 줄었습니다.
     </p>
     <div class="cs-hero-meta">
-      <div><div class="meta-label" data-i18n="meta.role.l">Role</div><div class="meta-val" data-i18n="meta.role.v">UX Research · UX Project Manager</div></div>
-      <div><div class="meta-label">Period</div><div class="meta-val">2022 — 2023</div></div>
-      <div><div class="meta-label" data-i18n="meta.domain.l">Domain</div><div class="meta-val">UAM · eVTOL Cockpit UX</div></div>
-      <div><div class="meta-label" data-i18n="meta.tools.l">Tools</div><div class="meta-val">NASA-TLX · Eye-tracking · A/B Test</div></div>
+      <div><div class="meta-label" data-i18n="meta.role.l">Role</div><div class="meta-val" data-i18n="meta.role.v">UX Designer · 기여도 60%</div></div>
+      <div><div class="meta-label">Period</div><div class="meta-val">2022.06 – 2023.10</div></div>
+      <div><div class="meta-label" data-i18n="meta.team.l">Team</div><div class="meta-val" data-i18n="meta.team.v">Team lead 1 · Exterior 1 · Interior 1 · Avionics 2 · Pilots 2 · UX PM 1</div></div>
+      <div><div class="meta-label" data-i18n="meta.tools.l">Method</div><div class="meta-val" data-i18n="meta.tools.v">뎁스 인터뷰 · 섀도잉 · VR 시뮬레이션</div></div>
     </div>
   </section>
 
@@ -316,95 +323,35 @@
       <div class="cs-num">01</div>
       <h2 class="cs-title" data-i18n="s1.title">배경 <em>·</em> Background</h2>
 
-      <!-- 3-column image grid -->
-      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:36px 0;">
-        <img src="./Plana/bg-01.jpg" alt="UAM cockpit environment 01" style="width:100%;height:auto;border-radius:12px;display:block;object-fit:cover;" />
-        <img src="./Plana/bg-02.jpg" alt="UAM cockpit environment 02" style="width:100%;height:auto;border-radius:12px;display:block;object-fit:cover;" />
-        <img src="./Plana/bg-03.jpg" alt="UAM cockpit environment 03" style="width:100%;height:auto;border-radius:12px;display:block;object-fit:cover;" />
+      <p class="cs-p" data-i18n="s1.lead"><strong>비상 시 매뉴얼을 찾아 읽느라 안전 루트 복귀가 늦어지고 있었습니다.</strong></p>
+
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:28px 0;">
+        <img src="./Plana/bg-01.jpg" alt="민항기 조종석" style="width:100%;height:auto;border-radius:12px;display:block;object-fit:cover;" />
+        <img src="./Plana/bg-02.jpg" alt="헬리콥터 조종석" style="width:100%;height:auto;border-radius:12px;display:block;object-fit:cover;" />
+        <img src="./Plana/bg-03.jpg" alt="조종석 리서치 보드" style="width:100%;height:auto;border-radius:12px;display:block;object-fit:cover;" />
       </div>
 
-      <!-- UAM/UAS Environment bullets -->
-      <div class="ctx-label" style="margin-top:0;">UAM/UAS Environment</div>
-      <ul style="list-style:none;display:flex;flex-direction:column;gap:12px;margin-bottom:36px;">
-        <li style="display:flex;gap:10px;font-size:14px;line-height:1.75;color:var(--text-2);">
-          <span style="color:var(--accent);flex-shrink:0;margin-top:2px;">●</span>
-          <span data-i18n="s1.b1">저고도·도심 비행, 복잡한 교통 밀도, 기상·풍향 변화를 <strong style="color:var(--accent);">동시에 고려</strong>해야 하는 UAM/UAS 운용 환경</span>
-        </li>
-        <li style="display:flex;gap:10px;font-size:14px;line-height:1.75;color:var(--text-2);">
-          <span style="color:var(--accent);flex-shrink:0;margin-top:2px;">●</span>
-          <span data-i18n="s1.b2">단일 조종사(eVTOL, UAM)에게 <strong style="color:var(--accent);">상황 인식(SA) 유지와 다중 태스크 관리</strong>가 가장 큰 운영 리스크로 지목</span>
-        </li>
-        <li style="display:flex;gap:10px;font-size:14px;line-height:1.75;color:var(--text-2);">
-          <span style="color:var(--accent);flex-shrink:0;margin-top:2px;">●</span>
-          <span data-i18n="s1.b3">기존 cockpit 디스플레이는 항법·자세·교통·기상·경고 등 다양한 정보를 한 화면에 나열 → <strong style="color:var(--accent);">시각적 클러터(clutter) 및 판단 지연 유발</strong></span>
-        </li>
-        <li style="display:flex;gap:10px;font-size:14px;line-height:1.75;color:var(--text-2);">
-          <span style="color:var(--accent);flex-shrink:0;margin-top:2px;">●</span>
-          <span data-i18n="s1.b4">단순 정보 나열 UI를 넘어서, <strong style="color:var(--accent);">OODA 루프 전체를 지원</strong>하며 인지부하를 관리하는 cockpit UX 설계 필요</span>
-        </li>
-      </ul>
+      <div class="strategies">
+        <div class="strat-card">
+          <div class="strat-num" data-i18n="s1.c1.num">비즈니스 모델</div>
+          <div class="strat-name" data-i18n="s1.c1.name">UAM 기체 제작사</div>
+          <div class="strat-desc" data-i18n="s1.c1.desc">단일 조종사 기체라 HMI가 &lsquo;가상의 크루&rsquo; 역할을 해야 합니다. 비행 완료율이 떨어지면 기체 판매율과 가동률도 떨어지기 때문에, <strong>사용성과 인터랙션이 개선된 조종 환경을 가진 기체</strong>가 시장성이 높습니다.</div>
+        </div>
+        <div class="strat-card">
+          <div class="strat-num" data-i18n="s1.c2.num">현재 상태</div>
+          <div class="strat-name" data-i18n="s1.c2.name">기존 SaaS는 드론 조작용</div>
+          <div class="strat-desc" data-i18n="s1.c2.desc">장애가 나면 아이패드나 책을 보고 대응했습니다. 1:6 실증 비행 드론 컨트롤 UI를 기준선으로, 현재 운용되는 회전익(헬리콥터)과 고정익(민항기) 조종 환경을 참고해 개선했습니다.</div>
+        </div>
+        <div class="strat-card">
+          <div class="strat-num" data-i18n="s1.c3.num">비즈니스 리스크</div>
+          <div class="strat-name" data-i18n="s1.c3.name">미션 실패 → 기체·인명 손실</div>
+          <div class="strat-desc" data-i18n="s1.c3.desc">브랜드 신뢰 하락, 조종사 인명 피해로 이어지며 UAM 서비스 확장의 구조적 병목이 됩니다.</div>
+        </div>
+      </div>
 
-      <!-- 현재 리스크 -->
-      <div class="ctx-label" data-i18n="ctx.risk">현재 리스크</div>
-      <ul style="list-style:none;display:flex;flex-direction:column;gap:12px;margin-bottom:36px;">
-        <li style="display:flex;gap:10px;font-size:14px;line-height:1.75;color:var(--text-2);">
-          <span style="color:var(--accent);flex-shrink:0;margin-top:2px;">●</span>
-          <span data-i18n="s1.risk1">시각적 클러터가 조종사의 판단 지연을 유발 → <strong style="color:var(--accent);">미션 실패율 증가</strong> → 기체 손실 및 브랜드 신뢰도 추락이라는 거대한 비즈니스 리스크</span>
-        </li>
-      </ul>
-
-      <!-- Callout -->
+      <div class="ctx-label" data-i18n="s1.flow.l">As-is · 비상 시 대응 흐름</div>
       <div class="cs-callout">
-        <p data-i18n="s1.callout">
-          👉 모빌리티 시장에서 새롭게 활동할 UAM 운영 구조에서는 <strong>"HMI가 사실상 가상의 크루 멤버 역할"</strong>을 해야 한다는 요구가 커지고 있다 — 판단을 돕는 시스템 설계 필요
-        </p>
-      </div>
-
-      <!-- UAM Environment Chart -->
-      <div class="chart-heading" data-i18n="s1.env.title">UAM/UAS 환경 복잡도 & 운영 리스크 (1–5점)</div>
-      <div class="env-chart">
-        <div class="env-row" style="margin-bottom:4px;">
-          <div></div>
-          <div>
-            <div class="env-col-label" data-i18n="env.complexity">환경 복잡도</div>
-          </div>
-          <div>
-            <div class="env-col-label" data-i18n="env.risk">운영 리스크</div>
-          </div>
-        </div>
-        <div class="env-row">
-          <div class="env-label" data-i18n="env.f1">저고도 비행</div>
-          <div class="env-bar-wrap"><div class="env-bar-track"><div class="env-bar-fill complexity" style="width:100%"></div></div><div class="env-score">5.0</div></div>
-          <div class="env-bar-wrap"><div class="env-bar-track"><div class="env-bar-fill risk" style="width:90%"></div></div><div class="env-score">4.5</div></div>
-        </div>
-        <div class="env-row">
-          <div class="env-label" data-i18n="env.f2">도시 장애물·복잡한 교통 밀도</div>
-          <div class="env-bar-wrap"><div class="env-bar-track"><div class="env-bar-fill complexity" style="width:100%"></div></div><div class="env-score">5.0</div></div>
-          <div class="env-bar-wrap"><div class="env-bar-track"><div class="env-bar-fill risk" style="width:100%"></div></div><div class="env-score">5.0</div></div>
-        </div>
-        <div class="env-row">
-          <div class="env-label" data-i18n="env.f3">바람·기상·시정 변화</div>
-          <div class="env-bar-wrap"><div class="env-bar-track"><div class="env-bar-fill complexity" style="width:90%"></div></div><div class="env-score">4.5</div></div>
-          <div class="env-bar-wrap"><div class="env-bar-track"><div class="env-bar-fill risk" style="width:80%"></div></div><div class="env-score">4.0</div></div>
-        </div>
-        <div class="env-row">
-          <div class="env-label" data-i18n="env.f4">공역 제약·경로 재계산 빈도</div>
-          <div class="env-bar-wrap"><div class="env-bar-track"><div class="env-bar-fill complexity" style="width:90%"></div></div><div class="env-score">4.5</div></div>
-          <div class="env-bar-wrap"><div class="env-bar-track"><div class="env-bar-fill risk" style="width:80%"></div></div><div class="env-score">4.0</div></div>
-        </div>
-        <div class="env-row">
-          <div class="env-label" data-i18n="env.f5">단일 조종사 다중 태스크 부담</div>
-          <div class="env-bar-wrap"><div class="env-bar-track"><div class="env-bar-fill complexity" style="width:100%"></div></div><div class="env-score">5.0</div></div>
-          <div class="env-bar-wrap"><div class="env-bar-track"><div class="env-bar-fill risk" style="width:100%"></div></div><div class="env-score">5.0</div></div>
-        </div>
-      </div>
-
-      <div class="cs-callout">
-        <p data-i18n="s1.biz.risk">
-          <strong>비즈니스 리스크:</strong>
-          기존의 시각적 클러터가 조종사의 판단 지연을 유발해 미션 실패율을 높이고,
-          이는 곧 <strong>기체 손실 및 브랜드 신뢰도 추락</strong>이라는 거대한 비즈니스 리스크로 이어진다.
-        </p>
+        <p data-i18n="s1.flow">장애 발생 → 아이패드·책 보고 해결 → 대응 지연 → 관제 합의 루트 이탈 → <strong>위험</strong> → <strong>비행 완료율 감소</strong> → <strong>기체 판매율·가동률 저조</strong></p>
       </div>
     </section>
 
@@ -414,571 +361,264 @@
       <h2 class="cs-title" data-i18n="s2.title">목표 <em>·</em> Goal</h2>
 
       <div class="stat-grid">
-        <div class="stat-cell"><div class="stat-num">95%</div><div class="stat-label" data-i18n="kpi1">Safe Mission Completion Rate<br>목표 (고부하 시나리오)</div></div>
-        <div class="stat-cell"><div class="stat-num">−25%</div><div class="stat-label" data-i18n="kpi2">주요 태스크 완료 시간<br>평균 단축 목표</div></div>
-        <div class="stat-cell"><div class="stat-num">−15pt</div><div class="stat-label" data-i18n="kpi3">NASA-TLX<br>인지부하 감소 목표</div></div>
+        <div class="stat-cell"><div class="stat-num" data-i18n="kpi1.n">약 32초</div><div class="stat-label" data-i18n="kpi1"><strong>Input · 교신 두절</strong><br>비행 루트 복귀 시간 감소<br>기존 패널의 VR 기록 (단축이 목표)</div></div>
+        <div class="stat-cell"><div class="stat-num" data-i18n="kpi2.n">1초</div><div class="stat-label" data-i18n="kpi2"><strong>Input · 동력 고장</strong><br>비상 인지 → 첫 조치 반응 시간<br>헬기 인증 가정(순항), 실측은 2~3초</div></div>
+        <div class="stat-cell"><div class="stat-num">82%</div><div class="stat-label" data-i18n="kpi3"><strong>Output</strong><br>VR 시뮬레이션 비행 완료율 증가<br>비즈니스 성과 목표</div></div>
       </div>
 
-      <div class="two-col">
-        <div class="col-card acc-border">
-          <h4 class="acc" data-i18n="s2.inp">Input (검증 지표)</h4>
-          <ul>
-            <li data-i18n="s2.i1">주요 태스크 완료 시간 <strong style="color:var(--text)">−25%</strong></li>
-            <li data-i18n="s2.i2">첫 시도 성공률 <strong style="color:var(--text)">+20%</strong></li>
-            <li data-i18n="s2.i3">Glance Time <strong style="color:var(--text)">−30%</strong></li>
-            <li data-i18n="s2.i4">NASA-TLX <strong style="color:var(--text)">−15점</strong></li>
-            <li data-i18n="s2.i5">2초 이상 off-road glance <strong style="color:var(--text)">−40%</strong></li>
-          </ul>
-        </div>
-        <div class="col-card acc-border">
-          <h4 class="acc" data-i18n="s2.out">Output (비즈니스 성과)</h4>
-          <ul>
-            <li data-i18n="s2.o1">고부하 구간 Safe Mission Completion Rate <strong style="color:var(--text)">95%+</strong></li>
-            <li data-i18n="s2.o2">복잡 공역·기상 회피 시나리오 조종 오류율 감소</li>
-            <li data-i18n="s2.o3">파일럿 설문 "계기 이해도·시스템 신뢰도" <strong style="color:var(--text)">+20pt</strong></li>
-            <li data-i18n="s2.o4">새로운 Flypad UI 표준 cockpit 채택 근거 확보</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="cs-callout">
-        <p data-i18n="s2.essence">
-          <strong>핵심 목표:</strong>
-          비행 중 특정 구간(계기 비상·경로변경·버드스트라이크 등)에서 시각 정보가 과도하게 쏟아질 때,
-          해당 OODA 단계에 필요한 <strong>핵심 정보만 골라서 먼저 보여주고</strong> 나머지는 뒤로 미뤄
-          의사결정 속도와 정확도를 높이는 것.
-        </p>
-      </div>
+      <p class="cs-p" data-i18n="s2.note" style="font-size:12px;color:var(--text-3);">※ 1초는 프로젝트 측정값이 아니라 일반 항공의 참고 기준입니다. 1:6 드론 UI로 실증한 UAM에 그대로 적용하기에는 한계가 있습니다. 출처: UK CAA Paper 99001 · NLR 연구(AIN, 2014)</p>
     </section>
 
-    <!-- 03 ROOT CAUSE -->
+    <!-- 03 CAUSE -->
     <section class="cs-section" id="s3">
       <div class="cs-num">03</div>
-      <h2 class="cs-title" data-i18n="s3.title">원인 분석 <em>·</em> Data Analysis</h2>
+      <h2 class="cs-title" data-i18n="s3.title">원인 분석 <em>·</em> Cause Analysis</h2>
 
-      <!-- Pilot Insights -->
-      <!-- ── Context · Product (정량) ── -->
-      <div class="ctx-label">Context · Product</div>
-      <div class="chart-heading" data-i18n="s3.quant.title">정량 분석 — 고부하 구간 실제 수행 지표</div>
-      <div class="perf-grid">
-        <div class="perf-cell"><div class="perf-num">34%</div><div class="perf-label" data-i18n="p1">2초+ off-road<br>glance 비율</div></div>
-        <div class="perf-cell"><div class="perf-num">+22%</div><div class="perf-label" data-i18n="p2">판단 지연<br>증가율</div></div>
-        <div class="perf-cell"><div class="perf-num">+15%</div><div class="perf-label" data-i18n="p3">입력 오류<br>증가율</div></div>
-        <div class="perf-cell"><div class="perf-num">+30%</div><div class="perf-label" data-i18n="p4">재시도 횟수<br>증가율</div></div>
-      </div>
+      <p class="cs-p" data-i18n="s3.lead"><strong>왜 대응 시간이 길어질까?</strong> 비상 대응 매체가 상황 반응형이 아니어서 복귀 대응이 늦어졌습니다.</p>
 
-      <!-- 기존 UI 성과 바 차트 -->
-      <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:16px;padding:24px;margin:20px 0;">
-        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;">
-          <div style="font-size:12px;font-weight:600;color:var(--text-2);" data-i18n="bchart.title">기존 UI</div>
-          <div style="display:flex;align-items:center;gap:6px;font-size:11px;color:var(--text-3);"><span style="width:8px;height:8px;border-radius:50%;background:#E8182E;display:inline-block;"></span><span data-i18n="bchart.legend">기존 UI</span></div>
+      <div class="strategies">
+        <div class="strat-card" style="border:1px solid var(--accent);">
+          <div class="strat-num" style="color:var(--accent);" data-i18n="s3.c1.num">원인 1 · 핵심 문제로 정의</div>
+          <div class="strat-name" data-i18n="s3.c1.name">대응 매체가 아날로그식, 반응형이 아님</div>
+          <div class="strat-desc" data-i18n="s3.c1.desc">장애가 나면 과거에는 비행 로그와 책을, 지금은 아이패드에서 방법을 찾아 해결했습니다.<br><br><strong>엔진 고장 시 대응 시간(호버 중):</strong> 허용 0.5–1.2초, 실제 2–3초. 단발 헬기 엔진 고장 사고 151건 중 22건이 조치 지연이었습니다. (EASA 32개국, 2000–2011)</div>
         </div>
-        <!-- Bar chart -->
-        <div style="position:relative;height:180px;margin-bottom:8px;">
-          <div style="position:absolute;left:0;top:0;bottom:24px;display:flex;flex-direction:column;justify-content:space-between;width:36px;text-align:right;padding-right:6px;">
-            <span style="font-size:10px;color:var(--text-3);">100%</span>
-            <span style="font-size:10px;color:var(--text-3);">75%</span>
-            <span style="font-size:10px;color:var(--text-3);">50%</span>
-            <span style="font-size:10px;color:var(--text-3);">25%</span>
-            <span style="font-size:10px;color:var(--text-3);">0%</span>
-          </div>
-          <div style="position:absolute;left:42px;right:0;top:0;bottom:24px;">
-            <!-- grid lines -->
-            <div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;pointer-events:none;">
-              <div style="border-top:1px dashed rgba(255,255,255,.07);width:100%;"></div>
-              <div style="border-top:1px dashed rgba(255,255,255,.07);width:100%;"></div>
-              <div style="border-top:1px dashed rgba(255,255,255,.07);width:100%;"></div>
-              <div style="border-top:1px dashed rgba(255,255,255,.07);width:100%;"></div>
-              <div style="border-top:1px solid rgba(255,255,255,.13);width:100%;"></div>
-            </div>
-            <!-- bars -->
-            <div style="display:flex;align-items:flex-end;height:100%;gap:12px;padding:0 8px;">
-              <div style="flex:1;height:100%;display:flex;align-items:flex-end;">
-                <div style="width:100%;height:80%;background:#E8182E;border-radius:4px 4px 0 0;"></div>
-              </div>
-              <div style="flex:1;height:100%;display:flex;align-items:flex-end;">
-                <div style="width:100%;height:18%;background:#E8182E;border-radius:4px 4px 0 0;"></div>
-              </div>
-              <div style="flex:1;height:100%;display:flex;align-items:flex-end;">
-                <div style="width:100%;height:32%;background:#E8182E;border-radius:4px 4px 0 0;"></div>
-              </div>
-              <div style="flex:1;height:100%;display:flex;align-items:flex-end;">
-                <div style="width:100%;height:65%;background:#E8182E;border-radius:4px 4px 0 0;"></div>
-              </div>
-            </div>
-          </div>
-          <!-- x labels -->
-          <div style="position:absolute;left:42px;right:0;bottom:0;display:flex;gap:12px;padding:0 8px;">
-            <div style="flex:1;text-align:center;font-size:10px;color:var(--text-3);" data-i18n="bchart.x1">미션 성공률</div>
-            <div style="flex:1;text-align:center;font-size:10px;color:var(--text-3);" data-i18n="bchart.x2">오류율</div>
-            <div style="flex:1;text-align:center;font-size:10px;color:var(--text-3);" data-i18n="bchart.x3">Off-road Glance</div>
-            <div style="flex:1;text-align:center;font-size:10px;color:var(--text-3);" data-i18n="bchart.x4">First-pass 성공률</div>
-          </div>
+        <div class="strat-card">
+          <div class="strat-num" data-i18n="s3.c2.num">원인 2</div>
+          <div class="strat-name" data-i18n="s3.c2.name">비상 상황 시 매뉴얼 검색 불가</div>
+          <div class="strat-desc" data-i18n="s3.c2.desc">시간이 한정된 비상 상황에서도 매뉴얼을 일일이 확인하고 검색해야 했습니다.<br><br><strong>비상 체크리스트를 찾는 데 걸린 시간:</strong> 종이 QRH 56.2초 / 68.6초, 디지털 17.2초 / 14초. (Massey Univ. 연구, T-6C 조종사 20명 시뮬레이터)</div>
         </div>
-        <!-- NASA-TLX + 반응시간 -->
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px;">
-          <div style="background:var(--bg-card-h);border:1px solid var(--border);border-radius:12px;padding:16px 18px;display:flex;align-items:center;justify-content:space-between;">
-            <div>
-              <div style="font-size:10px;font-weight:700;letter-spacing:.1em;color:var(--text-3);margin-bottom:6px;">NASA-TLX</div>
-              <div style="font-size:18px;font-weight:700;color:var(--text);">58pt <span style="color:var(--text-3);font-weight:400;font-size:14px;">→</span> <span style="color:#E8182E;">42pt</span></div>
-            </div>
-            <div style="background:#7A1020;border-radius:8px;padding:8px 14px;font-size:15px;font-weight:700;color:#E8182E;">–16pt</div>
-          </div>
-          <div style="background:var(--bg-card-h);border:1px solid var(--border);border-radius:12px;padding:16px 18px;display:flex;align-items:center;justify-content:space-between;">
-            <div>
-              <div style="font-size:10px;font-weight:700;letter-spacing:.1em;color:var(--text-3);margin-bottom:6px;" data-i18n="bchart.rt">반응 시간</div>
-              <div style="font-size:18px;font-weight:700;color:var(--text);">3.8s <span style="color:var(--text-3);font-weight:400;font-size:14px;">→</span> <span style="color:#E8182E;">2.9s</span></div>
-            </div>
-            <div style="background:#7A1020;border-radius:8px;padding:8px 14px;font-size:15px;font-weight:700;color:#E8182E;">–0.9s</div>
-          </div>
+        <div class="strat-card">
+          <div class="strat-num" data-i18n="s3.c3.num">원인 3</div>
+          <div class="strat-name" data-i18n="s3.c3.name">관제탑과 의사소통 시 속도 한계</div>
+          <div class="strat-desc" data-i18n="s3.c3.desc">비상 시 관제탑 지시를 받아야 하지만, 위급 상황에서는 소통 후 의사결정을 내리기엔 너무 늦을 때가 많습니다.<br><br><strong>관제 음성 교신 응답:</strong> 4.0–6.5초. 음성 교신 오류율은 4기 17.1% → 12기 22.8%. (NASA AIAA 2023, PPL 12명)</div>
         </div>
-        <!-- NASA-TLX 정의 -->
-        <div style="margin-top:14px;padding:12px 14px;background:rgba(255,255,255,.03);border-radius:8px;border:1px solid var(--border);">
-          <div style="font-size:11px;font-weight:600;color:var(--text-2);margin-bottom:4px;" data-i18n="bchart.def.title">NASA-TLX의 정의:</div>
-          <div style="font-size:12px;color:var(--text-3);line-height:1.75;" data-i18n="bchart.def.body">NASA에서 개발한 조종사가 특정 태스크를 수행할 때 느끼는 인지·정서적 작업부하를 정량화하는 대표 지표입니다.<br>값이 낮을수록 화면이 더 이해하기 쉽고, 결정과 조작에 드는 부담이 적다고 해석할 수 있습니다.</div>
-        </div>
-      </div>
-
-      <!-- 시나리오별 고부하 영향 테이블 -->
-      <div class="chart-heading" data-i18n="s3.scenario.title">시나리오별 고부하 영향</div>
-      <table class="hyp-table">
-        <thead><tr>
-          <th data-i18n="th.s">시나리오</th><th data-i18n="th.m">지표</th><th data-i18n="th.base">기존 UI</th><th data-i18n="th.hi">고부하 시</th><th data-i18n="th.src">근거</th>
-        </tr></thead>
-        <tbody>
-          <tr><td data-i18n="sc1">이착륙</td><td data-i18n="sc1m">Off-road 비율</td><td>12%</td><td class="acc">35%↑</td><td data-i18n="sc1s">Eye-tracking</td></tr>
-          <tr><td data-i18n="sc2">경고 처리</td><td data-i18n="sc2m">경고 무시율</td><td>8%</td><td class="acc">28%↑</td><td data-i18n="sc2s">NASA-TLX</td></tr>
-          <tr><td data-i18n="sc3">회피 기동</td><td data-i18n="sc3m">오류율</td><td>7%</td><td class="acc">15%↑</td><td data-i18n="sc3s">Single-pilot</td></tr>
-        </tbody>
-      </table>
-
-      <div class="cs-callout">
-        <p data-i18n="s3.conclusion">
-          <strong>원인 결론:</strong>
-          정량 데이터(시선 분산 2.5배 증가)와 정성 데이터(경고 묻힘 피드백)를 결합하여,
-          <strong>OODA 루프의 Orient–Decide 단계에서 병목</strong>이 발생함을 확인했다.
-        </p>
-      </div>
-
-      <!-- ── Context · User (정성) ── -->
-      <div class="ctx-label" style="margin-top:36px;">Context · User</div>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch;">
-
-        <!-- 파일럿 인터뷰 바 차트 -->
-        <div style="display:flex;flex-direction:column;">
-          <div class="chart-heading" data-i18n="s3.qual.title">정성 분석 — 파일럿 인터뷰 인사이트 응답 강도</div>
-          <div class="insight-bars" style="flex:1;">
-            <div class="insight-row">
-              <div class="insight-text" data-i18n="i1">"어떤 정보를 먼저 봐야 하는지 매번 다시 판단해야 한다"</div>
-              <div class="insight-bar-wrap"><div class="insight-track"><div class="insight-fill" style="width:78%"></div></div><div class="insight-pct">78%</div></div>
-            </div>
-            <div class="insight-row">
-              <div class="insight-text" data-i18n="i2">"중요한 경고가 주변 정보에 묻혀 보인다"</div>
-              <div class="insight-bar-wrap"><div class="insight-track"><div class="insight-fill" style="width:72%"></div></div><div class="insight-pct">72%</div></div>
-            </div>
-            <div class="insight-row">
-              <div class="insight-text" data-i18n="i3">"고부하일수록 시선 전환이 늘어난다"</div>
-              <div class="insight-bar-wrap"><div class="insight-track"><div class="insight-fill" style="width:80%"></div></div><div class="insight-pct">80%</div></div>
-            </div>
-            <div class="insight-row">
-              <div class="insight-text" data-i18n="i4">"단일 조종사 상황인식 유지가 어렵다"</div>
-              <div class="insight-bar-wrap"><div class="insight-track"><div class="insight-fill" style="width:76%"></div></div><div class="insight-pct">76%</div></div>
-            </div>
-          </div>
-        </div>
-
-        <!-- 시나리오별 지표 악화 히트맵 -->
-        <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:16px;padding:16px 18px;display:flex;flex-direction:column;justify-content:space-between;">
-          <div style="font-size:10px;color:var(--text-3);letter-spacing:.08em;margin-bottom:10px;" data-i18n="heatmap.title">시나리오별 지표 악화 히트맵</div>
-          <!-- header -->
-          <div style="display:grid;grid-template-columns:58px repeat(4,1fr);gap:4px;margin-bottom:4px;">
-            <div></div>
-            <div style="font-size:9px;color:var(--accent);text-align:center;font-weight:600;" data-i18n="hm.c1">Off-road</div>
-            <div style="font-size:9px;color:var(--accent);text-align:center;font-weight:600;" data-i18n="hm.c2">오류율</div>
-            <div style="font-size:9px;color:var(--accent);text-align:center;font-weight:600;" data-i18n="hm.c3">판단지연</div>
-            <div style="font-size:9px;color:var(--accent);text-align:center;font-weight:600;" data-i18n="hm.c4">경고무시</div>
-          </div>
-          <!-- 이착륙 -->
-          <div style="display:grid;grid-template-columns:58px repeat(4,1fr);gap:4px;margin-bottom:4px;align-items:center;">
-            <div style="font-size:10px;color:var(--text-2);" data-i18n="hm.r1">이착륙</div>
-            <div style="background:#C0182E;border-radius:6px;padding:5px 2px;text-align:center;font-size:10px;font-weight:700;color:#fff;" data-i18n="hm.danger">위험</div>
-            <div style="background:#1E1E26;border-radius:6px;padding:5px 2px;text-align:center;font-size:10px;color:var(--text-3);" data-i18n="hm.normal">보통</div>
-            <div style="background:#7A1020;border-radius:6px;padding:5px 2px;text-align:center;font-size:10px;color:#E8182E;" data-i18n="hm.high">높음</div>
-            <div style="background:#1E1E26;border-radius:6px;padding:5px 2px;text-align:center;font-size:10px;color:var(--text-3);" data-i18n="hm.normal">보통</div>
-          </div>
-          <!-- 경로 변경 -->
-          <div style="display:grid;grid-template-columns:58px repeat(4,1fr);gap:4px;margin-bottom:4px;align-items:center;">
-            <div style="font-size:10px;color:var(--text-2);" data-i18n="hm.r2">경로 변경</div>
-            <div style="background:#7A1020;border-radius:6px;padding:5px 2px;text-align:center;font-size:10px;color:#E8182E;" data-i18n="hm.high">높음</div>
-            <div style="background:#7A1020;border-radius:6px;padding:5px 2px;text-align:center;font-size:10px;color:#E8182E;" data-i18n="hm.high">높음</div>
-            <div style="background:#1E1E26;border-radius:6px;padding:5px 2px;text-align:center;font-size:10px;color:var(--text-3);" data-i18n="hm.normal">보통</div>
-            <div style="background:#1E1E26;border-radius:6px;padding:5px 2px;text-align:center;font-size:10px;color:var(--text-3);" data-i18n="hm.normal">보통</div>
-          </div>
-          <!-- 기상 회피 -->
-          <div style="display:grid;grid-template-columns:58px repeat(4,1fr);gap:4px;margin-bottom:4px;align-items:center;">
-            <div style="font-size:10px;color:var(--text-2);" data-i18n="hm.r3">기상 회피</div>
-            <div style="background:#7A1020;border-radius:6px;padding:5px 2px;text-align:center;font-size:10px;color:#E8182E;" data-i18n="hm.high">높음</div>
-            <div style="background:#1E1E26;border-radius:6px;padding:5px 2px;text-align:center;font-size:10px;color:var(--text-3);" data-i18n="hm.normal">보통</div>
-            <div style="background:#C0182E;border-radius:6px;padding:5px 2px;text-align:center;font-size:10px;font-weight:700;color:#fff;" data-i18n="hm.danger">위험</div>
-            <div style="background:#7A1020;border-radius:6px;padding:5px 2px;text-align:center;font-size:10px;color:#E8182E;" data-i18n="hm.high">높음</div>
-          </div>
-          <!-- 경고 처리 -->
-          <div style="display:grid;grid-template-columns:58px repeat(4,1fr);gap:4px;align-items:center;">
-            <div style="font-size:10px;color:var(--text-2);" data-i18n="hm.r4">경고 처리</div>
-            <div style="background:#C0182E;border-radius:6px;padding:5px 2px;text-align:center;font-size:10px;font-weight:700;color:#fff;" data-i18n="hm.danger">위험</div>
-            <div style="background:#7A1020;border-radius:6px;padding:5px 2px;text-align:center;font-size:10px;color:#E8182E;" data-i18n="hm.high">높음</div>
-            <div style="background:#7A1020;border-radius:6px;padding:5px 2px;text-align:center;font-size:10px;color:#E8182E;" data-i18n="hm.high">높음</div>
-            <div style="background:#C0182E;border-radius:6px;padding:5px 2px;text-align:center;font-size:10px;font-weight:700;color:#fff;" data-i18n="hm.danger">위험</div>
-          </div>
-          <!-- legend -->
-          <div style="display:flex;gap:12px;margin-top:10px;justify-content:flex-end;">
-            <span style="font-size:9px;color:var(--text-3);display:flex;align-items:center;gap:4px;"><span style="width:7px;height:7px;border-radius:50%;background:#C0182E;display:inline-block;"></span><span data-i18n="hm.danger">위험</span></span>
-            <span style="font-size:9px;color:var(--text-3);display:flex;align-items:center;gap:4px;"><span style="width:7px;height:7px;border-radius:50%;background:#7A1020;display:inline-block;"></span><span data-i18n="hm.high">높음</span></span>
-            <span style="font-size:9px;color:var(--text-3);display:flex;align-items:center;gap:4px;"><span style="width:7px;height:7px;border-radius:50%;background:#1E1E26;display:inline-block;"></span><span data-i18n="hm.normal">보통</span></span>
-          </div>
-        </div>
-
-      </div>
-
-      <div class="cs-callout">
-        <p data-i18n="s3.conclusion">
-          <strong>원인 결론:</strong>
-          정량 데이터(시선 분산 2.5배 증가)와 정성 데이터(경고 묻힘 피드백)를 결합하여,
-          <strong>OODA 루프의 Orient–Decide 단계에서 병목</strong>이 발생함을 확인했다.
-        </p>
       </div>
     </section>
 
-    <!-- 04 PROBLEM DEFINITION -->
+    <!-- 04 PROBLEM -->
     <section class="cs-section" id="s4">
       <div class="cs-num">04</div>
       <h2 class="cs-title" data-i18n="s4.title">문제 정의 <em>·</em> Problem</h2>
-
-      <div class="ooda-flow">
-        <div class="ooda-cell">
-          <div class="ooda-letter" aria-hidden="true">O</div>
-          <div class="ooda-tag">OODA 1</div>
-          <div class="ooda-name" data-i18n="ooda1">Observe</div>
-          <div class="ooda-desc" data-i18n="ooda1d">센서·계기 데이터 수집. 고부하 시 glance cycle 2.5배 증가.</div>
-        </div>
-        <div class="ooda-cell bottleneck">
-          <div class="ooda-letter" aria-hidden="true">O</div>
-          <div class="ooda-tag">OODA 2</div>
-          <div class="ooda-name" data-i18n="ooda2">Orient</div>
-          <div class="ooda-desc" data-i18n="ooda2d">수집 정보 해석 및 상황 판단. 클러터로 인한 정보 탐색 비용 급증.</div>
-          <div class="ooda-badge" data-i18n="ooda2b">핵심 병목</div>
-        </div>
-        <div class="ooda-cell bottleneck">
-          <div class="ooda-letter" aria-hidden="true">D</div>
-          <div class="ooda-tag">OODA 3</div>
-          <div class="ooda-name" data-i18n="ooda3">Decide</div>
-          <div class="ooda-desc" data-i18n="ooda3d">행동 결정. 판단 지연 22% 증가·오류율 15% 증가.</div>
-          <div class="ooda-badge" data-i18n="ooda3b">핵심 병목</div>
-        </div>
-        <div class="ooda-cell">
-          <div class="ooda-letter" aria-hidden="true">A</div>
-          <div class="ooda-tag">OODA 4</div>
-          <div class="ooda-name" data-i18n="ooda4">Act</div>
-          <div class="ooda-desc" data-i18n="ooda4d">조종 입력 실행. 잘못된 결정이 그대로 입력 오류로 전파.</div>
-        </div>
-      </div>
 
       <div class="prob-statement-card" style="margin-top:32px;">
         <div class="prob-icon-wrap">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><text x="12" y="17" text-anchor="middle" fill="currentColor" stroke="none" font-size="13" font-weight="700" font-family="sans-serif">?</text></svg>
         </div>
         <div class="prob-stmt-label">Problem Statement</div>
-        <p class="prob-quote" data-i18n="s4.statement">실시간 판단에 필요한 정보가<br>적절한 타이밍과 우선순위로 제시되지 않는다.</p>
+        <p class="prob-quote" data-i18n="s4.statement">대응 매체가 반응형이 아니어서<br>비상 상황에서 대응 시간이 길다.</p>
       </div>
 
-      <div class="prob-metrics">
-        <p class="prob-metrics-q" data-i18n="s4.metrics.q">핵심 지표를 어떻게<br>개선할 수 있을까?</p>
-        <div class="prob-pills">
-          <div class="prob-pill">
-            <div class="prob-pill-icon">↑</div>
-            <span data-i18n="s4.m1">Safe Mission Completion Rate 95% 달성</span>
-          </div>
-          <div class="prob-pill">
-            <div class="prob-pill-icon">↓</div>
-            <span data-i18n="s4.m2">NASA-TLX 인지부하 −15pt 감소</span>
-          </div>
-        </div>
-      </div>
+      <p class="cs-p" data-i18n="s4.detail">교신 두절은 <strong>안전 루트 복귀 시간</strong>, 동력 고장은 <strong>첫 조치 반응 시간</strong>으로 측정합니다. 사용자는 부기장 없이 비행하는 <strong>UAM 단일 조종사</strong>입니다.</p>
     </section>
 
-    <!-- 05 HYPOTHESIS -->
+    <!-- 05 HYPOTHESIS & RESEARCH -->
     <section class="cs-section" id="s5">
       <div class="cs-num">05</div>
-      <h2 class="cs-title" data-i18n="s5.title">가설 <em>·</em> Hypothesis</h2>
+      <h2 class="cs-title" data-i18n="s5.title">가설과 리서치 <em>·</em> Hypothesis</h2>
 
       <div class="hyp-card">
         <p class="hyp-text" data-i18n="s5.hyp">
-          <em>상황별 자동 보정 UI</em>가 적용되면
-          OODA 전환 시간이 <em>25% 단축</em>되고
-          오류율이 <em>40% 감소</em>한다.
+          UX cockpit 패널 구성을 <em>반응형</em>으로 설계하면,
+          조종사의 비상 상황 후 <em>루트 복귀 시간</em>(교신 두절)과 <em>첫 조치 반응 시간</em>(동력 고장)이 줄어들 것이다.
         </p>
       </div>
 
-      <div class="chart-heading" data-i18n="s5.map.title">OODA 단계별 문제–가설–검증 지표 매핑</div>
-      <table class="hyp-table">
-        <thead><tr>
-          <th data-i18n="hm.comp">구성요소</th>
-          <th data-i18n="hm.prob">문제</th>
-          <th data-i18n="hm.hyp">가설</th>
-          <th data-i18n="hm.kpi">검증 지표</th>
-        </tr></thead>
-        <tbody>
-          <tr><td>Observe</td><td data-i18n="hm1p">정보 과부하</td><td data-i18n="hm1h">핵심 우선 노출</td><td data-i18n="hm1k">Glance time ↓25%</td></tr>
-          <tr><td>Orient</td><td data-i18n="hm2p">시선 왕복</td><td data-i18n="hm2h">컨텍스트 그룹화</td><td data-i18n="hm2k">SA 점수 ↑20%</td></tr>
-          <tr><td>Decide</td><td data-i18n="hm3p">판단 지연</td><td data-i18n="hm3h">예측 보조</td><td data-i18n="hm3k">오류율 ↓40%</td></tr>
-        </tbody>
-      </table>
+      <div class="cs-callout">
+        <p data-i18n="s5.verify"><strong>검증:</strong> 루트 복귀 시간을 VR 시뮬레이션으로 측정했습니다. 조종사 3명(고정익·회전익·1:6 드론)이 같은 상황, 같은 제한 시간, 같은 루트로 기존 패널과 반응형 패널을 비교했습니다.</p>
+      </div>
 
-      <div class="sub-hyps">
-        <div class="sub-hyp">
-          <div class="sub-num">H1</div>
-          <div>
-            <div class="sub-title" data-i18n="h1.t">핵심 정보 자동 정렬 가설</div>
-            <div class="sub-body" data-i18n="h1.b">OODA 단계와 비행 Phase(공역 복잡도·경고 레벨)에 따라 핵심 정보만 전면에 자동 정렬하면, 조종사의 첫 반응 시간(Reaction Time)이 줄고 첫 시도 성공률(First-pass Success)이 유의미하게 향상될 것이다.</div>
-          </div>
+      <div class="two-col">
+        <div class="col-card">
+          <h4 data-i18n="s5.ut.h">UT 과정 · 조종사 대상 리서치</h4>
+          <ul>
+            <li data-i18n="s5.ut1">뎁스 인터뷰 (조종사)</li>
+            <li data-i18n="s5.ut2">섀도잉 (관찰 실험) · 조종사별, 상황별</li>
+            <li data-i18n="s5.ut3">위험 상황 발생 후 경로 복귀 시간 측정</li>
+          </ul>
         </div>
-        <div class="sub-hyp">
-          <div class="sub-num">H2</div>
-          <div>
-            <div class="sub-title" data-i18n="h2.t">상황별 강조 & Autocorrection 가설</div>
-            <div class="sub-body" data-i18n="h2.b">착시·오해가 잦은 정보(복잡한 고도 제약·회피 권고·기상 정보)에 Autocorrection Strategy(색·레이어·레이블·아이콘 재설계)를 적용하면, 잘못된 해석과 재시도 횟수, 2초 이상 off-road glance 비율이 감소할 것이다.</div>
-          </div>
-        </div>
-        <div class="sub-hyp">
-          <div class="sub-num">H3</div>
-          <div>
-            <div class="sub-title" data-i18n="h3.t">전체 Cognitive Load 가설</div>
-            <div class="sub-body" data-i18n="h3.b">H1+H2를 결합한 FLYpad UX는 기존 cockpit UI 대비 NASA-TLX를 포함한 주관적 인지부하를 낮추면서도, 상황 인식(SA)과 시스템 신뢰도는 유지 혹은 향상시킬 수 있을 것이다.</div>
-          </div>
+        <div class="col-card">
+          <h4 data-i18n="s5.req.h">요구 사항이 서로 달랐습니다</h4>
+          <ul>
+            <li data-i18n="s5.req1"><strong>Avionics 팀 (전면 디지털화):</strong> &ldquo;어차피 전기로 흘러가기 때문에 전면 디지털화가 불가피합니다. 물리적 컨트롤 패드가 생기면 제작 설계가 복잡해져요.&rdquo;</li>
+            <li data-i18n="s5.req2"><strong>조종사 (14~30년 경력, 헬리콥터·민항기):</strong> &ldquo;물리적으로 남겨놔야 하는 최소한의 필수 조종 기능이 있습니다. 눈으로 확인하지 않고 감각적으로 툴을 만지는 경우가 많은데, 전면 터치형이면 제가 뭘 만지는지 어떻게 알아요?&rdquo;</li>
+          </ul>
         </div>
       </div>
 
-      <h3 style="font-family:'Lexend',sans-serif;font-size:12px;font-weight:600;color:var(--text-3);letter-spacing:0.14em;text-transform:uppercase;margin:36px 0 18px;" data-i18n="s5.strat.title">3가지 실행 전략</h3>
-      <div class="strategies">
-        <div class="strat-card">
-          <div class="strat-num" data-i18n="strat.n1">전략 01</div>
-          <div class="strat-name" data-i18n="st1.name">정보 우선순위 자동화 (Prioritize)</div>
-          <div class="strat-desc" data-i18n="st1.desc">OODA 단계와 비행 Phase에 따라 핵심 정보를 자동으로 전면 정렬. 조종사의 탐색 비용 제로를 목표로 한다.</div>
+      <figure class="fig">
+        <img src="./Plana/pilot-research.jpeg" alt="조종사 인터뷰 비행 단계별 질문 구성" loading="lazy" />
+        <figcaption data-i18n="s5.fig"><strong>조종사 인터뷰 구성</strong> — 고정익·회전익 조종사와 비행 전, 탑승, 이륙, 비행, 착륙, 주기 단계별로 60~90분씩 진행했습니다.</figcaption>
+      </figure>
+
+      <div class="two-col">
+        <div class="col-card acc-border">
+          <h4 class="acc" data-i18n="s5.dir.h">솔루션 방향</h4>
+          <ul>
+            <li data-i18n="s5.dir1">최소 기능을 제외한 비상 시 대응 방안을 반응형으로 제안한다</li>
+            <li data-i18n="s5.dir2"><strong>반응형 처리 방식:</strong> 비상 상태를 HMI가 먼저 인식해 전달하고, 조종사가 의사결정하면 시스템이 처리 가능한 것부터 처리해 주는 방식</li>
+          </ul>
         </div>
-        <div class="strat-card">
-          <div class="strat-num" data-i18n="strat.n2">전략 02</div>
-          <div class="strat-name" data-i18n="st2.name">착시 보정 UI (Autocorrect)</div>
-          <div class="strat-desc" data-i18n="st2.desc">오해가 잦은 정보(고도·기상·회피 권고)에 색·레이어·레이블을 재설계. 잘못된 해석과 재시도를 원천 제거한다.</div>
-        </div>
-        <div class="strat-card">
-          <div class="strat-num" data-i18n="strat.n3">전략 03</div>
-          <div class="strat-name" data-i18n="st3.name">임계치 기반 알림 (Alert)</div>
-          <div class="strat-desc" data-i18n="st3.desc">규칙 기반 임계치 도달 시 청각+시각 복합 경보 자동 발령. 능동적 확인 없이도 위험을 인지할 수 있게 설계한다.</div>
+        <div class="col-card">
+          <h4 data-i18n="s5.scope.h">범위 제한 · 물리 조작으로 유지하는 항목</h4>
+          <ul>
+            <li data-i18n="s5.scope1">시동 켜기 · 끄기</li>
+            <li data-i18n="s5.scope2">엔진 조작</li>
+            <li data-i18n="s5.scope3">플랩 펴기 · 접기</li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <!-- 06 ACTION -->
+    <!-- 06 EXECUTION -->
     <section class="cs-section" id="s6">
       <div class="cs-num">06</div>
       <h2 class="cs-title" data-i18n="s6.title">실행 <em>·</em> Execution</h2>
 
-      <!-- 실행 이미지 01 -->
-      <img src="./Plana/exec-01.jpg" alt="Execution overview 01" style="width:100%;height:auto;border-radius:16px;display:block;margin-bottom:24px;" />
+      <p class="cs-p" data-i18n="s6.lead"><strong>최소 기능은 물리 조작으로 남기고, 비상 대응 방법은 반응형으로 제안했습니다.</strong></p>
 
-      <div class="cs-callout">
-        <p data-i18n="s6.method">
-          <strong>A/B 실험 설계:</strong>
-          Autocorrection Strategy 없음(Control) vs. 있음(Variant) 동일 미션·루트 비행 비교.
-          전략: 조종사가 정보를 탐색하는 비용을 <strong>Zero-Search</strong>로 만들기 위해
-          비행 맥락에 따라 필요한 정보만 선제적으로 노출하는 시스템 구축.
-        </p>
-      </div>
-
-      <!-- 실행 이미지 02 -->
-      <img src="./Plana/exec-02.jpg" alt="Execution overview 02" style="width:100%;height:auto;border-radius:16px;display:block;margin-top:24px;" />
-
-      <div class="action-steps">
-        <div class="action-step">
-          <div class="step-num">1</div>
-          <div class="step-body">
-            <h4 data-i18n="a1.t">정보 구조 재설계 — OODA 기반 레이아웃</h4>
-            <p data-i18n="a1.b">비행 Phase(이륙 전 준비–상승–순항–접근–착륙) 및 OODA 단계에 따라 반드시 봐야 하는 정보만 1차 계층에 배치, 나머지는 2·3차 계층으로 이관. 예: 접근·착륙 Phase에서는 속도/고도/활주로 Alignment/경고를 전면에, 저우선 지형·트래픽은 축소·레이어링.</p>
-          </div>
+      <div class="strategies">
+        <div class="strat-card">
+          <div class="strat-num" data-i18n="st1.num">전략 01</div>
+          <div class="strat-name" data-i18n="st1.name">정보 재배치</div>
+          <div class="strat-desc" data-i18n="st1.desc">상태를 인식하면 매뉴얼을 찾는 대신, HMI가 상황에 맞는 정보와 조치 순서를 먼저 가져옵니다.<br><br><strong>협업:</strong> 조종사(헬기, 민항기, 드론)</div>
         </div>
-        <div class="action-step">
-          <div class="step-num">2</div>
-          <div class="step-body">
-            <h4 data-i18n="a2.t">핵심 정보 시각적 우선순위 부여</h4>
-            <p data-i18n="a2.b">색·대비·위치·모션·아이콘 크기 등 시각적 변수로 현재 태스크에 필요한 정보와 나머지를 강하게 구분. 위험도 높은 경고·모드 변경 정보는 HUD 영역 또는 시야 중심 근처에 배치해 eyes-out 상태에서도 인지 가능하게 설계.</p>
-          </div>
+        <div class="strat-card">
+          <div class="strat-num" data-i18n="st2.num">전략 02</div>
+          <div class="strat-name" data-i18n="st2.name">시각 위계</div>
+          <div class="strat-desc" data-i18n="st2.desc">모달 첫 줄에 지시 1개를 크게 보여주고, 상태와 조치를 색과 크기로 구분해 전달합니다.<br><br><strong>협업:</strong> Design 팀 · Avionics 팀 · 조종사</div>
         </div>
-        <div class="action-step">
-          <div class="step-num">3</div>
-          <div class="step-body">
-            <h4 data-i18n="a3.t">Autocorrection Strategy 적용</h4>
-            <p data-i18n="a3.b">자주 헷갈리는 요소(고도 프로파일·경로 편차·바람 방향·회피 권고)에 시각적 보정 설계. 예: 강한 측풍 구간에서 heading bug·wind vector·경사각을 한 묶음으로 시각화. 잘못된 조작 패턴이 발견된 구간에는 사전 강조(anticipatory cue)를 추가해 조종사가 의도·모드 상태를 재확인하도록 유도.</p>
-          </div>
-        </div>
-        <div class="action-step">
-          <div class="step-num">4</div>
-          <div class="step-body">
-            <h4 data-i18n="a4.t">Cognitive Load 관점 화면 구조 검증</h4>
-            <p data-i18n="a4.b">정보 밀도·시선 이동 경로·확인 필수 지점을 기준으로 플로우별 Fitts law / glance path 점검. 단일 태스크 수행에 필요한 화면 전환 수·조작 수 최소화. NASA-TLX·Eye-tracking·태스크 기반 수행 데이터로 각 설계안의 인지부하 비교.</p>
-          </div>
+        <div class="strat-card">
+          <div class="strat-num" data-i18n="st3.num">전략 03</div>
+          <div class="strat-name" data-i18n="st3.name">자동 보정 · 수동 처리 분기</div>
+          <div class="strat-desc" data-i18n="st3.desc">오류코드 전송, 전력 차단, 루트 보정을 시스템이 처리하고 조종사는 확인하거나 중단합니다.<br><br><strong>협업:</strong> Avionics 팀</div>
         </div>
       </div>
 
-      <div class="two-col" style="margin-top:16px;">
-        <div class="col-card">
-          <h4 data-i18n="s6.dev">개발팀 협업</h4>
-          <ul>
-            <li data-i18n="s6.dev1">실시간 비행 데이터 중 '자동 보정 트리거' 발동 임계값(Threshold) 합의</li>
-            <li data-i18n="s6.dev2">레이턴시 고려한 정보 우선순위 노출 로직 공동 설계</li>
-          </ul>
-        </div>
-        <div class="col-card">
-          <h4 data-i18n="s6.design">디자인팀 협업</h4>
-          <ul>
-            <li data-i18n="s6.des1">OODA 기반 레이아웃에서 정보 우선순위 4단계 계층 설계</li>
-            <li data-i18n="s6.des2">고부하 조종 환경에 최적화된 시각 시스템 구축</li>
-          </ul>
-        </div>
+      <div class="ctx-label" data-i18n="s6.asis.l">As-is · 리서치 — 기존 1:6 드론 컨트롤 UI 기준</div>
+      <p class="cs-p" data-i18n="s6.asis.p">기존 컨트롤 패드의 정보를 재배치하고, 물리적 + 디지털 환경을 조합하는 방향으로 배치했습니다.</p>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+        <figure class="fig" style="margin:0;"><img src="./Plana/exec-01.jpg" alt="기존 컨트롤 패드 정보 재배치 와이어프레임" loading="lazy" /></figure>
+        <figure class="fig" style="margin:0;"><img src="./Plana/exec-03.jpg" alt="물리·디지털 조작부 배치 다이어그램" loading="lazy" /></figure>
       </div>
+      <figure class="fig">
+        <img src="./Plana/exec-02.jpg" alt="기존 드론 컨트롤 패드 기반 패널" loading="lazy" />
+        <figcaption data-i18n="s6.asis.fig"><strong>As-is</strong> — 정보 재배치 리서치(좌상), 물리·디지털 조작부 배치(우상), 기존 드론 컨트롤 패드 기반 팝업형 패널(아래).</figcaption>
+      </figure>
 
-      <!-- 실행 이미지 03 -->
-      <img src="./Plana/exec-03.jpg" alt="Execution overview 03" style="width:100%;height:auto;border-radius:16px;display:block;margin-top:24px;" />
-
+      <div class="ctx-label" data-i18n="s6.tobe.l">To-be · UX cockpit 패널 (반응형)</div>
+      <figure class="fig">
+        <img src="./Plana/flow-0-2.png" alt="UX cockpit 패널 기본 화면" loading="lazy" />
+        <figcaption data-i18n="s6.tobe.fig1"><strong>기본 화면</strong> — 비행 일정·지도·기상을 위에, Mode Setting·Pilot Mode·Engage Status와 Notice·Route·Checklist를 아래에 재배치했습니다.</figcaption>
+      </figure>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+        <figure class="fig" style="margin:0;"><img src="./Plana/flow-0-2a.png" alt="기체 상세 미니 모달 (FUEL)" loading="lazy" /><figcaption data-i18n="s6.tobe.fig2"><strong>공통 · 정보 재배치</strong> — 기체 상세 미니 모달</figcaption></figure>
+        <figure class="fig" style="margin:0;"><img src="./Plana/flow-A1.png" alt="관제 교신 두절 모달" loading="lazy" /><figcaption data-i18n="s6.tobe.fig3"><strong>A1 · 관제 교신 두절 · 복귀형</strong> — 대표 화면</figcaption></figure>
+      </div>
     </section>
 
-    <!-- 07 RESULTS -->
+    <!-- 07 SCREEN FLOW -->
     <section class="cs-section" id="s7">
       <div class="cs-num">07</div>
-      <h2 class="cs-title" data-i18n="s7.title">결과 <em>·</em> Results</h2>
+      <h2 class="cs-title" data-i18n="s7.title">화면 흐름 <em>·</em> Screen Flow</h2>
 
-      <img src="./Plana/results.jpg" alt="Results overview" style="width:100%;height:auto;border-radius:16px;display:block;margin-bottom:32px;" />
+      <p class="cs-p" data-i18n="s7.lead"><strong>두 비상 상황의 화면 흐름을 네 단계 모달 구조로 연결했습니다.</strong> 공통 구조는 상태 → 의사결정 → 처리 → 복귀·종료이고, 모든 모달에 &ldquo;해당 매뉴얼로 가기&rdquo; 링크를 두었습니다.</p>
+
+      <div class="two-col">
+        <div class="col-card acc-border">
+          <h4 class="acc" data-i18n="s7.a.h">A · 관제 교신 두절 · 복귀형</h4>
+          <ul>
+            <li data-i18n="s7.a1">합의 루트 수신 → Accept 대기 → 자동 루트 보정 → 정상 비행 + 루트 복귀</li>
+            <li data-i18n="s7.a2">루트가 없으면 A6 루트 제안, 무응답이면 A5 → A7 비상착륙(보조 비행)</li>
+          </ul>
+        </div>
+        <div class="col-card acc-border">
+          <h4 class="acc" data-i18n="s7.b.h">B · 동력 고장 · 착륙형</h4>
+          <ul>
+            <li data-i18n="s7.b1">오류코드 전송 · 전력 차단 · 엔진 분리를 자동 처리 → 비상 착륙 안내</li>
+            <li data-i18n="s7.b2">2초 길게 눌러 중단하면 수동 조종, [자동 처리 재개] 시 중단된 항목부터 처리</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="ctx-label" data-i18n="s7.a.l">A · 관제 교신 두절 · 복귀형</div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;">
+        <figure class="fig" style="margin:0;"><img src="./Plana/flow-A1.png" alt="A1 관제 교신 두절" loading="lazy" /><figcaption data-i18n="fa1"><strong>A1</strong> · 관제 교신 두절</figcaption></figure>
+        <figure class="fig" style="margin:0;"><img src="./Plana/flow-A2.png" alt="A2 체크리스트" loading="lazy" /><figcaption data-i18n="fa2"><strong>A2</strong> · 체크리스트</figcaption></figure>
+        <figure class="fig" style="margin:0;"><img src="./Plana/flow-A3.png" alt="A3 루트 수신 Accept" loading="lazy" /><figcaption data-i18n="fa3"><strong>A3</strong> · 루트 수신 · Accept</figcaption></figure>
+        <figure class="fig" style="margin:0;"><img src="./Plana/flow-A4.png" alt="A4 루트 자동 보정" loading="lazy" /><figcaption data-i18n="fa4"><strong>A4</strong> · 루트 자동 보정</figcaption></figure>
+        <figure class="fig" style="margin:0;"><img src="./Plana/flow-A5.png" alt="A5 응답 확인" loading="lazy" /><figcaption data-i18n="fa5"><strong>A5</strong> · 응답 확인 (무응답)</figcaption></figure>
+        <figure class="fig" style="margin:0;"><img src="./Plana/flow-A6.png" alt="A6 루트 제안" loading="lazy" /><figcaption data-i18n="fa6"><strong>A6</strong> · 루트 제안 (루트 없음)</figcaption></figure>
+        <figure class="fig" style="margin:0;"><img src="./Plana/flow-A7.png" alt="A7 비상착륙 보조 비행" loading="lazy" /><figcaption data-i18n="fa7"><strong>A7</strong> · 비상착륙 · 보조 비행</figcaption></figure>
+      </div>
+
+      <div class="ctx-label" style="margin-top:36px;" data-i18n="s7.b.l">B · 동력 고장 · 착륙형</div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;">
+        <figure class="fig" style="margin:0;"><img src="./Plana/flow-B1.png" alt="B1 자동 처리 중" loading="lazy" /><figcaption data-i18n="fb1"><strong>B1</strong> · 자동 처리 중</figcaption></figure>
+        <figure class="fig" style="margin:0;"><img src="./Plana/flow-B2.png" alt="B2 길게 눌러 중단" loading="lazy" /><figcaption data-i18n="fb2"><strong>B2</strong> · 길게 눌러 중단</figcaption></figure>
+        <figure class="fig" style="margin:0;"><img src="./Plana/flow-B3.png" alt="B3 수동 조종" loading="lazy" /><figcaption data-i18n="fb3"><strong>B3</strong> · 수동 조종</figcaption></figure>
+        <figure class="fig" style="margin:0;"><img src="./Plana/flow-B4.png" alt="B4 비상 착륙 안내" loading="lazy" /><figcaption data-i18n="fb4"><strong>B4</strong> · 비상 착륙 안내</figcaption></figure>
+      </div>
+
+      <div class="cs-callout" style="margin-top:28px;">
+        <p data-i18n="s7.read"><strong>화면 읽는 법:</strong> A1 → A2 → A3 → A4가 기본 흐름이고, 루트가 없으면 A6, 무응답이면 A5 → A7로 갈라집니다. B3에서 [자동 처리 재개]를 누르면 중단된 항목부터 B1로 돌아가고, 처리가 끝나면 B4 비상 착륙 안내로 이어집니다. (이미지를 클릭하면 확대)</p>
+      </div>
+    </section>
+
+    <!-- 08 RESULTS -->
+    <section class="cs-section" id="s8">
+      <div class="cs-num">08</div>
+      <h2 class="cs-title" data-i18n="s8.title">결과 <em>·</em> Results</h2>
+
+      <p class="cs-p" data-i18n="s8.lead"><strong>VR 비교 테스트에서 루트 복귀 시간이 약 25% 줄었습니다.</strong></p>
 
       <div class="result-grid">
         <div class="res-cell">
-          <div class="res-num">95%</div>
-          <div class="res-desc" data-i18n="r1.d">Safe Mission Completion Rate</div>
-          <div class="res-sub" data-i18n="r1.s">고부하 구간 달성 · Input 개선이 Output으로 직접 연결</div>
+          <div class="res-num" data-i18n="r1.n">32초 → 24초</div>
+          <div class="res-desc" data-i18n="r1.d">루트 복귀 시간 약 25% 단축</div>
+          <div class="res-sub" data-i18n="r1.s">교신 두절 후 안전 루트 복귀까지 · VR 기록(근삿값)</div>
         </div>
         <div class="res-cell">
-          <div class="res-num">−50%</div>
-          <div class="res-desc" data-i18n="r2.d">착시 구간 오류율</div>
-          <div class="res-sub" data-i18n="r2.s">15% → 7.5% · Autocorrection Strategy 효과</div>
-        </div>
-        <div class="res-cell">
-          <div class="res-num">−15pt</div>
-          <div class="res-desc" data-i18n="r3.d">NASA-TLX 인지부하</div>
-          <div class="res-sub" data-i18n="r3.s">50 → 35점 · SA 점수 +18%</div>
-        </div>
-        <div class="res-cell">
-          <div class="res-num">+20pt</div>
-          <div class="res-desc" data-i18n="r4.d">계기 이해도·시스템 신뢰도</div>
-          <div class="res-sub" data-i18n="r4.s">파일럿 설문 기준 · 표준 Flypad UI 채택 근거 확보</div>
+          <div class="res-num" data-i18n="r2.n">조종사 3명</div>
+          <div class="res-desc" data-i18n="r2.d">시나리오 2개 × 각 3회</div>
+          <div class="res-sub" data-i18n="r2.s">민항기·헬리콥터·1:6 드론 조종사 · 기존·반응형 패널 비교 · 같은 비상 상황, 제한 시간, 비행 루트</div>
         </div>
       </div>
-
-      <!-- A/B Chart -->
-      <div class="chart-heading" data-i18n="s7.ab.title">A/B 테스트 — Baseline UI vs. Auto-correction UI</div>
-      <div class="ab-chart">
-        <div class="ab-legend">
-          <div class="ab-legend-item"><div class="ab-legend-dot base"></div><span data-i18n="ab.base">Baseline UI</span></div>
-          <div class="ab-legend-item"><div class="ab-legend-dot impr"></div><span data-i18n="ab.impr">Auto-correction UI</span></div>
-        </div>
-        <div class="ab-rows">
-          <div class="ab-row">
-            <div class="ab-metric" data-i18n="abm1">Mission Success Rate (%)</div>
-            <div class="ab-bars">
-              <div class="ab-bar-row"><div class="ab-bar-track"><div class="ab-bar-fill base" style="width:82%"></div></div><div class="ab-val base">82%</div></div>
-              <div class="ab-bar-row"><div class="ab-bar-track"><div class="ab-bar-fill impr" style="width:95%"></div></div><div class="ab-val impr">95%</div></div>
-            </div>
-          </div>
-          <div class="ab-row">
-            <div class="ab-metric" data-i18n="abm2">First-pass Success Rate (%)</div>
-            <div class="ab-bars">
-              <div class="ab-bar-row"><div class="ab-bar-track"><div class="ab-bar-fill base" style="width:66%"></div></div><div class="ab-val base">66%</div></div>
-              <div class="ab-bar-row"><div class="ab-bar-track"><div class="ab-bar-fill impr" style="width:81%"></div></div><div class="ab-val impr">81%</div></div>
-            </div>
-          </div>
-          <div class="ab-row">
-            <div class="ab-metric" data-i18n="abm3">Error Rate (%)</div>
-            <div class="ab-bars">
-              <div class="ab-bar-row"><div class="ab-bar-track"><div class="ab-bar-fill base" style="width:18%"></div></div><div class="ab-val base">18%</div></div>
-              <div class="ab-bar-row"><div class="ab-bar-track"><div class="ab-bar-fill impr" style="width:9%"></div></div><div class="ab-val impr">9%</div></div>
-            </div>
-          </div>
-          <div class="ab-row">
-            <div class="ab-metric" data-i18n="abm4">2s+ Off-road Glance (%)</div>
-            <div class="ab-bars">
-              <div class="ab-bar-row"><div class="ab-bar-track"><div class="ab-bar-fill base" style="width:34%"></div></div><div class="ab-val base">34%</div></div>
-              <div class="ab-bar-row"><div class="ab-bar-track"><div class="ab-bar-fill impr" style="width:21%"></div></div><div class="ab-val impr">21%</div></div>
-            </div>
-          </div>
-          <div class="ab-row">
-            <div class="ab-metric" data-i18n="abm5">NASA-TLX (0–100)</div>
-            <div class="ab-bars">
-              <div class="ab-bar-row"><div class="ab-bar-track"><div class="ab-bar-fill base" style="width:58%"></div></div><div class="ab-val base">58</div></div>
-              <div class="ab-bar-row"><div class="ab-bar-track"><div class="ab-bar-fill impr" style="width:42%"></div></div><div class="ab-val impr">42</div></div>
-            </div>
-          </div>
-          <div class="ab-row">
-            <div class="ab-metric" data-i18n="abm6">Reaction Time (s)</div>
-            <div class="ab-bars">
-              <div class="ab-bar-row"><div class="ab-bar-track"><div class="ab-bar-fill base" style="width:76%"></div></div><div class="ab-val base">3.8s</div></div>
-              <div class="ab-bar-row"><div class="ab-bar-track"><div class="ab-bar-fill impr" style="width:58%"></div></div><div class="ab-val impr">2.9s</div></div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- IO table -->
-      <div class="chart-heading" data-i18n="s7.io.title">Input → Output 연결 검증</div>
-      <table class="io-table">
-        <thead><tr>
-          <th data-i18n="io.inp">Input 지표</th>
-          <th data-i18n="io.ab">A/B 결과</th>
-          <th data-i18n="io.out">Output 영향</th>
-        </tr></thead>
-        <tbody>
-          <tr><td data-i18n="io1i">태스크 시간 −25%</td><td class="acc">Reaction time −25%</td><td data-i18n="io1o">Safe Completion 95%↑</td></tr>
-          <tr><td data-i18n="io2i">첫 성공률 +20%</td><td class="acc">First-pass +15%p</td><td data-i18n="io2o">오류율 50%↓</td></tr>
-          <tr><td data-i18n="io3i">Glance −30%</td><td class="acc">Off-road −35%</td><td data-i18n="io3o">신뢰도 +20pt</td></tr>
-          <tr><td data-i18n="io4i">NASA-TLX −15pt</td><td class="acc">Workload −15–20%</td><td data-i18n="io4o">Mission 성공률↑</td></tr>
-        </tbody>
-      </table>
 
       <div class="cs-callout">
-        <p data-i18n="s7.summary">
-          <strong>핵심 성과:</strong>
-          cockpit UX를 단순 '보기 좋은 화면'이 아니라,
-          <strong>판단을 돕는 시스템</strong>으로 확장했다는 점이 이 프로젝트의 본질적인 성과다.
-          Input(반응 시간 25% 단축)의 개선이 결과적으로 Output(미션 완료율 95%)으로 이어짐을 A/B 테스트로 검증하여
-          단일 조종사 운영의 안정성과 비즈니스 타당성을 입증했다.<sup>[1][2][3][4]</sup>
-        </p>
+        <p data-i18n="s8.limit"><strong>한계와 다음 단계:</strong> 소규모 VR 테스트 결과입니다. 실비행 실증과 함께, 정밀한 시간 기록과 첫 조치 반응 시간 측정이 필요합니다.</p>
       </div>
+
+      <figure class="fig">
+        <img src="./Plana/results.jpg" alt="VR 시뮬레이터 비행 화면" loading="lazy" />
+        <figcaption data-i18n="s8.fig"><strong>VR 시뮬레이터</strong> — 목재 모형과 하드 프레임 위에서 VR로 같은 비상 상황을 비행하며 두 패널을 비교했습니다.</figcaption>
+      </figure>
     </section>
 
-    <!-- 08 LESSONS -->
-    <section class="cs-section" id="s8">
-      <div class="cs-num">08</div>
-      <h2 class="cs-title" data-i18n="s8.title">레슨런 <em>·</em> Lessons</h2>
+    <!-- 09 LESSONS -->
+    <section class="cs-section" id="s9">
+      <div class="cs-num">09</div>
+      <h2 class="cs-title" data-i18n="s9.title">레슨런 <em>·</em> Lessons</h2>
 
       <div class="lesson-list">
         <div class="lesson">
           <div class="l-icon">L1</div>
           <div class="l-body">
-            <h4 data-i18n="l1.h">가치 전달의 설계: 심리적 도달 시점이 복잡한 도메인에서의 신뢰 레버</h4>
-            <p data-i18n="l1.p">기술적 정교함보다 사용자 인지 흐름에 맞는 <strong>'심리적 도달 시점'</strong>을 설계하는 것이 복잡한 도메인에서 비즈니스 신뢰를 구축하는 핵심 레버임을 학습했다. 조종사가 정보를 찾지 않아도 되는 상태를 만드는 것이 UX의 역할이다.</p>
+            <h4 data-i18n="l1.h">우선순위에는 고객 가치도 반영</h4>
+            <p data-i18n="l1.p"><strong>앞으로:</strong> 협업으로 요구사항을 정리하되, 핵심 문제를 얼마나 크게 해결하는지(고객 가치)도 함께 따져 우선순위를 정하겠습니다.</p>
           </div>
         </div>
         <div class="lesson">
           <div class="l-icon">L2</div>
           <div class="l-body">
-            <h4 data-i18n="l2.h">데이터 기반 의사결정: 표면적 불편함을 측정 가능한 지표로 구조화</h4>
-            <p data-i18n="l2.p">표면적 불편함을 인지부하라는 측정 가능한 지표(NASA-TLX·Glance Time·Reaction Time)로 구조화하여 문제를 해결하는 <strong>논리적 접근 방식</strong>을 체득했다. 정성 인사이트를 응답 강도(%)로 수치화하고, 정량 데이터와 교차 검증해 OODA 병목을 특정한 것이 해결의 출발점이었다.</p>
+            <h4 data-i18n="l2.h">사전 UT를 촘촘하고 다양하게</h4>
+            <p data-i18n="l2.p"><strong>앞으로:</strong> 변수가 많은 물리 환경에서는 사전 UT를 다양하게 설계하고, 본 실험으로 실질 데이터를 수집하겠습니다. 이어 실증 테스트로 누락 데이터를 보완하겠습니다.</p>
+          </div>
+        </div>
+        <div class="lesson">
+          <div class="l-icon">L3</div>
+          <div class="l-body">
+            <h4 data-i18n="l3.h">엣지케이스는 충돌부터 점검</h4>
+            <p data-i18n="l3.p"><strong>앞으로:</strong> 최종 기획을 확정하기 전에 엣지케이스와 분기 처리가 서로 충돌하지 않는지 점검하겠습니다.</p>
           </div>
         </div>
       </div>
@@ -1008,116 +648,102 @@
 
   const en = {
     'nav.work':'Projects','nav.about':'About','nav.contact':'Contact',
-    'hero.eyebrow':'Explainable UI · OODA Loop · Autocorrection Strategy',
-    'hero.h1':'<span style="white-space:nowrap">Pilots should not <em>search</em> for information.</span><br><span style="white-space:nowrap">Information should <em>find</em> the pilot.</span>',
-    'hero.q':'Analyzing OODA loop bottlenecks from visual clutter in a single-pilot UAM environment, and applying context-driven Autocorrection Strategy to achieve Safe Mission Completion Rate of 95%.',
-    'meta.role.l':'Role','meta.role.v':'UX Research · UX Project Manager',
-    'meta.domain.l':'Domain','meta.tools.l':'Tools',
+    'hero.sub':'PLANA · FLYpad · Single-Pilot UAM Cockpit UX · 2022.06 – 2023.10',
+    'hero.eyebrow':'UAM Mobility · Responsive Cockpit UX · VR Flight Simulation',
+    'hero.h1':'A responsive UX cockpit panel<br><em>cut post-emergency route recovery time by about 25%</em>',
+    'hero.q':'The existing control pad was built for drones, which limited how fast pilots could respond to emergencies. I designed a responsive panel where the HMI flags the emergency first, and in VR comparison tests the time to return to the normal route fell from about 32 seconds to 24.',
+    'meta.role.l':'Role','meta.role.v':'UX Designer · 60% contribution',
+    'meta.team.l':'Team','meta.team.v':'Team lead 1 · Exterior 1 · Interior 1 · Avionics 2 · Pilots 2 · UX PM 1',
+    'meta.tools.l':'Method','meta.tools.v':'In-depth interviews · Shadowing · VR simulation',
     's1.title':'Background',
-    's1.b1':'Low-altitude urban flight, dense traffic, and shifting weather must all be managed <strong style="color:var(--accent);">simultaneously</strong> in UAM/UAS operations.',
-    's1.b2':'For a single pilot (eVTOL, UAM), maintaining <strong style="color:var(--accent);">Situational Awareness (SA) and multi-task management</strong> is identified as the greatest operational risk.',
-    's1.b3':'Existing cockpit displays stack navigation, attitude, traffic, weather, and alerts on a single screen → <strong style="color:var(--accent);">visual clutter and delayed judgment.</strong>',
-    's1.b4':'Beyond simple information display, cockpit UX must <strong style="color:var(--accent);">support the full OODA loop</strong> while managing cognitive load.',
-    's1.risk1':'Visual clutter triggers pilot judgment delays → <strong style="color:var(--accent);">increased mission failure rate</strong> → an enormous business risk of vehicle loss and brand trust erosion.',
-    's1.callout':'👉 In emerging UAM operations, there is growing demand that <strong>"HMI must act as a virtual crew member"</strong> — a system designed to support judgment, not just display data.',
-    's1.env.title':'UAM/UAS Environment Complexity & Operational Risk (1–5)',
-    'env.complexity':'Env. Complexity','env.risk':'Op. Risk Impact',
-    'env.f1':'Low-altitude flight','env.f2':'Urban obstacles & dense traffic','env.f3':'Wind / weather / visibility','env.f4':'Airspace constraints & rerouting','env.f5':'Single-pilot multitasking burden',
-    's1.biz.risk':'<strong>Business Risk:</strong> Existing visual clutter causes pilot judgment delays that increase mission failure rates, directly translating into <strong>vehicle loss and brand trust collapse</strong> — a massive business risk.',
+    's1.lead':'<strong>Pilots were slow to get back on a safe route because they had to find and read manuals during emergencies.</strong>',
+    's1.c1.num':'Business Model','s1.c1.name':'UAM aircraft manufacturer',
+    's1.c1.desc':'In a single-pilot aircraft the HMI has to act as a &lsquo;virtual crew member&rsquo;. Lower flight completion means lower aircraft sales and utilization, so <strong>an aircraft with a more usable, better-designed cockpit</strong> wins the market.',
+    's1.c2.num':'Current State','s1.c2.name':'The existing SaaS was built for drones',
+    's1.c2.desc':'When something failed, pilots responded by looking at an iPad or a book. Using the 1:6 test-flight drone control UI as the baseline, I improved it with reference to today&rsquo;s rotary-wing (helicopter) and fixed-wing (airliner) cockpits.',
+    's1.c3.num':'Business Risk','s1.c3.name':'Mission failure → loss of aircraft and life',
+    's1.c3.desc':'It leads to lost brand trust and pilot casualties, and becomes a structural bottleneck for scaling UAM services.',
+    's1.flow.l':'As-is · Emergency response flow',
+    's1.flow':'Failure → look it up on an iPad or book → delayed response → leave the ATC-agreed route → <strong>danger</strong> → <strong>lower flight completion</strong> → <strong>lower aircraft sales and utilization</strong>',
     's2.title':'Goal',
-    'kpi1':'Safe Mission Completion Rate<br>Target (high-load scenarios)','kpi2':'Avg. Task Completion Time<br>Reduction Target','kpi3':'NASA-TLX<br>Cognitive Load Reduction',
-    's2.inp':'Input (Validation Metrics)','s2.i1':'Task completion time <strong style="color:var(--text)">−25%</strong>','s2.i2':'First-pass success rate <strong style="color:var(--text)">+20%</strong>','s2.i3':'Glance Time <strong style="color:var(--text)">−30%</strong>','s2.i4':'NASA-TLX <strong style="color:var(--text)">−15 points</strong>','s2.i5':'2s+ off-road glance <strong style="color:var(--text)">−40%</strong>',
-    's2.out':'Output (Business Impact)','s2.o1':'High-load Safe Mission Completion Rate <strong style="color:var(--text)">95%+</strong>','s2.o2':'Pilot error rate reduction in complex airspace / weather avoidance','s2.o3':'Pilot survey "instrument comprehension & system trust" <strong style="color:var(--text)">+20pt</strong>','s2.o4':'Evidence to adopt new Flypad UI as standard cockpit configuration',
-    's2.essence':'<strong>Core Goal:</strong> When visual information floods the display during critical flight segments (emergency instruments, rerouting, bird strike), <strong>surface only the information needed for that OODA stage first</strong> and defer the rest — improving decision speed and accuracy.',
-    's3.title':'Data Analysis',
-    's3.qual.title':'Qualitative — Pilot Interview Insight Response Strength',
-    'i1':'"I have to re-evaluate which information to look at first every single time."','i2':'"Critical warnings get buried in surrounding information."','i3':'"The higher the workload, the more my eyes jump between instruments."','i4':'"Maintaining situational awareness as a single pilot is very difficult."',
-    's3.quant.title':'Quantitative — High-load Segment Performance Metrics',
-    'p1':'2s+ off-road<br>glance rate','p2':'Judgment delay<br>increase','p3':'Input error<br>increase','p4':'Retry count<br>increase',
-    's3.scenario.title':'Scenario-Level High-load Impact',
-    'th.s':'Scenario','th.m':'Metric','th.base':'Baseline UI','th.hi':'High-load','th.src':'Source',
-    'sc1':'Takeoff/Landing','sc1m':'Off-road glance rate','sc1s':'Eye-tracking',
-    'sc2':'Alert processing','sc2m':'Alert ignore rate','sc2s':'NASA-TLX',
-    'sc3':'Avoidance maneuver','sc3m':'Error rate','sc3s':'Single-pilot',
-    's3.conclusion':'<strong>Conclusion:</strong> Cross-analyzing quantitative data (2.5× gaze cycle increase) and qualitative data (alert burial feedback) confirms a <strong>bottleneck at the Orient–Decide stages of the OODA loop</strong>.',
-    's4.title':'Finding the Problem',
-    'ooda1':'Observe','ooda1d':'Sensor/instrument data intake. Gaze cycle 2.5× increase under high load.',
-    'ooda2':'Orient','ooda2d':'Information interpretation & situational assessment. Information search cost spikes from clutter.','ooda2b':'Key Bottleneck',
-    'ooda3':'Decide','ooda3d':'Action decision. Judgment delay +22%, error rate +15%.','ooda3b':'Key Bottleneck',
-    'ooda4':'Act','ooda4d':'Control input execution. Wrong decisions propagate directly as input errors.',
-    's4.statement':'Information needed for real-time judgment is not presented at the right timing or priority.',
-    's4.metrics.q':'How do we improve<br>our key metrics?',
-    's4.m1':'Achieve Safe Mission Completion Rate of 95%',
-    's4.m2':'Reduce NASA-TLX cognitive load by −15pt',
-    's5.title':'Hypothesis','s5.hyp':'If a <em>context-aware auto-correction UI</em> is applied, OODA transition time will be reduced by <em>25%</em> and error rate will decrease by <em>40%</em>.',
-    's5.map.title':'OODA Stage × Problem–Hypothesis–KPI Mapping',
-    'hm.comp':'Component','hm.prob':'Problem','hm.hyp':'Hypothesis','hm.kpi':'Validation KPI',
-    'hm1p':'Info overload','hm1h':'Priority surfacing','hm1k':'Glance time ↓25%',
-    'hm2p':'Gaze jumping','hm2h':'Context grouping','hm2k':'SA score ↑20%',
-    'hm3p':'Judgment delay','hm3h':'Predictive assist','hm3k':'Error rate ↓40%',
-    'h1.t':'Auto-alignment Hypothesis','h1.b':'If key information is automatically aligned to the foreground based on OODA stage and flight phase (airspace complexity, alert level), pilot Reaction Time will decrease and First-pass Success Rate will improve significantly.',
-    'h2.t':'Situational Emphasis & Autocorrection Hypothesis','h2.b':'Applying Autocorrection Strategy (color/layer/label/icon redesign) to frequently misread information (altitude constraints, avoidance advisories, weather) will reduce misinterpretation, retry count, and 2s+ off-road glance rate.',
-    'h3.t':'Overall Cognitive Load Hypothesis','h3.b':'The FLYpad UX combining H1+H2 will reduce subjective cognitive load (NASA-TLX) vs. existing cockpit UI, while maintaining or improving situational awareness (SA) and system trust.',
+    'kpi1.n':'~32s',
+    'kpi1':'<strong>Input · Lost communication</strong><br>Shorter route recovery time<br>VR record with the existing panel (goal: reduce)',
+    'kpi2.n':'1s',
+    'kpi2':'<strong>Input · Power failure</strong><br>Emergency recognition → first action<br>Helicopter certification assumption (cruise); measured 2–3s',
+    'kpi3':'<strong>Output</strong><br>Higher VR simulation flight completion rate<br>Business outcome goal',
+    's2.note':'※ 1 second is a general aviation reference, not a project measurement, and has limits when applied to UAM validated with a 1:6 drone UI. Sources: UK CAA Paper 99001 · NLR study (AIN, 2014)',
+    's3.title':'Cause Analysis',
+    's3.lead':'<strong>Why does the response take so long?</strong> The emergency-response medium did not react to the situation, so recovery was slow.',
+    's3.c1.num':'Cause 1 · Defined as the core problem','s3.c1.name':'An analog, non-responsive response medium',
+    's3.c1.desc':'When something failed, pilots used to check flight logs and books; today they look up the fix on an iPad.<br><br><strong>Response time to engine failure (hover):</strong> allowed 0.5–1.2s, actual 2–3s. 22 of 151 single-engine helicopter engine-failure accidents involved delayed action. (EASA, 32 countries, 2000–2011)',
+    's3.c2.num':'Cause 2','s3.c2.name':'Manuals can&rsquo;t be searched in an emergency',
+    's3.c2.desc':'Even with very little time, pilots had to check and search the manual item by item.<br><br><strong>Time to find the emergency checklist:</strong> paper QRH 56.2s / 68.6s, digital 17.2s / 14s. (Massey Univ., 20 T-6C pilots in a simulator)',
+    's3.c3.num':'Cause 3','s3.c3.name':'Speed limits when talking to ATC',
+    's3.c3.desc':'In an emergency pilots receive instructions from the tower, but there is often not enough time to talk first and then decide.<br><br><strong>ATC voice response:</strong> 4.0–6.5s. Voice error rate rose from 17.1% (4 aircraft) to 22.8% (12 aircraft). (NASA AIAA 2023, 12 PPL pilots)',
+    's4.title':'Problem',
+    's4.statement':'Because the response medium isn&rsquo;t responsive,<br>emergency response takes too long.',
+    's4.detail':'Lost communication is measured by <strong>time to return to a safe route</strong>, power failure by <strong>time to first action</strong>. The user is a <strong>single UAM pilot</strong> flying without a co-pilot.',
+    's5.title':'Hypothesis &amp; Research',
+    's5.hyp':'If the UX cockpit panel is designed to be <em>responsive</em>, pilots&rsquo; <em>route recovery time</em> after an emergency (lost communication) and <em>time to first action</em> (power failure) will go down.',
+    's5.verify':'<strong>Validation:</strong> Route recovery time was measured in VR simulation. Three pilots (fixed-wing, rotary-wing, 1:6 drone) compared the existing and responsive panels under the same scenario, time limit, and route.',
+    's5.ut.h':'UT process · Pilot research',
+    's5.ut1':'In-depth interviews (pilots)',
+    's5.ut2':'Shadowing (observation) by pilot and situation',
+    's5.ut3':'Measured route recovery time after a hazard',
+    's5.req.h':'Requirements conflicted',
+    's5.req1':'<strong>Avionics team (full digitalization):</strong> &ldquo;Everything runs on electricity anyway, so going fully digital is unavoidable. Physical control pads make the build design complicated.&rdquo;',
+    's5.req2':'<strong>Pilots (14–30 years, helicopter and airliner):</strong> &ldquo;There are minimum essential controls that must stay physical. We often operate by feel without looking. If it&rsquo;s all touch, how would I know what I&rsquo;m touching?&rdquo;',
+    's5.fig':'<strong>Pilot interview structure</strong> — 60–90 minute sessions with fixed- and rotary-wing pilots, covering before flight, boarding, takeoff, flight, landing, and parking.',
+    's5.dir.h':'Solution direction',
+    's5.dir1':'Make emergency responses responsive, except for the minimum physical functions',
+    's5.dir2':'<strong>How it responds:</strong> the HMI detects the emergency and tells the pilot first; once the pilot decides, the system handles whatever it can.',
+    's5.scope.h':'Scope · Kept as physical controls',
+    's5.scope1':'Power on / off','s5.scope2':'Engine control','s5.scope3':'Flaps extend / retract',
     's6.title':'Execution',
-    's6.method':'<strong>A/B Experiment Design:</strong> Without Autocorrection Strategy (Control) vs. With (Variant) — same mission and route comparison. Strategy: build a system that <strong>proactively surfaces needed information by flight context</strong> to achieve Zero-Search cost for pilots.',
-    'a1.t':'Information Architecture Redesign — OODA-based Layout','a1.b':'By flight phase (pre-takeoff prep – climb – cruise – approach – landing) and OODA stage, only must-see information is placed in the primary layer; everything else moves to secondary/tertiary. Example: approach/landing phase surfaces speed/altitude/runway alignment/alerts; low-priority terrain/traffic is compressed and layered.',
-    'a2.t':'Visual Priority Weighting for Key Information','a2.b':'Color, contrast, position, motion, and icon size distinguish task-critical information from the rest. High-risk alerts and mode change info are placed near the HUD centerline so they\'re perceptible even in eyes-out conditions.',
-    'a3.t':'Autocorrection Strategy Application','a3.b':'Visual correction applied to frequently misread elements (altitude profiles, path deviation, wind direction, avoidance advisories). Example: in strong crosswind zones, heading bug, wind vector, and bank angle are visualized as one grouped unit. Anticipatory cues added at error-prone segments so pilots confirm intent/mode state before mistakes.',
-    'a4.t':'Cognitive Load Validation of Screen Structure','a4.b':'Fitts law / glance path checked per flow based on information density, gaze path, and required confirmation points. Screen transitions and operations per single task minimized. NASA-TLX, eye-tracking, and task performance data used to compare cognitive load across design variants.',
-    's6.dev':'Engineering Collaboration','s6.dev1':'Agreed on auto-correction trigger activation thresholds in real-time flight data','s6.dev2':'Co-designed information priority exposure logic accounting for latency',
-    's6.design':'Design Team Collaboration','s6.des1':'Designed 4-level information priority hierarchy within OODA-based layout','s6.des2':'Built visual system optimized for high-load flight operations',
-    's7.title':'Results',
-    'r1.d':'Safe Mission Completion Rate','r1.s':'High-load scenarios achieved · Input improvements directly linked to Output',
-    'r2.d':'Illusion-prone Segment Error Rate','r2.s':'15% → 7.5% · Autocorrection Strategy effect',
-    'r3.d':'NASA-TLX Cognitive Load','r3.s':'50 → 35 pts · SA score +18%',
-    'r4.d':'Instrument Comprehension & Trust','r4.s':'Pilot survey basis · Evidence for standard Flypad UI adoption',
-    's7.ab.title':'A/B Test — Baseline UI vs. Auto-correction UI',
-    'ab.base':'Baseline UI','ab.impr':'Auto-correction UI',
-    'abm1':'Mission Success Rate (%)','abm2':'First-pass Success Rate (%)','abm3':'Error Rate (%)','abm4':'2s+ Off-road Glance (%)','abm5':'NASA-TLX (0–100)','abm6':'Reaction Time (s)',
-    's7.io.title':'Input → Output Connection Validation',
-    'io.inp':'Input Metric','io.ab':'A/B Result','io.out':'Output Impact',
-    'io1i':'Task time −25%','io1o':'Safe Completion 95%↑',
-    'io2i':'First-pass +20%','io2o':'Error rate −50%',
-    'io3i':'Glance −30%','io3o':'Trust score +20pt',
-    'io4i':'NASA-TLX −15pt','io4o':'Mission success rate↑',
-    's7.summary':'<strong>Core Achievement:</strong> Extended cockpit UX from a "visually appealing screen" to a <strong>system that supports judgment</strong>. A/B testing verified that Input improvements (−25% reaction time) directly translated to Output (95% mission completion rate), proving both operational safety and business viability for single-pilot operations.',
-    's8.title':'Lessons Learned',
-    'l1.h':'Designing the moment of psychological arrival is the trust lever in complex domains','l1.p':'Designing the <strong>\'psychological arrival point\'</strong> that matches user cognitive flow — rather than technical sophistication — is the core lever for building business trust in complex domains. The UX role is creating a state where pilots never need to search.',
-    'l2.h':'Data-driven decision making: structuring surface-level discomfort into measurable metrics','l2.p':'Structuring surface-level discomfort into measurable cognitive load metrics (NASA-TLX, Glance Time, Reaction Time) to solve problems in a <strong>logical framework</strong>. Quantifying qualitative insights as response strength (%) and cross-validating with quantitative data to pinpoint the OODA bottleneck was the starting point for resolution.',
+    's6.lead':'<strong>I kept the minimum functions as physical controls and proposed responsive emergency handling.</strong>',
+    'st1.num':'Strategy 01','st1.name':'Information re-layout',
+    'st1.desc':'Once a state is detected, the HMI brings up the right information and action order instead of making the pilot search the manual.<br><br><strong>With:</strong> pilots (helicopter, airliner, drone)',
+    'st2.num':'Strategy 02','st2.name':'Visual hierarchy',
+    'st2.desc':'The first line of each modal shows one instruction in large type, and states and actions are separated by color and size.<br><br><strong>With:</strong> Design team · Avionics team · pilots',
+    'st3.num':'Strategy 03','st3.name':'Auto-correction vs. manual handling',
+    'st3.desc':'The system sends error codes, cuts power, and corrects the route; the pilot confirms or stops it.<br><br><strong>With:</strong> Avionics team',
+    's6.asis.l':'As-is · Research — based on the 1:6 drone control UI',
+    's6.asis.p':'I re-laid out the information from the existing control pad and combined physical and digital controls.',
+    's6.asis.fig':'<strong>As-is</strong> — information re-layout research (top left), physical/digital control layout (top right), and the pop-up panel based on the existing drone control pad (bottom).',
+    's6.tobe.l':'To-be · UX cockpit panel (responsive)',
+    's6.tobe.fig1':'<strong>Home screen</strong> — flight schedule, map, and weather on top; Mode Setting, Pilot Mode, Engage Status, Notice, Route, and Checklist re-laid out below.',
+    's6.tobe.fig2':'<strong>Common · Information re-layout</strong> — aircraft detail mini modal',
+    's6.tobe.fig3':'<strong>A1 · Lost ATC communication · Return</strong> — key screen',
+    's7.title':'Screen Flow',
+    's7.lead':'<strong>I connected the screen flows for both emergencies with a four-step modal structure.</strong> The shared structure is state → decision → handling → return/close, and every modal has a &ldquo;Go to manual&rdquo; link.',
+    's7.a.h':'A · Lost ATC communication · Return',
+    's7.a1':'Receive agreed route → wait for Accept → auto route correction → normal flight + route return',
+    's7.a2':'No route: A6 route suggestion. No response: A5 → A7 emergency landing (assisted flight)',
+    's7.b.h':'B · Power failure · Landing',
+    's7.b1':'Auto-handles error code transmission, power cut, and engine separation → emergency landing guidance',
+    's7.b2':'Press and hold 2s to stop and fly manually; [Resume auto handling] continues from the stopped item',
+    's7.a.l':'A · Lost ATC communication · Return',
+    'fa1':'<strong>A1</strong> · Lost ATC communication','fa2':'<strong>A2</strong> · Checklist','fa3':'<strong>A3</strong> · Route received · Accept',
+    'fa4':'<strong>A4</strong> · Auto route correction','fa5':'<strong>A5</strong> · Response check (no response)','fa6':'<strong>A6</strong> · Route suggestion (no route)',
+    'fa7':'<strong>A7</strong> · Emergency landing · Assisted flight',
+    's7.b.l':'B · Power failure · Landing',
+    'fb1':'<strong>B1</strong> · Auto handling','fb2':'<strong>B2</strong> · Press and hold to stop','fb3':'<strong>B3</strong> · Manual control','fb4':'<strong>B4</strong> · Emergency landing guidance',
+    's7.read':'<strong>How to read it:</strong> A1 → A2 → A3 → A4 is the main flow; with no route it branches to A6, and with no response to A5 → A7. Pressing [Resume auto handling] in B3 returns to B1 from the stopped item, and when handling finishes it moves to B4 landing guidance. (Click an image to enlarge)',
+    's8.title':'Results',
+    's8.lead':'<strong>In VR comparison tests, route recovery time fell by about 25%.</strong>',
+    'r1.n':'32s → 24s','r1.d':'About 25% faster route recovery','r1.s':'From lost communication to safe route return · VR record (approximate)',
+    'r2.n':'3 pilots','r2.d':'2 scenarios × 3 runs each','r2.s':'Airliner, helicopter, and 1:6 drone pilots · existing vs. responsive panel · same emergency, time limit, and route',
+    's8.limit':'<strong>Limits and next steps:</strong> These are results from a small VR test. Real-flight validation is needed, along with precise timing and measurement of time to first action.',
+    's8.fig':'<strong>VR simulator</strong> — pilots flew the same emergency in VR on a wooden mock-up and hard frame to compare the two panels.',
+    's9.title':'Lessons',
+    'l1.h':'Factor customer value into priorities',
+    'l1.p':'<strong>Going forward:</strong> I will gather requirements through collaboration, but set priorities by also weighing how much each item solves the core problem (customer value).',
+    'l2.h':'Make pre-UT dense and varied',
+    'l2.p':'<strong>Going forward:</strong> In physical environments with many variables, I will design varied pre-UTs, collect real data in the main experiment, and fill gaps with field tests.',
+    'l3.h':'Check edge cases for conflicts first',
+    'l3.p':'<strong>Going forward:</strong> Before finalizing the plan, I will check that edge cases and branches don&rsquo;t conflict with each other.',
     'next.label':'Next Case Study',
-    'footer.back':'← Projects',
-    's5.strat.title':'3 Execution Strategies',
-    'st1.name':'Automated Info Prioritization',
-    'st1.desc':'Auto-sort critical data to the foreground based on OODA phase and flight conditions — targeting Zero-Search information access for every pilot.',
-    'st2.name':'Autocorrection UI Design',
-    'st2.desc':'Redesign color, layers, labels, and icons for frequently misread data (altitude, weather, avoidance advisories) — eliminating misinterpretation at source.',
-    'st3.name':'Threshold-Based Alert System',
-    'st3.desc':'Trigger multimodal (audio + visual) alerts automatically when rule-based thresholds are reached — so pilots never miss critical signals without actively checking.',
-    'bchart.title':'Baseline UI',
-    'bchart.legend':'Baseline UI',
-    'bchart.x1':'Mission Success Rate',
-    'bchart.x2':'Error Rate',
-    'bchart.x3':'Off-road Glance',
-    'bchart.x4':'First-pass Success Rate',
-    'bchart.rt':'Reaction Time',
-    'bchart.def.title':'Definition of NASA-TLX:',
-    'bchart.def.body':'A widely used metric developed by NASA to quantify the cognitive and emotional workload a pilot experiences while performing a task.<br>A lower value indicates the display is easier to understand, with less burden on decision-making and operation.',
-    'heatmap.title':'Heatmap of Metric Degradation by Scenario',
-    'hm.c1':'Off-road',
-    'hm.c2':'Error Rate',
-    'hm.c3':'Judgment Delay',
-    'hm.c4':'Alert Ignored',
-    'hm.danger':'Danger',
-    'hm.high':'High',
-    'hm.normal':'Normal',
-    'hm.r1':'Takeoff/Landing',
-    'hm.r2':'Rerouting',
-    'hm.r3':'Weather Avoidance',
-    'hm.r4':'Alert Handling',
-    'ctx.risk':'Current Risk',
-    'strat.n1':'Strategy 01',
-    'strat.n2':'Strategy 02',
-    'strat.n3':'Strategy 03'
+    'footer.back':'← Projects'
   };
 
   let lang = 'en';
@@ -1177,5 +803,7 @@
     if(hero){toc.style.opacity='0';toc.style.visibility='hidden';new IntersectionObserver(es=>{const v=!es[0].isIntersecting;toc.style.opacity=v?'1':'0';toc.style.visibility=v?'visible':'hidden';toc.style.pointerEvents=v?'auto':'none';},{threshold:0.05}).observe(hero);}
   })();
   </script>
+  <div id="lb" aria-hidden="true"><img alt="" /></div>
+  <script>(function(){const lb=document.getElementById('lb');const lbi=lb.querySelector('img');document.querySelectorAll('.fig img').forEach(i=>i.addEventListener('click',()=>{lbi.src=i.src;lb.classList.add('on');}));lb.addEventListener('click',()=>lb.classList.remove('on'));addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on');});})();</script>
 </body>
 </html>
