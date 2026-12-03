@@ -434,6 +434,7 @@
     }
   </style>
   <script src="image-protect.js" defer></script>
+  <script src="lang-persist.js" defer></script>
   <script src="/analytics.js" defer></script>
 </head>
 <body>
@@ -465,35 +466,35 @@
     <img class="cs-hero-img" src="./thumb-pickaround.jpg" alt="" />
     <div class="cs-hero-number" aria-hidden="true">04</div>
 
-    <p class="cs-hero-sub" data-i18n="hero.sub">Noterindas · Seafood Commerce · 2025</p>
-    <div class="cs-eyebrow" data-i18n="hero.eyebrow">Seasonality Commerce · Information Asymmetry · Conversion</div>
+    <p class="cs-hero-sub" data-i18n="hero.sub">PickAround · 수산물 제철 주문 서비스 · 2024.12 – 2025.12</p>
+    <div class="cs-eyebrow" data-i18n="hero.eyebrow">B2C 커머스 · 퍼널 설계 · A/B 테스트</div>
 
     <h1 data-i18n="hero.h1">
-      제철 어종 <em>재구매율 최적화</em> 케이스
+      퍼널마다 어종 정보를 보여주고<br><em>장바구니 이탈률 70% → 52%</em>로 줄이기
     </h1>
 
     <p class="cs-hero-question" data-i18n="hero.question">
-      배달앱 수수료와 높은 이탈률로 악화되던 수익구조를 개선하기 위해,
-      수산물 구매에서 가장 큰 장벽이던 '제철·신선도 정보 비대칭'을
-      자사몰 경험 설계로 해소한 프로젝트입니다.
+      자사몰 신규 유저의 88%가 구매 전에 이탈해, 퍼널 단계마다 어종 정보를 제공했습니다.
+      후기 중심 탐색과 제철 정보 중심 탐색을 A/B 테스트로 비교했고,
+      주문 전환율이 22%에서 34%로(+12%p) 올랐습니다.
     </p>
 
     <div class="cs-hero-meta">
       <div>
         <div class="meta-label" data-i18n="meta.role.l">Role</div>
-        <div class="meta-val" data-i18n="meta.role.v">Product Owner</div>
+        <div class="meta-val" data-i18n="meta.role.v">Product Owner · 기여도 85%</div>
       </div>
       <div>
         <div class="meta-label" data-i18n="meta.period.l">Period</div>
-        <div class="meta-val">2025.01 – 2025.12</div>
+        <div class="meta-val">2024.12 – 2025.12</div>
       </div>
       <div>
-        <div class="meta-label" data-i18n="meta.domain.l">Domain</div>
-        <div class="meta-val" data-i18n="meta.domain.v">Seafood Commerce</div>
+        <div class="meta-label" data-i18n="meta.team.l">Team</div>
+        <div class="meta-val" data-i18n="meta.team.v">풀스택 1 · UX 디자이너 1</div>
       </div>
       <div>
         <div class="meta-label" data-i18n="meta.tools.l">Tools</div>
-        <div class="meta-val" data-i18n="meta.tools.v">Interview · Funnel Analysis · A/B Test · Cohort</div>
+        <div class="meta-val" data-i18n="meta.tools.v">SQL · Python · Amplitude · GA4 · Jira</div>
       </div>
     </div>
   </section>
@@ -506,53 +507,36 @@
       <div class="cs-section-num">01</div>
       <h2 class="cs-section-title" data-i18n="s1.title">배경 <em>·</em> Background</h2>
 
-      <!-- Background Image 01 -->
+      <p class="cs-p" data-i18n="s1.lead"><strong>자사몰 신규 유저의 88%가 구매 전에 이탈하고 있었습니다.</strong></p>
+
+      <div class="strategies">
+        <div class="strat-card">
+          <div class="strat-num" data-i18n="s1.c1.num">4분기 목표</div>
+          <div class="strat-name" data-i18n="s1.c1.name">자사몰 주문 1일 200건 달성</div>
+          <div class="strat-desc" data-i18n="s1.c1.desc">배달앱 수수료 20% 부담을 줄이기 위해 자사몰을 런칭했습니다. 일일 120~150건인 주문 건수를 개선하는 것이 목표였습니다. 원산지 유통구조는 이미 7단계에서 2단계로 줄여 둔 상태였습니다.</div>
+        </div>
+        <div class="strat-card">
+          <div class="strat-num" data-i18n="s1.c2.num">현재 상태</div>
+          <div class="strat-name" data-i18n="s1.c2.name">신규 유저의 88%가 구매 전 이탈</div>
+          <div class="strat-desc" data-i18n="s1.c2.desc">제철·산지·식감 정보 없이 낯선 어종을 고르기 어려웠습니다. UT 10명 중 8명이 입고 시점을 묻고, 제철 어종에 대해 질문했습니다.</div>
+        </div>
+        <div class="strat-card">
+          <div class="strat-num" data-i18n="s1.c3.num">비즈니스 리스크</div>
+          <div class="strat-name" data-i18n="s1.c3.name">배달앱 의존 구조의 한계</div>
+          <div class="strat-desc" data-i18n="s1.c3.desc">매달 순수익의 최대 20%를 수수료로 지출했습니다. 지점을 늘려도 배달 권역 한계 때문에 배달앱 입점만으로는 매출을 키울 수 없었습니다.</div>
+        </div>
+      </div>
+
       <div class="cs-bg-img">
         <img src="./Pickaround/bg-01.jpg" alt="수산물 유통 구조 — 어라운드 개선 전후" />
       </div>
-
-      <p class="cs-p" data-i18n="s1.p1">
-        어라운드는 자체 상품 판매로 원산지 유통 구조를 <strong>7단계에서 2단계로 단축</strong>하며
-        가격 경쟁력을 확보했지만, 실제 판매의 상당 부분이 배달앱에 묶여 있어
-        수수료 20%가 원가 절감 효과를 상쇄하고 있었습니다.
-      </p>
-
-      <!-- Background Image 02 -->
       <div class="cs-bg-img fixed-ratio">
         <img src="./Pickaround/bg-02.jpg" alt="지역적 특성을 바탕으로 한 거점센터 확장 전략" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;" />
       </div>
 
-      <p class="cs-p" data-i18n="s1.p2">
-        광진구·성동구·동대문구 등 서울 내 지점 확장을 준비하면서,
-        배달 가능 주소에 종속되지 않는 <strong>온라인 통합 주문 시스템</strong>이 사업적으로 필수인 상황이었습니다.
-      </p>
-
-      <div class="cs-two-col">
-        <div class="cs-col-card">
-          <h4 data-i18n="s1.bm">비즈니스 모델</h4>
-          <ul>
-            <li data-i18n="s1.bm1">직접 소싱 기반의 자사 상품 판매</li>
-            <li data-i18n="s1.bm2">유통 원가 절감 후 배달앱·자사몰 병행 판매</li>
-            <li data-i18n="s1.bm3">서울 권역별 오프라인 지점 확대 예정</li>
-            <li data-i18n="s1.bm4">배달 주소 한계를 넘는 통합 주문 구조 필요</li>
-          </ul>
-        </div>
-        <div class="cs-col-card">
-          <h4 data-i18n="s1.risk">핵심 리스크</h4>
-          <ul>
-            <li data-i18n="s1.r1">배달앱 의존 시 매월 순수익의 최대 20% 수수료 부담</li>
-            <li data-i18n="s1.r2">배달앱 회·초밥 카테고리 경쟁으로 유입 단계 이탈 74%</li>
-            <li data-i18n="s1.r3">지점 확대 시 배달권역 외 주문 수용 불가</li>
-            <li data-i18n="s1.r4">자사몰 전환 실패 시 지속 가능한 성장 구조 붕괴</li>
-          </ul>
-        </div>
-      </div>
-
+      <div class="ctx-label" data-i18n="s1.flow.l">AS-IS · 자사몰 구매 전 이탈 흐름</div>
       <div class="cs-callout">
-        <p data-i18n="s1.conclusion">
-          <strong>Business Insight:</strong> 유통 단계 축소로 확보한 경쟁력은 존재했지만,
-          이를 수익으로 연결하려면 반드시 <strong>플랫폼 의존도를 낮추고 자사몰 전환율을 높여야</strong> 했습니다.
-        </p>
+        <p data-i18n="s1.flow">자사몰 진입 → 제철·산지·식감 정보 없음 → 탐색만 길어짐 → 장바구니에 담지 못한 채 이탈 → <strong>구매 전 이탈 88%</strong></p>
       </div>
     </section>
 
@@ -563,310 +547,43 @@
 
       <div class="cs-stats">
         <div class="cs-stat">
-          <div class="cs-stat-num">+10%p</div>
-          <div class="cs-stat-label" data-i18n="kpi1">제철 정보 콘텐츠 조회 및<br>장바구니 담기 CTR 상승</div>
+          <div class="cs-stat-num">70%</div>
+          <div class="cs-stat-label" data-i18n="kpi1"><strong>Input</strong> · 장바구니 이탈률 감소<br>현재 이탈률 (감소가 목표)</div>
         </div>
         <div class="cs-stat">
-          <div class="cs-stat-num">+12%p</div>
-          <div class="cs-stat-label" data-i18n="kpi2">자사몰 주문전환율<br>CVR 상승</div>
+          <div class="cs-stat-num">22%</div>
+          <div class="cs-stat-label" data-i18n="kpi2"><strong>Output</strong> · 주문 전환율 상승<br>기준 전환율 · 주문 건수 목표 1일 200건</div>
         </div>
         <div class="cs-stat">
-          <div class="cs-stat-num">32%</div>
-          <div class="cs-stat-label" data-i18n="kpi3">30일 재구매율 달성</div>
+          <div class="cs-stat-num">48</div>
+          <div class="cs-stat-label" data-i18n="kpi3"><strong>보조 지표</strong> · 기준 NPS<br>홈 진입 → 장바구니 리드타임 기준 32분</div>
         </div>
-      </div>
-
-      <div class="cs-two-col">
-        <div class="cs-col-card accent-border">
-          <h4 class="accent" data-i18n="s2.inp">Input (선행 지표)</h4>
-          <ul>
-            <li data-i18n="s2.i2"><strong>장바구니 담기 CTR 10%p 개선</strong></li>
-            <li data-i18n="s2.i1" style="color:var(--text-3)">제철 콘텐츠 조회수 상승</li>
-            <li data-i18n="s2.i3" style="color:var(--text-3)">콘텐츠 조회 후 장바구니 이탈률 감소</li>
-            <li data-i18n="s2.i4" style="color:var(--text-3)">탐색 비용 최소화 여부 검증</li>
-          </ul>
-        </div>
-        <div class="cs-col-card accent-border">
-          <h4 class="accent" data-i18n="s2.out">Output (성과 지표)</h4>
-          <ul>
-            <li data-i18n="s2.o1"><strong>자사몰 주문전환율(CVR) 12%p 상승</strong></li>
-            <li data-i18n="s2.o2" style="color:var(--text-3)"><strong>30일 재구매율 32% 달성</strong></li>
-            <li data-i18n="s2.o3" style="color:var(--text-3)"><strong>수익성 기반 마련 및 Unit Economics 개선</strong></li>
-            <li data-i18n="s2.o4" style="color:var(--text-3)">자사몰 중심 확장 전략 유효성 검증</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="cs-callout">
-        <p data-i18n="s2.method">
-          <strong>Validation Plan:</strong> 제철 콘텐츠 노출군과 비노출군의 장바구니·CVR 차이를 비교하는 A/B 테스트,
-          장바구니 증가 코호트의 재구매 추적, 퍼널 단계별 드롭오프 분석으로 사업 임팩트를 연결했습니다.
-        </p>
       </div>
     </section>
 
-    <!-- 03 ROOT CAUSE -->
+    <!-- 03 CAUSE -->
     <section class="cs-section" id="s3">
       <div class="cs-section-num">03</div>
-      <h2 class="cs-section-title" data-i18n="s3.title">원인 분석 <em>·</em> Data Analysis</h2>
+      <h2 class="cs-section-title" data-i18n="s3.title">원인 분석 <em>·</em> Cause Analysis</h2>
 
-      <!-- User Segments -->
-      <h3 style="font-family:'Lexend',sans-serif;font-size:12px;font-weight:600;color:var(--text-3);letter-spacing:0.14em;text-transform:uppercase;margin:0 0 16px;" data-i18n="s4.seg.title">사용자 세그먼트</h3>
-      <div class="segments" style="margin-bottom:16px;">
-        <div class="segment-card">
-          <div class="seg-icon">🐟</div>
-          <div class="seg-name" data-i18n="s4.seg1">단품 어종 구매자</div>
-          <div class="seg-desc" data-i18n="s4.seg1d">어종 중심 구매, 정보 탐색은 짧지만 확신이 중요</div>
+      <p class="cs-p" data-i18n="s3.lead"><strong>왜 장바구니에 담지 못하거나, 담고도 주문하지 않을까?</strong> 퍼널 데이터(SQL), 코호트 분석, 뎁스 인터뷰, VOC 수집·분석(Python)으로 원인을 세 가지로 좁혔습니다.</p>
+
+      <div class="strategies">
+        <div class="strat-card" style="outline:1px solid var(--accent);">
+          <div class="strat-num" data-i18n="s3.c1.num">원인 1 · 검증 대상 ① 실험군 A</div>
+          <div class="strat-name" data-i18n="s3.c1.name">뭘, 얼마나 주문해야 할지 몰라서</div>
+          <div class="strat-desc" data-i18n="s3.c1.desc">&ldquo;지금 제철이 뭔지도 모르겠고, 양의 기준이 대·중·소로 주관적이라 먹는 인원에 비해 부족할까봐 걱정됩니다.&rdquo; — VoC</div>
         </div>
-        <div class="segment-card">
-          <div class="seg-icon">🎉</div>
-          <div class="seg-name" data-i18n="s4.seg2">4인 이상 이벤트 구매</div>
-          <div class="seg-desc" data-i18n="s4.seg2d">양과 구성 중심, 실패 비용이 높아 후기 의존도가 큼</div>
+        <div class="strat-card">
+          <div class="strat-num" data-i18n="s3.c2.num">원인 2</div>
+          <div class="strat-name" data-i18n="s3.c2.name">구성이 맘에 드는 게 없어서</div>
+          <div class="strat-desc" data-i18n="s3.c2.desc">&ldquo;모둠으로 주문하면 어떤 구성으로 오는지, 제철은 없고 뻔한 광어 우럭 연어만 있는 건 아닌지 몰라서 사장님한테 맨날 전화해요.&rdquo; — VoC</div>
         </div>
-        <div class="segment-card target">
-          <div class="seg-icon">🍶</div>
-          <div class="seg-name">
-            <span data-i18n="s4.seg3">2인 식사(반주)</span>
-            <span class="target-badge">Target</span>
-          </div>
-          <div class="seg-desc" data-i18n="s4.seg3d">1–2주 주기 반복 구매, 구성·양 민감도 높고 선택 피로가 큼</div>
+        <div class="strat-card">
+          <div class="strat-num" data-i18n="s3.c3.num">원인 3 · 검증 대상 ② 실험군 B</div>
+          <div class="strat-name" data-i18n="s3.c3.name">리뷰가 믿음직스럽지 않아서</div>
+          <div class="strat-desc" data-i18n="s3.c3.desc">유저 인터뷰 48명에게 회를 고르기 전 리뷰를 어디서 찾는지 물었더니, 배달앱·네이버맵·지인 추천·유튜브·블로그 등으로 흩어져 있었습니다. (인원은 응답 비율로 환산한 추정치)</div>
         </div>
-      </div>
-
-      <!-- 시간대별 결제 히트맵 차트 -->
-      <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:14px;padding:28px 32px;margin:0 0 24px;">
-        <div style="font-size:10px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:8px;" data-i18n="chart1.label">시간대별 결제 집중 분포</div>
-        <div style="font-family:'Lexend',sans-serif;font-size:20px;font-weight:700;color:var(--text);margin-bottom:4px;" data-i18n="chart1.title">오후 5시–10시 결제 히트맵</div>
-        <div style="font-size:12px;color:var(--text-3);margin-bottom:24px;" data-i18n="chart1.sub">목/금/토 오후 5–9시 구간에 결제 데이터 집중 → 계획된 식사 구매 패턴</div>
-        <svg viewBox="0 0 620 220" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;overflow:visible;">
-          <!-- Y-axis grid lines & labels -->
-          <line x1="48" y1="10"  x2="608" y2="10"  stroke="rgba(255,255,255,.06)" stroke-width="1"/>
-          <line x1="48" y1="57"  x2="608" y2="57"  stroke="rgba(255,255,255,.06)" stroke-width="1"/>
-          <line x1="48" y1="104" x2="608" y2="104" stroke="rgba(255,255,255,.06)" stroke-width="1"/>
-          <line x1="48" y1="151" x2="608" y2="151" stroke="rgba(255,255,255,.06)" stroke-width="1"/>
-          <line x1="48" y1="198" x2="608" y2="198" stroke="rgba(255,255,255,.06)" stroke-width="1"/>
-          <text x="40" y="14"  text-anchor="end" fill="#5A5A66" font-size="11" font-family="Inter,sans-serif">200</text>
-          <text x="40" y="61"  text-anchor="end" fill="#5A5A66" font-size="11" font-family="Inter,sans-serif">150</text>
-          <text x="40" y="108" text-anchor="end" fill="#5A5A66" font-size="11" font-family="Inter,sans-serif">100</text>
-          <text x="40" y="155" text-anchor="end" fill="#5A5A66" font-size="11" font-family="Inter,sans-serif">50</text>
-          <text x="40" y="202" text-anchor="end" fill="#5A5A66" font-size="11" font-family="Inter,sans-serif">0</text>
-          <!-- Bars: each bar width=56, gap=32, start x=60
-               Scale: 200→y=10, 0→y=198 (range=188px per 200units, 0.94px per unit)
-               Heights: 57→54px y=144, 110→104px y=94, 195→183px y=15, 180→169px y=29, 133→125px y=73, 73→69px y=129 -->
-          <!-- 17시 ~57 -->
-          <rect x="60"  y="144" width="56" height="54"  rx="4" fill="#FF6B35"/>
-          <!-- 18시 ~110 -->
-          <rect x="148" y="94"  width="56" height="104" rx="4" fill="#FF6B35"/>
-          <!-- 19시 ~195 -->
-          <rect x="236" y="15"  width="56" height="183" rx="4" fill="#FF6B35"/>
-          <!-- 20시 ~180 -->
-          <rect x="324" y="29"  width="56" height="169" rx="4" fill="#FF6B35"/>
-          <!-- 21시 ~133 -->
-          <rect x="412" y="73"  width="56" height="125" rx="4" fill="#FF6B35"/>
-          <!-- 22시 ~73 -->
-          <rect x="500" y="129" width="56" height="69"  rx="4" fill="#FF6B35"/>
-          <!-- X-axis labels -->
-          <text x="88"  y="216" text-anchor="middle" fill="#5A5A66" font-size="11" font-family="Inter,sans-serif" data-i18n="chart1.h17">17시</text>
-          <text x="176" y="216" text-anchor="middle" fill="#5A5A66" font-size="11" font-family="Inter,sans-serif" data-i18n="chart1.h18">18시</text>
-          <text x="264" y="216" text-anchor="middle" fill="#5A5A66" font-size="11" font-family="Inter,sans-serif" data-i18n="chart1.h19">19시</text>
-          <text x="352" y="216" text-anchor="middle" fill="#5A5A66" font-size="11" font-family="Inter,sans-serif" data-i18n="chart1.h20">20시</text>
-          <text x="440" y="216" text-anchor="middle" fill="#5A5A66" font-size="11" font-family="Inter,sans-serif" data-i18n="chart1.h21">21시</text>
-          <text x="528" y="216" text-anchor="middle" fill="#5A5A66" font-size="11" font-family="Inter,sans-serif" data-i18n="chart1.h22">22시</text>
-        </svg>
-      </div>
-
-      <!-- Segment Matrix Table -->
-      <div class="seg-matrix-wrap">
-        <table class="seg-matrix">
-          <thead>
-            <tr>
-              <th data-i18n="seg.h1">유저 세그먼트</th>
-              <th data-i18n="seg.h2">제철 정보 민감도</th>
-              <th data-i18n="seg.h3">구매 빈도</th>
-              <th data-i18n="seg.h4">장바구니 이탈률</th>
-              <th data-i18n="seg.h5">LTV 잠재력</th>
-              <th data-i18n="seg.h6">선택 피로도</th>
-              <th data-i18n="seg.h7">전략 우선순위</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr class="row-target">
-              <td><div class="seg-name-wrap"><span class="seg-name-label" data-i18n="seg.r1.name">2인 식사 (반주)</span><span class="seg-tag" data-i18n="seg.r1.tag">선정</span></div></td>
-              <td><span class="seg-val-accent" data-i18n="seg.r1.sens">높음</span></td>
-              <td><span class="seg-val-blue" data-i18n="seg.r1.freq">주 1–2회</span></td>
-              <td><span class="seg-val-accent">72%</span></td>
-              <td><span class="seg-stars"><span class="on">★★★★★</span></span></td>
-              <td><span class="seg-val-accent" data-i18n="seg.r1.fatigue">높음</span></td>
-              <td><span class="seg-pill-primary">★ Primary Target</span></td>
-            </tr>
-            <tr>
-              <td><div class="seg-name-wrap"><span class="seg-name-label" style="color:var(--text-2)" data-i18n="seg.r2.name">4인 이상 이벤트</span></div></td>
-              <td data-i18n="seg.r2.sens">중간</td>
-              <td data-i18n="seg.r2.freq">월 1–2회</td>
-              <td>65%</td>
-              <td><span class="seg-stars"><span class="on">★★★★</span><span class="off">★</span></span></td>
-              <td data-i18n="seg.r2.fatigue">매우 높음</td>
-              <td><span class="seg-pill">Secondary</span></td>
-            </tr>
-            <tr>
-              <td><div class="seg-name-wrap"><span class="seg-name-label" style="color:var(--text-2)" data-i18n="seg.r3.name">단품 어종 구매자</span></div></td>
-              <td data-i18n="seg.r3.sens">낮음</td>
-              <td data-i18n="seg.r3.freq">월 2–3회</td>
-              <td>45%</td>
-              <td><span class="seg-stars"><span class="on">★★★</span><span class="off">★★</span></span></td>
-              <td data-i18n="seg.r3.fatigue">낮음</td>
-              <td><span class="seg-pill" data-i18n="fw3.rank">3순위</span></td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <!-- Context · Product -->
-      <div class="ctx-label">Context · Product</div>
-      <div class="ctx-chart">
-        <div style="font-size:10px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:14px;" data-i18n="fchart.label">정량 분석 · 퍼널 비교</div>
-
-        <!-- 배달앱 -->
-        <div style="font-size:11px;font-weight:600;color:var(--text-2);margin-bottom:10px;" data-i18n="fchart.ch1">배달앱 (배민·쿠팡)</div>
-        <div style="display:flex;flex-direction:column;gap:8px;margin-bottom:20px;">
-          <div style="display:flex;align-items:center;gap:10px;">
-            <span style="font-size:11px;color:var(--text-3);width:28px;flex-shrink:0;" data-i18n="fchart.inflow">유입</span>
-            <div style="flex:1;height:32px;background:rgba(255,255,255,.05);border-radius:6px;overflow:hidden;">
-              <div style="height:100%;width:68%;background:#FFAB6E;border-radius:6px;display:flex;align-items:center;justify-content:flex-end;padding-right:10px;">
-                <span style="font-size:13px;font-weight:700;color:#fff;">68%</span>
-              </div>
-            </div>
-          </div>
-          <div style="display:flex;align-items:center;gap:10px;">
-            <span style="font-size:11px;color:var(--text-3);width:28px;flex-shrink:0;" data-i18n="fchart.conv">전환</span>
-            <div style="flex:1;height:32px;background:rgba(255,255,255,.05);border-radius:6px;overflow:hidden;position:relative;">
-              <div style="height:100%;width:22%;background:#FF6B35;border-radius:6px;"></div>
-              <span style="position:absolute;left:calc(22% + 10px);top:50%;transform:translateY(-50%);font-size:13px;font-weight:700;color:#FF6B35;">22%</span>
-            </div>
-          </div>
-          <div style="display:flex;align-items:center;gap:10px;">
-            <span style="font-size:11px;color:var(--text-3);width:28px;flex-shrink:0;" data-i18n="fchart.drop">이탈</span>
-            <div style="flex:1;height:32px;background:rgba(255,255,255,.05);border-radius:6px;overflow:hidden;">
-              <div style="height:100%;width:78%;background:#E8182E;border-radius:6px;display:flex;align-items:center;justify-content:flex-end;padding-right:10px;">
-                <span style="font-size:13px;font-weight:700;color:#fff;">78%</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- 자사몰 -->
-        <div style="font-size:11px;font-weight:600;color:var(--text-2);margin-bottom:10px;" data-i18n="fchart.ch2">자사몰 MVP</div>
-        <div style="display:flex;flex-direction:column;gap:8px;">
-          <div style="display:flex;align-items:center;gap:10px;">
-            <span style="font-size:11px;color:var(--text-3);width:28px;flex-shrink:0;" data-i18n="fchart.inflow">유입</span>
-            <div style="flex:1;height:32px;background:rgba(255,255,255,.05);border-radius:6px;overflow:hidden;position:relative;">
-              <div style="height:100%;width:12%;background:#FFAB6E;border-radius:6px;"></div>
-              <span style="position:absolute;left:calc(12% + 10px);top:50%;transform:translateY(-50%);font-size:13px;font-weight:700;color:#FFAB6E;">12%</span>
-            </div>
-          </div>
-          <div style="display:flex;align-items:center;gap:10px;">
-            <span style="font-size:11px;color:var(--text-3);width:28px;flex-shrink:0;" data-i18n="fchart.drop">이탈</span>
-            <div style="flex:1;height:32px;background:rgba(255,255,255,.05);border-radius:6px;overflow:hidden;">
-              <div style="height:100%;width:88%;background:#E8182E;border-radius:6px;display:flex;align-items:center;justify-content:flex-end;padding-right:10px;">
-                <span style="font-size:13px;font-weight:700;color:#fff;">88%</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- 88% stat callout -->
-      <div style="display:flex;align-items:flex-start;gap:28px;margin-top:36px;padding:28px 32px;background:var(--bg-card);border:1px solid var(--border);border-radius:16px;border-left:3px solid var(--accent);">
-        <div style="flex-shrink:0;">
-          <div style="font-size:72px;font-weight:700;line-height:1;color:var(--accent);font-family:'Lexend',sans-serif;letter-spacing:-.03em;">88<span style="font-size:36px;">%</span></div>
-        </div>
-        <div style="padding-top:6px;">
-          <p style="font-size:14px;line-height:1.75;color:var(--text-2);" data-i18n="s3.stat88">
-            신규 자사몰 MVP 유저의 <strong style="color:var(--text);">88%가 최종 구매 전 이탈</strong>했습니다. 배달앱 유입 유저 이탈률 78%보다 더 높았고, 이는 단순 유입 부족이 아니라 <strong style="color:var(--text);">구매 결정 단계의 심리적 허들</strong>이 더 컸음을 시사했습니다.
-          </p>
-        </div>
-      </div>
-
-      <!-- Context · User -->
-      <div class="ctx-label" style="margin-top:36px;">Context · User</div>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start;">
-        <!-- User quotes -->
-        <div class="ctx-quotes">
-          <div class="ctx-quote">
-            <div class="ctx-num">1</div>
-            <div class="ctx-text" data-i18n="s3.p2">메뉴가 너무 많아 고르기 힘들다</div>
-          </div>
-          <div class="ctx-quote">
-            <div class="ctx-num">2</div>
-            <div class="ctx-text" data-i18n="s3.p3">제철을 확인하려고 시장에 직접 갔다</div>
-          </div>
-          <div class="ctx-quote">
-            <div class="ctx-num">3</div>
-            <div class="ctx-text" data-i18n="s3.p4">수산물은 직접 봐야 신선도를 안다</div>
-          </div>
-          <div class="ctx-quote">
-            <div class="ctx-num">4</div>
-            <div class="ctx-text" data-i18n="s3.p1">담았는데 왜 사야 하는지 모르겠어서 나왔어요</div>
-          </div>
-        </div>
-
-        <!-- KEY INSIGHT chart -->
-        <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:16px;padding:24px 28px;">
-          <div style="font-size:9px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:20px;" data-i18n="s3.ki.heading">KEY INSIGHT : 데이터로 보는 구매 전 이탈 요인 TOP 3</div>
-
-          <!-- Item 01 -->
-          <div style="margin-bottom:20px;">
-            <div style="display:flex;align-items:baseline;justify-content:space-between;margin-bottom:6px;">
-              <div style="display:flex;align-items:baseline;gap:8px;">
-                <span style="font-size:10px;font-weight:700;color:var(--accent);letter-spacing:.08em;">01</span>
-                <span style="font-size:13px;font-weight:600;color:var(--text);" data-i18n="s3.ki1.title">구성의 불확실성</span>
-              </div>
-              <span style="font-size:18px;font-weight:700;color:var(--accent);">42%</span>
-            </div>
-            <div style="height:6px;background:rgba(255,255,255,.07);border-radius:100px;overflow:hidden;margin-bottom:7px;">
-              <div style="height:100%;width:42%;background:var(--accent);border-radius:100px;"></div>
-            </div>
-            <div style="font-size:11px;color:var(--text-3);line-height:1.5;" data-i18n="s3.ki1.desc">"오늘 어떤 생선이 오는지 정확히 모르겠다."</div>
-          </div>
-
-          <!-- Item 02 -->
-          <div style="margin-bottom:20px;">
-            <div style="display:flex;align-items:baseline;justify-content:space-between;margin-bottom:6px;">
-              <div style="display:flex;align-items:baseline;gap:8px;">
-                <span style="font-size:10px;font-weight:700;color:var(--accent);letter-spacing:.08em;">02</span>
-                <span style="font-size:13px;font-weight:600;color:var(--text);" data-i18n="s3.ki2.title">양의 모호성</span>
-              </div>
-              <span style="font-size:18px;font-weight:700;color:var(--accent);">31%</span>
-            </div>
-            <div style="height:6px;background:rgba(255,255,255,.07);border-radius:100px;overflow:hidden;margin-bottom:7px;">
-              <div style="height:100%;width:31%;background:var(--accent);border-radius:100px;opacity:.78;"></div>
-            </div>
-            <div style="font-size:11px;color:var(--text-3);line-height:1.5;" data-i18n="s3.ki2.desc">"양의 기준이 대·중·소로 주관적이라 부족할까봐 걱정된다."</div>
-          </div>
-
-          <!-- Item 03 -->
-          <div>
-            <div style="display:flex;align-items:baseline;justify-content:space-between;margin-bottom:6px;">
-              <div style="display:flex;align-items:baseline;gap:8px;">
-                <span style="font-size:10px;font-weight:700;color:var(--accent);letter-spacing:.08em;">03</span>
-                <span style="font-size:13px;font-weight:600;color:var(--text);" data-i18n="s3.ki3.title">경험의 비일관성</span>
-              </div>
-              <span style="font-size:18px;font-weight:700;color:var(--accent);">18%</span>
-            </div>
-            <div style="height:6px;background:rgba(255,255,255,.07);border-radius:100px;overflow:hidden;margin-bottom:7px;">
-              <div style="height:100%;width:18%;background:var(--accent);border-radius:100px;opacity:.55;"></div>
-            </div>
-            <div style="font-size:11px;color:var(--text-3);line-height:1.5;" data-i18n="s3.ki3.desc">"지난번엔 좋았는데 이번에도 좋을지 확신이 없다."</div>
-          </div>
-        </div>
-      </div>
-
-      <div class="cs-callout">
-        <p data-i18n="s3.conclusion">
-          <strong>원인 분석 결론:</strong><br>
-          유저는 구매 의사는 있었지만, 수산물 특유의 <strong>제철성과 신선도에 대한 정보 비대칭</strong> 때문에
-          실패 리스크를 크게 느끼고 있었습니다. 정보 부족이 더 직접적으로 드러나는 자사몰에서 이탈이 더 높았습니다.
-        </p>
       </div>
     </section>
 
@@ -880,276 +597,166 @@
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><text x="12" y="17" text-anchor="middle" fill="currentColor" stroke="none" font-size="13" font-weight="700" font-family="sans-serif">?</text></svg>
         </div>
         <div class="prob-stmt-label">Problem Statement</div>
-        <p class="prob-quote" data-i18n="s4.problem">판매자가 알고 있는 만큼 구매자에게 제철 어종 정보가 잘 전달되지 않아<br>유저 입장에서는 유입부터 주문까지의 정보 수집 단계에서 정보 공백이 있다.</p>
+        <p class="prob-quote" data-i18n="s4.problem">뭘, 얼마나 주문해야 할지 몰라서<br>장바구니에 담지 못한 채 이탈한다.</p>
       </div>
 
-      <div class="prob-metrics">
-        <p class="prob-metrics-q" data-i18n="s4.metrics.q">핵심 지표를 어떻게<br>개선할 수 있을까?</p>
-        <div class="prob-pills">
-          <div class="prob-pill">
-            <div class="prob-pill-icon">↓</div>
-            <span data-i18n="s4.m1">장바구니 이탈률 감소 — Cart-to-order CVR +12%p</span>
-          </div>
-          <div class="prob-pill">
-            <div class="prob-pill-icon">↑</div>
-            <span data-i18n="s4.m2">30일 재구매율 32% 달성</span>
-          </div>
-        </div>
-      </div>
+      <p class="cs-p" data-i18n="s4.target"><strong>타겟 유저:</strong> 2인 저녁 식사(다양한 어종 + 적당한 양). 모둠회 매출의 48%를 차지하고, 장바구니 담기 후 구매율이 다른 세그먼트의 1.5배입니다.</p>
     </section>
 
-    <!-- 05 HYPOTHESIS -->
+    <!-- 05 HYPOTHESIS & EXPERIMENT -->
     <section class="cs-section" id="s5">
       <div class="cs-section-num">05</div>
-      <h2 class="cs-section-title" data-i18n="s5.title">가설 <em>·</em> Hypothesis</h2>
+      <h2 class="cs-section-title" data-i18n="s5.title">가설과 실험 <em>·</em> Hypothesis</h2>
 
       <div class="hypothesis-card">
         <p class="hypothesis-text" data-i18n="s5.hyp">
-          판매자가 보유한 <em>어종별 제철 시기</em>와 <em>상세 주문 정보</em>를
-          사용자가 한눈에 예측 가능하게 시각화하면,
-          구매자는 실패 리스크를 낮게 인식하고
-          <em>장바구니 담기</em>와 <em>최종 주문전환</em>이 모두 상승할 것이다.
+          <em>홈화면과 상세페이지, 장바구니</em>에 걸쳐 <em>제철 여부·주문량 정보</em>를 제공하면 장바구니 이탈률이 감소할 것이다.
         </p>
         <div class="hyp-meta">
-          <span class="hyp-chip" data-i18n="h.c1">정보 예측 가능성 확보</span>
-          <span class="hyp-chip" data-i18n="h.c2">탐색 비용 최소화</span>
-          <span class="hyp-chip" data-i18n="h.c3">구매 확신 형성</span>
+          <span class="hyp-chip" data-i18n="h.c1">A/B 테스트 · 4주</span>
+          <span class="hyp-chip" data-i18n="h.c2">지표: 장바구니 이탈률 · 주문 전환율</span>
+          <span class="hyp-chip" data-i18n="h.c3">응답자 54명</span>
         </div>
       </div>
 
-      <table class="metrics-table">
-        <thead>
-          <tr>
-            <th data-i18n="hm.comp">Component</th>
-            <th data-i18n="hm.prob">Problem</th>
-            <th data-i18n="hm.hyp">Hypothesis</th>
-            <th data-i18n="hm.kpi">Validation KPI</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Home</td>
-            <td data-i18n="hm1p">후기 중심 구조로 제철 정보 노출 부족</td>
-            <td data-i18n="hm1h">제철 정보를 1-depth 전면 배치</td>
-            <td class="acc">CTR +10%p</td>
-          </tr>
-          <tr>
-            <td>Cart</td>
-            <td data-i18n="hm2p">결정 직전 상품 확신 부족</td>
-            <td data-i18n="hm2h">주문 정보와 신뢰 신호를 동시 배치</td>
-            <td class="acc">CVR +12%p</td>
-          </tr>
-          <tr>
-            <td>Repeat</td>
-            <td data-i18n="hm3p">다시 방문할 이유가 약함</td>
-            <td data-i18n="hm3h">제철 정보 자체를 반복 방문 이유로 설계</td>
-            <td class="acc" data-i18n="hm3kpi">30일 재구매율 32%</td>
-          </tr>
-        </tbody>
-      </table>
+      <p class="cs-p" data-i18n="s5.lead"><strong>Q. 어떤 홈화면이 장바구니에 담기 좋은가요?</strong> 홈화면 비교에서 약 85%가 제철 정보 중심 화면을 선택했습니다.</p>
 
-      <h3 style="font-family:'Lexend',sans-serif;font-size:12px;font-weight:600;color:var(--text-3);letter-spacing:0.14em;text-transform:uppercase;margin:36px 0 18px;" data-i18n="s5.strat.title">3가지 실행 전략</h3>
-      <div class="strategies">
-        <div class="strat-card">
-          <div class="strat-num" data-i18n="st1.num">전략 01</div>
-          <div class="strat-name" data-i18n="st1.name">제철 정보 시각화 (Visualize)</div>
-          <div class="strat-desc" data-i18n="st1.desc">어종별 제철 시기와 신선도 기준을 캘린더 UI로 표현. 사용자가 '지금 사야 하는 이유'를 즉시 이해할 수 있게 한다.</div>
+      <div class="cs-two-col">
+        <div class="cs-col-card accent-border">
+          <h4 class="accent" data-i18n="s5.a.h">Group A · Treatment — 약 85%</h4>
+          <ul>
+            <li data-i18n="s5.a1"><strong>UX 콘셉트:</strong> 정보 시각화 (Predictable)</li>
+            <li data-i18n="s5.a2"><strong>어종 정보:</strong> 제철 중심 + 최근 구매율 높은 어종</li>
+            <li data-i18n="s5.a3"><strong>시각적 증거:</strong> 접시 사이즈 정보가 포함된 실물 플레이팅 샷</li>
+            <li data-i18n="s5.a4"><strong>레이아웃:</strong> 제철 중심 Calendar형</li>
+            <li data-i18n="s5.a5">&ldquo;직관적이네요&rdquo; &ldquo;월별 제철이 뭔지 딱 알겠어요&rdquo; &ldquo;장바구니에 바로 담을 수 있어서 좋아요&rdquo;</li>
+          </ul>
         </div>
-        <div class="strat-card">
-          <div class="strat-num" data-i18n="st2.num">전략 02</div>
-          <div class="strat-name" data-i18n="st2.name">확신 요소 통합 (Commit)</div>
-          <div class="strat-desc" data-i18n="st2.desc">주문 정보·신선도 보장·구매자 후기를 장바구니 단계에 집중 배치. 결정 직전 불확실성을 제거하는 것이 핵심.</div>
+        <div class="cs-col-card">
+          <h4 data-i18n="s5.b.h">Group B · Control — 약 15%</h4>
+          <ul>
+            <li data-i18n="s5.b1"><strong>UX 콘셉트:</strong> 정보 나열형 (thread)</li>
+            <li data-i18n="s5.b2"><strong>어종 정보:</strong> 단순 텍스트 리스트, 맛·식감 태그형</li>
+            <li data-i18n="s5.b3"><strong>시각적 증거:</strong> 연출된 이미지 1장</li>
+            <li data-i18n="s5.b4"><strong>레이아웃:</strong> 후기 thread list식 서핑형</li>
+            <li data-i18n="s5.b5">&ldquo;장바구니에 저장하는 거랑 뭐가 달라요?&rdquo; &ldquo;맛있게 먹는 방법을 알아서 좋기는 한데...&rdquo; &ldquo;글이 너무 많아요&rdquo;</li>
+          </ul>
         </div>
-        <div class="strat-card">
-          <div class="strat-num" data-i18n="st3.num">전략 03</div>
-          <div class="strat-name" data-i18n="st3.name">반복 방문 설계 (Retain)</div>
-          <div class="strat-desc" data-i18n="st3.desc">다음 제철 알림과 맞춤 추천으로 재방문 이유를 만든다. 제철 정보 자체를 서비스 재사용 동기로 전환.</div>
-        </div>
+      </div>
+
+      <div class="cs-bg-img" style="margin:28px 0;">
+        <img src="./Pickaround/execution-overview.jpg" alt="홈화면 A/B 테스트 — 제철 정보 중심 vs 후기 중심" style="width:100%;height:auto;border-radius:16px;display:block;" />
+      </div>
+
+      <div class="cs-callout">
+        <p data-i18n="s5.concl"><strong>결론:</strong> 원인 1을 핵심 문제로 선정하고, 원인 3(리뷰 신뢰)은 핵심 문제에서 제외했습니다.</p>
       </div>
     </section>
 
-    <!-- 06 ACTION -->
+    <!-- 06 EXECUTION -->
     <section class="cs-section" id="s6">
       <div class="cs-section-num">06</div>
       <h2 class="cs-section-title" data-i18n="s6.title">실행 <em>·</em> Execution</h2>
 
-      <div class="cs-bg-img" style="margin:36px 0;">
-        <img src="./Pickaround/execution-overview.jpg" alt="Execution overview" style="width:100%;height:auto;border-radius:16px;display:block;" />
-      </div>
-
-      <div class="as-is-tobe">
-        <div class="cs-col-card">
-          <h4 data-i18n="s6.asis">As-is — 기존 상태</h4>
-          <ul>
-            <li data-i18n="s6.a1">후기 나열형 홈 화면 중심</li>
-            <li data-i18n="s6.a2">제철/신선도 판단 정보가 분산됨</li>
-            <li data-i18n="s6.a3">어종 비교와 선택 피로가 큼</li>
-            <li data-i18n="s6.a4">장바구니-주문 단계에서 확신을 주지 못함</li>
-          </ul>
-        </div>
-        <div class="arrow-col">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5" opacity=".6"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-        </div>
-        <div class="cs-col-card accent-border">
-          <h4 class="accent" data-i18n="s6.tobe">To-be — 개선 방향</h4>
-          <ul>
-            <li data-i18n="s6.t1">제철 정보 시각화형 홈 화면 개편</li>
-            <li data-i18n="s6.t2">1-depth부터 제철 중심 정보 위계 재설계</li>
-            <li data-i18n="s6.t3">장바구니-주문 단계에 핵심 확신 요소 배치</li>
-            <li data-i18n="s6.t4">반복 방문 이유가 되는 콘텐츠 경험 설계</li>
-          </ul>
-        </div>
-      </div>
-
       <div class="cs-callout">
-        <p data-i18n="s6.direction">
-          <strong>솔루션 방향:</strong> 구매 결정 시점의 탐색 비용을 줄이는 것이 핵심이었기 때문에,
-          후기보다 <strong>제철 정보의 우선순위</strong>를 높이고,
-          선택·신뢰·주문 정보가 한 흐름 안에서 연결되도록 구조를 재설계했습니다.
-        </p>
+        <p data-i18n="s6.strategy"><strong>솔루션 전략:</strong> 어종 정보를 퍼널 단계(홈 → 상세 → 장바구니 → 주문)마다 제공한다.</p>
       </div>
 
-      <!-- Visual Priority Framework -->
-      <h3 style="font-family:'Lexend',sans-serif;font-size:12px;font-weight:600;color:var(--text-3);letter-spacing:0.14em;text-transform:uppercase;margin:36px 0 18px;" data-i18n="s6.fw.title">Visual Priority Framework</h3>
-
-      <div class="framework">
-        <div class="fw-card">
-          <div class="fw-rank" data-i18n="fw1.rank">1순위</div>
-          <div class="fw-key" data-i18n="fw1.key">제철</div>
-          <div class="fw-label" data-i18n="fw1.label">객관적 어종 시기 정보</div>
-          <div class="fw-example" data-i18n="fw1.ex"><em>지금 가장 맛있는 이유</em>를 먼저 이해시키는 정보</div>
+      <div class="ctx-label" data-i18n="s6.mvp.l">MVP 사용자 흐름</div>
+      <div class="cs-two-col">
+        <div class="cs-col-card">
+          <h4 data-i18n="s6.f1.h">01 · 홈 — 제철 정보를 먼저 보여준다</h4>
+          <ul>
+            <li data-i18n="s6.f1.a">&lsquo;지금이 제철&rsquo; 뱃지 · 제철 Calendar</li>
+            <li data-i18n="s6.f1.b">제철 어종 · 후기 · 추천 탐색</li>
+            <li data-i18n="s6.f1.c" style="color:var(--text-3)">해결 과제 · 구성의 불확실성</li>
+          </ul>
         </div>
-        <div class="fw-card">
-          <div class="fw-rank" data-i18n="fw2.rank">2순위</div>
-          <div class="fw-key" data-i18n="fw2.key">후기</div>
-          <div class="fw-label" data-i18n="fw2.label">실사용자 신뢰 신호</div>
-          <div class="fw-example" data-i18n="fw2.ex">제철 정보 뒤에 배치해 <em>선택 확신</em>을 강화</div>
+        <div class="cs-col-card">
+          <h4 data-i18n="s6.f2.h">02 · 상세 — 맛·식감·제철·산지를 한눈에</h4>
+          <ul>
+            <li data-i18n="s6.f2.a">맛(담백 깔끔) · 식감(부드러움/쫄깃함) 어종별 라벨</li>
+            <li data-i18n="s6.f2.b">산지 · 가격 확인</li>
+            <li data-i18n="s6.f2.c" style="color:var(--text-3)">해결 과제 · 구성의 불확실성</li>
+          </ul>
         </div>
-        <div class="fw-card">
-          <div class="fw-rank" data-i18n="fw3.rank">3순위</div>
-          <div class="fw-key" data-i18n="fw3.key">주문정보</div>
-          <div class="fw-label" data-i18n="fw3.label">구성·양·가격 예측</div>
-          <div class="fw-example" data-i18n="fw3.ex"><em>실패 리스크</em>를 줄이는 실질 정보</div>
+        <div class="cs-col-card">
+          <h4 data-i18n="s6.f3.h">03 · 장바구니 — 주문량을 용량(g)으로</h4>
+          <ul>
+            <li data-i18n="s6.f3.a">용량 선택(g) · 어종별 실물 이미지</li>
+            <li data-i18n="s6.f3.b">&lsquo;300g = 1~2인분&rsquo;, &lsquo;600g = 3인분&rsquo; 등 양 가이드</li>
+            <li data-i18n="s6.f3.c" style="color:var(--text-3)">해결 과제 · 정보의 모호성</li>
+          </ul>
         </div>
-        <div class="fw-card">
-          <div class="fw-rank" data-i18n="fw4.rank">4순위</div>
-          <div class="fw-key" data-i18n="fw4.key">배달정보</div>
-          <div class="fw-label" data-i18n="fw4.label">수령 맥락 정보</div>
-          <div class="fw-example" data-i18n="fw4.ex">구매 의사결정 이후 확인되는 보조 정보</div>
+        <div class="cs-col-card">
+          <h4 data-i18n="s6.f4.h">04 · 주문 — 수령 전 기대치를 다시 확인</h4>
+          <ul>
+            <li data-i18n="s6.f4.a">최종 주문 상세에서 &lsquo;제철 정보&rsquo; 노출</li>
+            <li data-i18n="s6.f4.b">&lsquo;기본 구성품 뱃지&rsquo;로 수령 전 기대치 재확인</li>
+            <li data-i18n="s6.f4.c" style="color:var(--text-3)">해결 과제 · 정보의 모호성</li>
+          </ul>
         </div>
       </div>
 
-      <!-- Conversion Funnel -->
-      <h3 style="font-family:'Lexend',sans-serif;font-size:12px;font-weight:600;color:var(--text-3);letter-spacing:0.14em;text-transform:uppercase;margin:36px 0 18px;" data-i18n="s6.flow.title">Conversion Funnel Redesign</h3>
+      <div class="ui-img-wrap" style="margin:8px 0 28px;">
+        <img src="./Pickaround/step-01.jpg" alt="홈 — 제철 추천 화면" />
+      </div>
+
+      <p class="cs-p" data-i18n="s6.collab"><strong>협업:</strong> 트래킹 이벤트 정의서를 작성해 개발팀에 전달하고, 개발 요구사항을 작성해 주 단위로 개발을 관리했습니다(Jira).</p>
+
+      <h3 style="font-family:'Lexend',sans-serif;font-size:12px;font-weight:600;color:var(--text-3);letter-spacing:0.14em;text-transform:uppercase;margin:44px 0 0;" data-i18n="s6.sol.title">솔루션 3가지 · 구성·양·경험의 불확실성 줄이기</h3>
 
       <div class="ui-block-list">
-
-        <!-- Step 01 -->
         <div class="ui-block">
           <div class="ui-block-header">
-            <div class="ui-block-num" data-i18n="f1.tag">Step 01 · 제철 발견</div>
-            <div class="ui-block-name" data-i18n="f1.t">첫 화면에서 지금 먹어야 할 이유를 바로 보여줍니다</div>
+            <div class="ui-block-num" data-i18n="sol1.tag">01 · 구성의 불확실성</div>
+            <div class="ui-block-name" data-i18n="sol1.t">어종에 대한 상세 설명 &amp; 상품 구성 정보 제공</div>
           </div>
           <div class="ui-block-meta">
             <div class="ui-block-left">
-              <p class="ui-voice" style="font-family:'Lexend',sans-serif;font-size:15px;font-weight:600;color:var(--text);margin-bottom:6px;" data-i18n="f1.voice">지금 이 생선이 제철인 이유, 한눈에 보입니다</p>
-              <p class="ui-block-left-sub" data-i18n="f1.sub">사용자는 앱을 열자마자 '지금 뭐가 좋은지' 알 수 있다.</p>
+              <p class="ui-voice" style="font-family:'Lexend',sans-serif;font-size:15px;font-weight:600;color:var(--text);margin-bottom:6px;" data-i18n="sol1.voice">어종을 하나씩 살펴보며 특징 알아가기</p>
+              <p class="ui-block-left-sub" data-i18n="sol1.sub">어종별 설명으로 상품 구성을 이해하도록 돕습니다.</p>
             </div>
             <div class="ui-block-right">
-              <p data-i18n="f1.rd1"><strong>Home 화면 재설계:</strong> 제철 어종을 히어로 컴포넌트로 배치. 어종명·시즌 이유·산지를 첫 스크롤 안에 전달해 탐색 비용을 최소화한다.</p>
-              <p data-i18n="f1.rd2"><em>CTR 목표 +10%p</em> — 제철 정보 노출만으로 장바구니 담기까지의 단계를 줄이는 것이 1차 목표.</p>
+              <p data-i18n="sol1.rd1">&lsquo;지금이 제철&rsquo; 뱃지와 최적의 주문 시기(월별), 관련 제철 이미지 큐레이션(예: 벚꽃 사진)</p>
+              <p data-i18n="sol1.rd2">맛(담백 깔끔), 식감(부드러움/쫄깃함) 라벨과 영양정보(칼로리, 단백질 등) 제공</p>
             </div>
           </div>
-          <div class="ui-img-wrap">
-            <img src="./Pickaround/step-01.jpg" alt="Step 01 — 제철 발견" />
-            <span class="ui-img-hint">Image</span>
-          </div>
+          <div class="ui-img-wrap"><img src="./Pickaround/step-04.jpg" alt="어종 상세 설명 화면" /></div>
         </div>
-
-        <!-- Step 02 -->
         <div class="ui-block">
           <div class="ui-block-header">
-            <div class="ui-block-num" data-i18n="f2.tag">Step 02 · 확신 형성</div>
-            <div class="ui-block-name" data-i18n="f2.t">후기와 신선도 정보로 구매 확신을 만들어줍니다</div>
+            <div class="ui-block-num" data-i18n="sol2.tag">02 · 정보의 모호성</div>
+            <div class="ui-block-name" data-i18n="sol2.t">용량으로 주문 가능하게 &amp; 키트 선택 옵션</div>
           </div>
           <div class="ui-block-meta">
             <div class="ui-block-left">
-              <p class="ui-voice" style="font-family:'Lexend',sans-serif;font-size:15px;font-weight:600;color:var(--text);margin-bottom:6px;" data-i18n="f2.voice">다른 사람들도 지금 이걸 사고 있어요</p>
-              <p class="ui-block-left-sub" data-i18n="f2.sub">온라인 수산물 구매의 가장 큰 장벽은 '신선도 불신'이다.</p>
+              <p class="ui-voice" style="font-family:'Lexend',sans-serif;font-size:15px;font-weight:600;color:var(--text);margin-bottom:6px;" data-i18n="sol2.voice">결제 전에 주문 내용을 확인해 불안 줄이기</p>
+              <p class="ui-block-left-sub" data-i18n="sol2.sub">결제 전 가장 오랜 Session Duration을 차지하는 화면입니다.</p>
             </div>
             <div class="ui-block-right">
-              <p data-i18n="f2.rd1"><strong>Info 페이지 강화:</strong> 실사 포장 이미지·구매자 후기·신선도 등급 배지를 판단 근거로 구조화. 불확실성을 줄여 이탈을 방지한다.</p>
-              <p data-i18n="f2.rd2"><em>사회적 증거(Social Proof)</em> 패턴 적용 — "이번 주 OO명 구매" 같은 실시간 구매 신호를 노출해 확신을 가속화.</p>
+              <p data-i18n="sol2.rd1">장바구니 안에 어종별 실물 이미지와 용량 선택(g) 컴포넌트를 통합하고, 총 주문량(g)에 따라 &lsquo;1~2인분&rsquo;, &lsquo;3인분&rsquo; 등 인원별 라벨을 자동 표시</p>
+              <p data-i18n="sol2.rd2">최종 주문 상세에서 &lsquo;제철 정보&rsquo;, &lsquo;기본 구성품 뱃지&rsquo;로 수령 전 기대치를 다시 확인</p>
             </div>
           </div>
-          <div class="ui-img-wrap">
-            <img src="./Pickaround/step-02.jpg" alt="Step 02 — 확신 형성" />
-            <span class="ui-img-hint">Image</span>
-          </div>
+          <div class="ui-img-wrap"><img src="./Pickaround/step-02.jpg" alt="용량 선택 장바구니와 주문 화면" /></div>
         </div>
-
-        <!-- Step 03 -->
         <div class="ui-block">
           <div class="ui-block-header">
-            <div class="ui-block-num" data-i18n="f3.tag">Step 03 · 주문 결정</div>
-            <div class="ui-block-name" data-i18n="f3.t">장바구니에서 구성과 가격을 한 번에 재확인합니다</div>
+            <div class="ui-block-num" data-i18n="sol3.tag">03 · 경험의 비일관성</div>
+            <div class="ui-block-name" data-i18n="sol3.t">취향 추천으로 다음 주문 돕기</div>
           </div>
           <div class="ui-block-meta">
             <div class="ui-block-left">
-              <p class="ui-voice" style="font-family:'Lexend',sans-serif;font-size:15px;font-weight:600;color:var(--text);margin-bottom:6px;" data-i18n="f3.voice">수량·옵션·가격, 주문 전 마지막으로 확인하세요</p>
-              <p class="ui-block-left-sub" data-i18n="f3.sub">결제 직전 불안감을 해소하는 것이 전환율 방어의 핵심.</p>
+              <p class="ui-voice" style="font-family:'Lexend',sans-serif;font-size:15px;font-weight:600;color:var(--text);margin-bottom:6px;" data-i18n="sol3.voice">취향에 맞춰 새로 시도할 어종 제안하기</p>
+              <p class="ui-block-left-sub" data-i18n="sol3.sub">어종 취향 추천과 상세 후기 작성 기능입니다.</p>
             </div>
             <div class="ui-block-right">
-              <p data-i18n="f3.rd1"><strong>Cart 페이지 개선:</strong> 구성·양·가격·옵션을 명확하게 요약하고 결제 CTA를 단일화. 불필요한 단계를 제거해 이탈 구간을 줄인다.</p>
-              <p data-i18n="f3.rd2">장바구니 → 결제 전환율 분석 데이터를 기반으로 <em>드롭 구간을 3단계에서 1단계로</em> 단축하는 플로우 재설계.</p>
+              <p data-i18n="sol3.rd1">첫 진입 유저에게 어종별 취향(좋아요/싫어요) 퀴즈를 제공하고, 결과를 바탕으로 오늘의 제철 추천 어종과 연관 주류·안주를 큐레이션</p>
+              <p data-i18n="sol3.rd2">리뷰 작성 시 주문 어종별 만족도(😊/😞)와 상황(식사/술안주)별 구체적인 피드백 수집</p>
             </div>
           </div>
-          <div class="ui-img-wrap">
-            <img src="./Pickaround/step-03.jpg" alt="Step 03 — 주문 결정" />
-            <span class="ui-img-hint">Image</span>
-          </div>
-        </div>
-
-        <!-- Step 04 -->
-        <div class="ui-block">
-          <div class="ui-block-header">
-            <div class="ui-block-num" data-i18n="f4.tag">Step 04 · 반복 방문</div>
-            <div class="ui-block-name" data-i18n="f4.t">제철 정보 자체가 주기적 재방문의 이유가 됩니다</div>
-          </div>
-          <div class="ui-block-meta">
-            <div class="ui-block-left">
-              <p class="ui-voice" style="font-family:'Lexend',sans-serif;font-size:15px;font-weight:600;color:var(--text);margin-bottom:6px;" data-i18n="f4.voice">다음 달엔 전어 시즌이에요. 미리 알림 받으실래요?</p>
-              <p class="ui-block-left-sub" data-i18n="f4.sub">제철 콘텐츠는 그 자체로 재방문 트리거가 된다.</p>
-            </div>
-            <div class="ui-block-right">
-              <p data-i18n="f4.rd1"><strong>재방문 루프 설계:</strong> 제철 알림 구독·다음 시즌 예고를 통해 앱을 주기적으로 열어야 할 이유를 만든다. 콘텐츠가 리텐션을 구동하는 구조.</p>
-              <p data-i18n="f4.rd2"><em>30일 재구매율 +32%p 목표</em> — 단발 구매가 아닌 시즌 기반 습관 형성으로 LTV를 높이는 핵심 루프.</p>
-            </div>
-          </div>
-          <div class="ui-img-wrap">
-            <img src="./Pickaround/step-04.jpg" alt="Step 04 — 반복 방문" />
-            <span class="ui-img-hint">Image</span>
-          </div>
-        </div>
-
-      </div>
-
-      <!-- Collaboration -->
-      <div class="strategies" style="margin-top:4px;">
-        <div class="strat-card">
-          <div class="strat-num">Operations</div>
-          <div class="strat-name" data-i18n="s6.c.ops">운영팀 협업</div>
-          <div class="strat-desc" data-i18n="s6.c.ops.d">실시간 제철 데이터 업데이트 주기 합의 및 매장 기준과 웹 노출 정보 간 정확도 정렬</div>
-        </div>
-        <div class="strat-card">
-          <div class="strat-num">Design</div>
-          <div class="strat-name" data-i18n="s6.c.des">디자인팀 협업</div>
-          <div class="strat-desc" data-i18n="s6.c.des.d">어종별 신선도 등급 시각화 컴포넌트 설계 및 사용자가 신뢰로 인지하는 정보 위계 정렬</div>
-        </div>
-        <div class="strat-card">
-          <div class="strat-num">Validation</div>
-          <div class="strat-name" data-i18n="s6.c.val">검증 구조</div>
-          <div class="strat-desc" data-i18n="s6.c.val.d">제철 정보 노출군·비노출군 A/B 비교 설계, 장바구니 증가 코호트의 30일 재구매 추적</div>
+          <div class="ui-img-wrap"><img src="./Pickaround/step-03.jpg" alt="취향 추천과 내 도감 화면" /></div>
         </div>
       </div>
 
@@ -1229,104 +836,42 @@
       <div class="cs-section-num">07</div>
       <h2 class="cs-section-title" data-i18n="s7.title">결과 <em>·</em> Results</h2>
 
+      <p class="cs-p" data-i18n="s7.lead"><strong>장바구니 이탈률 70% → 52%, 주문 전환율 22% → 34%로 개선됐습니다.</strong></p>
+
       <div class="result-grid">
         <div class="result-cell">
-          <div class="result-num">+10%p</div>
-          <div class="result-desc" data-i18n="r1.d">제철 정보 콘텐츠 조회 및 장바구니 담기 CTR 상승</div>
-          <div class="result-sub" data-i18n="r1.s">탐색 비용 감소가 활성화 지표로 연결</div>
+          <div class="result-num">−18%p</div>
+          <div class="result-desc" data-i18n="r1.d">Input · 장바구니 이탈률</div>
+          <div class="result-sub" data-i18n="r1.s">70% → 52%</div>
         </div>
         <div class="result-cell">
           <div class="result-num">+12%p</div>
-          <div class="result-desc" data-i18n="r2.d">자사몰 주문전환율 CVR 상승</div>
-          <div class="result-sub" data-i18n="r2.s">장바구니 이후 심리적 허들 완화</div>
+          <div class="result-desc" data-i18n="r2.d">Output · 주문 전환율</div>
+          <div class="result-sub" data-i18n="r2.s">22% → 34% · 일 120건 → 약 186건</div>
         </div>
         <div class="result-cell">
-          <div class="result-num">32%</div>
-          <div class="result-desc" data-i18n="r3.d">30일 재구매율 달성</div>
-          <div class="result-sub" data-i18n="r3.s">신뢰 기반의 반복 구매 구조 형성</div>
+          <div class="result-num">+30</div>
+          <div class="result-desc" data-i18n="r3.d">보조 지표 · NPS</div>
+          <div class="result-sub" data-i18n="r3.s">48 → 78</div>
         </div>
         <div class="result-cell">
-          <div class="result-num">UE↑</div>
-          <div class="result-desc" data-i18n="r4.d">수익성 기반 및 Unit Economics 개선</div>
-          <div class="result-sub" data-i18n="r4.s">자사몰 중심 성장 구조 검증</div>
+          <div class="result-num" data-i18n="r4.n">−15분</div>
+          <div class="result-desc" data-i18n="r4.d">홈 진입 → 장바구니 리드타임</div>
+          <div class="result-sub" data-i18n="r4.s">32분 → 17분</div>
+        </div>
+        <div class="result-cell">
+          <div class="result-num">+10%p</div>
+          <div class="result-desc" data-i18n="r5.d">장바구니 담기 CTR</div>
+          <div class="result-sub" data-i18n="r5.s">36% → 46%</div>
+        </div>
+        <div class="result-cell">
+          <div class="result-num">+10%p</div>
+          <div class="result-desc" data-i18n="r6.d">상세페이지 조회율 (보조 지표)</div>
+          <div class="result-sub" data-i18n="r6.s">58% → 68%</div>
         </div>
       </div>
 
-      <!-- A/B Chart -->
-      <h3 style="font-family:'Lexend',sans-serif;font-size:12px;font-weight:600;color:var(--text-3);letter-spacing:0.14em;text-transform:uppercase;margin:36px 0 18px;" data-i18n="s7.ab.title">A/B Test — 기존 후기 중심 vs. 제철 정보 중심</h3>
-
-      <div class="ab-chart">
-        <div class="ab-legend">
-          <div class="ab-legend-item"><div class="ab-legend-dot base"></div><span data-i18n="ab.base">기존 후기 중심 홈</span></div>
-          <div class="ab-legend-item"><div class="ab-legend-dot impr"></div><span data-i18n="ab.impr">제철 정보 중심 홈</span></div>
-        </div>
-        <div class="ab-rows">
-          <div class="ab-row">
-            <div class="ab-metric" data-i18n="abm1">콘텐츠 조회율</div>
-            <div class="ab-bars">
-              <div class="ab-bar-row"><div class="ab-bar-track"><div class="ab-bar-fill base" style="width:58%"></div></div><div class="ab-val base">58%</div></div>
-              <div class="ab-bar-row"><div class="ab-bar-track"><div class="ab-bar-fill impr" style="width:68%"></div></div><div class="ab-val impr">68%</div></div>
-            </div>
-          </div>
-          <div class="ab-row">
-            <div class="ab-metric" data-i18n="abm2">장바구니 담기 CTR</div>
-            <div class="ab-bars">
-              <div class="ab-bar-row"><div class="ab-bar-track"><div class="ab-bar-fill base" style="width:36%"></div></div><div class="ab-val base">36%</div></div>
-              <div class="ab-bar-row"><div class="ab-bar-track"><div class="ab-bar-fill impr" style="width:46%"></div></div><div class="ab-val impr">46%</div></div>
-            </div>
-          </div>
-          <div class="ab-row">
-            <div class="ab-metric" data-i18n="abm3">주문전환율 CVR</div>
-            <div class="ab-bars">
-              <div class="ab-bar-row"><div class="ab-bar-track"><div class="ab-bar-fill base" style="width:22%"></div></div><div class="ab-val base">22%</div></div>
-              <div class="ab-bar-row"><div class="ab-bar-track"><div class="ab-bar-fill impr" style="width:34%"></div></div><div class="ab-val impr">34%</div></div>
-            </div>
-          </div>
-          <div class="ab-row">
-            <div class="ab-metric" data-i18n="abm4">장바구니 이탈률</div>
-            <div class="ab-bars">
-              <div class="ab-bar-row"><div class="ab-bar-track"><div class="ab-bar-fill base" style="width:70%"></div></div><div class="ab-val base">70%</div></div>
-              <div class="ab-bar-row"><div class="ab-bar-track"><div class="ab-bar-fill impr" style="width:52%"></div></div><div class="ab-val impr">52%</div></div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Input → Output table -->
-      <table class="metrics-table">
-        <thead>
-          <tr>
-            <th data-i18n="io.inp">Input</th>
-            <th data-i18n="io.ab">Validation</th>
-            <th data-i18n="io.out">Output</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td data-i18n="io1i">제철 정보 조회 증가</td>
-            <td class="acc">CTR +10%p</td>
-            <td data-i18n="io1o">장바구니 진입 증가</td>
-          </tr>
-          <tr>
-            <td data-i18n="io2i">탐색 비용 감소</td>
-            <td class="acc">CVR +12%p</td>
-            <td data-i18n="io2o">주문 완료율 상승</td>
-          </tr>
-          <tr>
-            <td data-i18n="io3i">신뢰 기반 구매 경험</td>
-            <td class="acc" data-i18n="io3kpi">30일 재구매 32%</td>
-            <td data-i18n="io3o">반복 방문 및 수익성 개선</td>
-          </tr>
-        </tbody>
-      </table>
-
-      <div class="cs-callout">
-        <p data-i18n="s7.summary">
-          <strong>Core Achievement:</strong> 수산물 커머스에서 핵심은 기능 추가가 아니라,
-          사용자가 모르던 정보를 <strong>예측 가능한 신뢰 신호</strong>로 바꾸는 것이었습니다.
-          제철 정보 경험은 조회에서 장바구니, 결제, 재구매까지 이어지는 퍼널을 실제로 개선했습니다.
-        </p>
-      </div>
+      <p class="cs-p" data-i18n="s7.note" style="font-size:12px;color:var(--text-3);">30일 재구매율은 32%입니다(전후 비교값 없음). 이탈률·전환율·담기 CTR 등은 Amplitude A/B 테스트(후기 중심 vs 제철 정보 중심, 4주) 결과 기준이고, 리드타임은 퍼널 분석으로 측정했습니다.</p>
     </section>
 
     <!-- 08 LESSONS -->
@@ -1338,29 +883,22 @@
         <div class="lesson-item">
           <div class="lesson-icon">L1</div>
           <div class="lesson-content">
-            <h4 data-i18n="l1.h">표면 지표 뒤의 불확실성을 찾아야 진짜 문제를 정의할 수 있다</h4>
-            <p data-i18n="l1.p">높은 이탈률만으로는 답을 찾을 수 없었습니다. 인터뷰를 통해 사용자의 핵심 심리가 <strong>정보 부족으로 인한 실패 불안</strong>임을 파악했고, 이를 다시 CTR·CVR로 검증하는 구조를 학습했습니다.</p>
+            <h4 data-i18n="l1.h">제공하고 싶은 정보는 전 과정에서 반복 노출한다</h4>
+            <p data-i18n="l1.p"><strong>앞으로:</strong> 퍼널을 설계할 때 전달하려는 정보를 단계마다 이어서 보여주는 기획을 하겠습니다.</p>
           </div>
         </div>
         <div class="lesson-item">
           <div class="lesson-icon">L2</div>
           <div class="lesson-content">
-            <h4 data-i18n="l2.h">도메인 특화된 정보 비대칭 해결이 가장 큰 비즈니스 레버다</h4>
-            <p data-i18n="l2.p">기술 구현 자체보다 중요한 것은 도메인 안에서만 성립하는 불확실성을 해소하는 일이었습니다. 수산물 커머스에서는 <strong>제철·신선도 정보</strong>가 바로 전환의 레버였습니다.</p>
+            <h4 data-i18n="l2.h">한 화면에서는 한 가지 주제로만, 유저의 연상 기억에 남도록 한다</h4>
+            <p data-i18n="l2.p"><strong>앞으로:</strong> 한 화면에 여러 주제를 담지 않고, 핵심 주제 하나에 집중하겠습니다.</p>
           </div>
         </div>
         <div class="lesson-item">
           <div class="lesson-icon">L3</div>
           <div class="lesson-content">
-            <h4 data-i18n="l3.h">Build-Measure-Learn 사이클은 설득과 협업의 언어가 된다</h4>
-            <p data-i18n="l3.p">운영팀과는 데이터 업데이트 프로세스를, 디자인팀과는 신뢰 시각화 컴포넌트를, 외부 파트너와는 실제 운영 가능 구조를 맞췄습니다. <strong>실험과 검증을 반복하는 구조</strong>가 협업의 기준점이 되었습니다.</p>
-          </div>
-        </div>
-        <div class="lesson-item">
-          <div class="lesson-icon">L4</div>
-          <div class="lesson-content">
-            <h4 data-i18n="l4.h">실제 매출 구조와 연결되는 PM 역량은 오프라인 시스템까지 설계하는 데서 나온다</h4>
-            <p data-i18n="l4.p">이번 프로젝트는 단순 웹 개선이 아니라 오프라인 매장과 연결되는 주문 시스템 구조를 설계한 경험이었습니다. <strong>서비스가 실제로 굴러가고 수익성에 기여하도록</strong> 만드는 관점을 강화했습니다.</p>
+            <h4 data-i18n="l3.h">고객 입장에서 최악의 케이스를 방지한다</h4>
+            <p data-i18n="l3.p">환불·재결제는 브랜드에 대한 고객 경험을 좌우하는 최종 단계였습니다. <strong>앞으로:</strong> 관련 이슈가 생겼을 때 온라인에서 최대한 해결할 수 있도록 예외 상황부터 설계하겠습니다.</p>
           </div>
         </div>
       </div>
@@ -1393,151 +931,6 @@
     /* ── i18n ───────────────────────────────────────── */
     const en = {
       'nav.work':'Projects','nav.about':'About','nav.contact':'Contact',
-      'hero.sub':'Noterindas · Seafood Commerce · 2025',
-      'hero.eyebrow':'Seasonality Commerce · Information Asymmetry · Conversion',
-      'hero.h1':'Seasonality-Based Seafood <em>Reorder Rate Optimization</em> Case',
-      'hero.question':'This project tackled the core business problem behind high delivery-platform fees and weak profitability by redesigning the direct mall experience around the biggest seafood purchase barrier: information asymmetry in seasonality and freshness.',
-      'meta.role.l':'Role','meta.role.v':'Product Owner',
-      'meta.period.l':'Period','meta.domain.l':'Domain','meta.domain.v':'Seafood Commerce',
-      'meta.tools.l':'Tools','meta.tools.v':'Interview · Funnel Analysis · A/B Test · Cohort',
-      's1.title':'Background <em>·</em> Context',
-      's1.p1':'Around shortened the seafood distribution chain from <strong>7 steps to 2</strong>, creating a real cost advantage. But a large share of sales still depended on delivery platforms, so fees of up to 20% erased that structural benefit.',
-      's1.p2':'At the same time, the company planned to expand to multiple Seoul districts, making a <strong>unified online ordering system</strong> essential beyond address-limited delivery zones.',
-      's1.bm':'Business Model','s1.bm1':'Direct commerce based on in-house sourcing',
-      's1.bm2':'Reduced distribution cost with delivery-app and D2C parallel sales',
-      's1.bm3':'Planned district-based offline store expansion in Seoul',
-      's1.bm4':'Need for an integrated online ordering structure beyond delivery radius',
-      's1.risk':'Key Risk','s1.r1':'Up to 20% of monthly net profit lost to platform fees',
-      's1.r2':'74% drop-off in crowded sashimi/sushi category on delivery apps',
-      's1.r3':'Store expansion still constrained by delivery coverage limits',
-      's1.r4':'Without D2C conversion, sustainable growth becomes impossible',
-      's1.conclusion':'<strong>Business Insight:</strong> The cost advantage already existed. The real challenge was converting that advantage into profit by <strong>reducing platform dependency and increasing direct-mall conversion</strong>.',
-      's2.title':'Goal <em>·</em> KPIs',
-      'kpi1':'Seasonality-content CTR<br>and add-to-cart uplift',
-      'kpi2':'Direct-mall order<br>CVR increase',
-      'kpi3':'30-day repurchase<br>rate target',
-      's2.inp':'Input (leading metrics)','s2.i1':'Grow seasonality-content consumption',
-      's2.i2':'<strong>Improve add-to-cart CTR by +10%p</strong>','s2.i3':'Reduce post-content cart abandonment',
-      's2.i4':'Validate lower search cost in decision-making',
-      's2.out':'Output (outcome metrics)','s2.o1':'<strong>Direct-mall order CVR +12%p</strong>',
-      's2.o2':'<strong>Achieve 32% 30-day repurchase rate</strong>','s2.o3':'<strong>Profitability foundation & Unit Economics improvement</strong>',
-      's2.o4':'Validate a D2C-led expansion strategy',
-      's2.method':'<strong>Validation Plan:</strong> A/B test comparing exposed vs. non-exposed groups, cohort repurchase tracking, and funnel drop-off analysis to connect leading metrics with business impact.',
-      's3.title':'Data Analysis',
-      's3.bigstat':'<strong>88% of new direct-mall MVP users</strong> dropped before purchase — worse than the 78% drop-off from delivery-app users. This showed the core issue was not traffic but a <strong>psychological decision barrier</strong>.',
-      's3.quant':'Quantitative','s3.q1':'Delivery-app funnel: inflow 68% → conversion 22% → drop-off 78%',
-      's3.q2':'New MVP share 12%, but drop-off 88%','s3.q3':'Cart abandonment remained consistently high',
-      's3.q4':'Steep drop between exploration and checkout',
-      's3.qual':'Qualitative — User interviews',
-      's3.p1':'"I added it to my cart but didn\'t know why I should buy it, so I left."',
-      's3.p2':'"There are too many menus and it is hard to choose."',
-      's3.p3':'"I went to the fish market to check what is in season."',
-      'seg.h1':'User Segment','seg.h2':'Seasonality Sensitivity','seg.h3':'Purchase Frequency',
-      'seg.h4':'Cart Abandonment','seg.h5':'LTV Potential','seg.h6':'Choice Fatigue','seg.h7':'Strategic Priority',
-      'seg.r1.name':'2-person meal (with drinks)','seg.r1.tag':'Selected','seg.r1.sens':'High',
-      'seg.r1.freq':'1–2x/week','seg.r1.fatigue':'High',
-      'seg.r2.name':'4+ person events','seg.r2.sens':'Medium','seg.r2.freq':'1–2x/month','seg.r2.fatigue':'Very High',
-      'seg.r3.name':'Single-item buyers','seg.r3.sens':'Low','seg.r3.freq':'2–3x/month','seg.r3.fatigue':'Low',
-      's3.p4':'"You need to see seafood in person to know if it is fresh."',
-      'q1':'There were too many options, so I postponed the decision.',
-      'q2':'Without knowing what was in season, I had no strong reason to buy now.',
-      'q3':'Reviews were helpful, but not enough to judge product condition objectively.',
-      'q4':'I was afraid of making a bad choice, so I left after adding items to cart.',
-      's3.stat88':'<strong style="color:var(--text);">88% of new direct-mall MVP users dropped off before completing a purchase.</strong> This exceeded the 78% drop-off rate seen in delivery-app users — suggesting the barrier wasn\'t just low traffic, but a stronger <strong style="color:var(--text);">psychological hurdle at the purchase decision stage.</strong>',
-      's3.conclusion':'<strong>Root Cause Conclusion:</strong><br>Users wanted to buy, but the <strong>information asymmetry in seasonality and freshness</strong> made the purchase feel risky. The direct mall, where users had to judge more on their own, showed even higher drop-off.',
-      's3.ki.heading':'KEY INSIGHT : Top 3 Pre-Purchase Drop-off Factors, by the Data',
-      's3.ki1.title':'Composition Uncertainty',
-      's3.ki1.desc':'"I never know exactly which fish will arrive today."',
-      's3.ki2.title':'Quantity Ambiguity',
-      's3.ki2.desc':'"The size labels — large, medium, small — are so subjective I worry it won\'t be enough."',
-      's3.ki3.title':'Experience Inconsistency',
-      's3.ki3.desc':'"It was great last time, but I\'m not sure it will be this time."',
-      's4.title':'Finding the Problem',
-      'fchart.label':'Quantitative Analysis · Funnel Comparison',
-      'fchart.ch1':'Delivery Apps (Baemin·Coupang)',
-      'fchart.ch2':'Own Mall MVP',
-      'fchart.inflow':'Entry','fchart.conv':'Conv.','fchart.drop':'Drop',
-      'chart1.label':'Payment Concentration by Hour',
-      'chart1.title':'5–10 PM Payment Heatmap',
-      'chart1.sub':'Payment data concentrated Thu/Fri/Sat 5–9 PM → planned meal purchase pattern',
-      'chart1.h17':'5PM','chart1.h18':'6PM','chart1.h19':'7PM','chart1.h20':'8PM','chart1.h21':'9PM','chart1.h22':'10PM',
-      's4.seg.title':'User Segment',
-      's4.seg1':'Single-species buyers','s4.seg1d':'Shorter search, but high need for confidence',
-      's4.seg2':'Group / event buyers','s4.seg2d':'High failure cost, stronger reliance on reviews',
-      's4.seg3':'2-person meal + drinks','s4.seg3d':'Repeat buying every 1–2 weeks, high sensitivity to composition',
-      's4.problem':'Sellers know their seasonal catch well, but that knowledge doesn\'t reach buyers — leaving users with an information gap from the moment they arrive to the moment they order.',
-      's4.metrics.q':'How do we improve<br>our key metrics?',
-      's4.m1':'Reduce cart abandonment — Cart-to-order CVR +12%p',
-      's4.m2':'Achieve 30-day repurchase rate of 32%',
-      's5.title':'Hypothesis',
-      's5.hyp':'If seller-owned data such as <em>species seasonality</em> and <em>order details</em> are visualized in a predictable and transparent way, users will feel lower purchase risk, leading to higher <em>add-to-cart</em> and <em>final conversion</em>.',
-      'h.c1':'Predictable information','h.c2':'Lower search cost','h.c3':'Higher purchase confidence',
-      'hm.comp':'Component','hm.prob':'Problem','hm.hyp':'Hypothesis','hm.kpi':'Validation KPI',
-      'hm1p':'Review-led home gives weak seasonality cues','hm1h':'Expose seasonality at 1-depth',
-      'hm2p':'Low confidence right before payment','hm2h':'Place trust signals with order info',
-      'hm3p':'Weak reason to revisit','hm3h':'Turn seasonality into repeat-visit content',
-      'hm3kpi':'32% 30-day repeat rate',
-      's5.strat.title':'3 Execution Strategies',
-      'st1.num':'Strategy 01','st1.name':'Visualize Seasonal Data',
-      'st1.desc':'Display species seasonality and freshness standards as a calendar UI — so users instantly understand why they should buy now.',
-      'st2.num':'Strategy 02','st2.name':'Consolidate Commitment Signals',
-      'st2.desc':'Bundle order info, freshness guarantees, and buyer reviews at the cart stage — removing uncertainty right before the purchase decision.',
-      'st3.num':'Strategy 03','st3.name':'Design for Repeat Visits',
-      'st3.desc':'Drive return trips with next-season alerts and personalized picks — turning seasonal data itself into a re-engagement engine.',
-      's6.title':'Execution',
-      's6.asis':'As-is — Current state','s6.a1':'Review-list home screen',
-      's6.a2':'Seasonality/freshness information scattered',
-      's6.a3':'High comparison fatigue across too many options',
-      's6.a4':'Cart-to-order step fails to build confidence',
-      's6.tobe':'To-be — Improved direction','s6.t1':'Seasonality-visualized home screen',
-      's6.t2':'Rebuilt information hierarchy from the first depth',
-      's6.t3':'Placed key confidence signals in the order decision step',
-      's6.t4':'Created a reason to revisit even without immediate purchase',
-      's6.direction':'<strong>Solution Direction:</strong> Because the real issue was search cost at the point of decision, we elevated <strong>seasonality information above reviews</strong> and redesigned the flow so selection, trust, and ordering logic worked as one experience.',
-      's6.fw.title':'Visual Priority Framework',
-      'fw1.rank':'No. 1','fw1.key':'Seasonality',
-      'fw1.label':'Objective species timing information',
-      'fw1.ex':'Explain <em>why this is the right moment to buy</em> first',
-      'fw2.rank':'No. 2','fw2.key':'Reviews',
-      'fw2.label':'User trust signal',
-      'fw2.ex':'Place after seasonality to reinforce <em>decision confidence</em>',
-      'fw3.rank':'No. 3','fw3.key':'Order Info',
-      'fw3.label':'Composition, quantity, and price predictability',
-      'fw3.ex':'Reduce <em>failure risk</em> with practical decision data',
-      'fw4.rank':'No. 4','fw4.key':'Delivery Info',
-      'fw4.label':'Receiving-context information',
-      'fw4.ex':'Supportive information checked after purchase intent exists',
-      's6.flow.title':'Conversion Funnel Redesign',
-      'f1.tag':'Step 01 · Discover',
-      'f1.t':'Show users why to buy right now — before they even search.',
-      'f1.voice':'See exactly why this fish is in season right now.',
-      'f1.sub':'Users should know what\'s good the moment they open the app.',
-      'f1.rd1':'<strong>Home screen redesign:</strong> Seasonal catch as hero component. Species, season reason, and origin delivered within the first scroll — minimising discovery friction.',
-      'f1.rd2':'<em>Target: CTR +10%p</em> — reducing steps from seasonal exposure to cart is the primary goal.',
-      'f2.tag':'Step 02 · Build Confidence',
-      'f2.t':'Reviews and freshness data turn hesitation into conviction.',
-      'f2.voice':'Others are buying this right now.',
-      'f2.sub':'The biggest barrier to online seafood purchase is distrust of freshness.',
-      'f2.rd1':'<strong>Info page enhancement:</strong> Real product photos, buyer reviews, and freshness grade badges structured as judgment anchors. Reduces uncertainty and prevents drop-off.',
-      'f2.rd2':'<em>Social proof pattern</em> — real-time purchase signals like "OO people bought this week" accelerate conviction.',
-      'f3.tag':'Step 03 · Decide',
-      'f3.t':'Confirm everything in the cart before committing.',
-      'f3.voice':'Check quantity, options, and price one last time.',
-      'f3.sub':'Resolving last-second anxiety is the key to defending conversion rate.',
-      'f3.rd1':'<strong>Cart page improvement:</strong> Composition, quantity, price, and options clearly summarised; CTA consolidated. Removes unnecessary steps to reduce drop-off.',
-      'f3.rd2':'Based on cart-to-checkout funnel analysis, <em>drop-off points reduced from 3 steps to 1</em> through flow redesign.',
-      'f4.tag':'Step 04 · Return',
-      'f4.t':'Seasonality itself becomes the reason to come back.',
-      'f4.voice':'Next month is yellowtail season. Want a reminder?',
-      'f4.sub':'Seasonal content is its own re-visit trigger.',
-      'f4.rd1':'<strong>Return loop design:</strong> Season alerts and next-season previews give users a reason to reopen the app regularly. Content drives retention.',
-      'f4.rd2':'<em>Target: 30-day repurchase +32%p</em> — building seasonal habits rather than one-off purchases to raise LTV.',
-      's6.c.ops':'Operations Collaboration',
-      's6.c.ops.d':'Agreed update cycle for real-time seasonality data and aligned store standards with web-exposed information.',
-      's6.c.des':'Design Collaboration',
-      's6.c.des.d':'Designed freshness-grade visualization components and aligned information hierarchy with perceived trust.',
-      's6.c.val':'Validation Structure',
-      's6.c.val.d':'A/B test design comparing exposed vs. non-exposed groups; 30-day cohort repurchase tracking.',
       'mvp.title':'MVP Execution<br>7 Iterations',
       'mvp.desc':'Across <strong>7 iterations</strong> from June to October 2025, the full cycle from research to launch was executed end-to-end — progressively refining the product through user interviews, A/B tests, and data validation.',
       'mvp.n1':'01','mvp.t1':'Research & Discovery','mvp.s1':'VOC analysis, delivery-app funnel research, direct-mall user interviews, fish market field visits',
@@ -1547,30 +940,95 @@
       'mvp.n5':'05','mvp.t5':'Revised Screens / Feature Spec / Policy Docs','mvp.s5':'Toss Payments integration, dev handoff documentation',
       'mvp.n6':'06','mvp.t6':'Around Offline Store / Toss Place Integration','mvp.s6':'End-to-end flow connecting in-store orders through to delivery',
       'mvp.n7':'07','mvp.t7':'Development Kickoff & Final Launch','mvp.s7':'QA · edge case definition · CTA event spec · GA4 & Amplitude integration · golden-path validation · launch event operations',
-      's7.title':'Results <em>·</em> Outcomes',
-      'r1.d':'Seasonality-content view and add-to-cart CTR increased','r1.s':'Lower search cost translated into activation',
-      'r2.d':'Direct-mall order CVR increased','r2.s':'Psychological barrier after cart was reduced',
-      'r3.d':'30-day repurchase rate reached 32%','r3.s':'Trust-led repeat purchase structure formed',
-      'r4.d':'Profitability base and improved unit economics','r4.s':'Validated a D2C-centered growth structure',
-      's7.ab.title':'A/B Test — Review-first vs. Seasonality-first',
-      'ab.base':'Review-first home','ab.impr':'Seasonality-first home',
-      'abm1':'Content view rate','abm2':'Add-to-cart CTR','abm3':'Order CVR','abm4':'Cart abandonment',
-      'io.inp':'Input','io.ab':'Validation','io.out':'Output',
-      'io1i':'Seasonality-content consumption increased','io1o':'More users entered cart',
-      'io2i':'Search cost decreased','io2o':'Checkout completion improved',
-      'io3i':'Trust-based purchase experience','io3o':'Repeat visits and profitability improved','io3kpi':'30-day repeat rate 32%',
-      's7.summary':'<strong>Core Achievement:</strong> In seafood commerce, the biggest lever was not adding features but translating unknown domain knowledge into <strong>predictable trust signals</strong>. Seasonality content improved the full funnel from browse to cart, payment, and repurchase.',
-      's8.title':'Lessons <em>·</em> Learned',
-      'l1.h':'Real problem definition starts behind the surface metric',
-      'l1.p':'A high drop-off number alone was not enough. Interviews revealed that the core user emotion was <strong>fear of making the wrong choice because of missing information</strong>, and that insight was then validated again with CTR and CVR.',
-      'l2.h':'Solving domain-specific information asymmetry creates the strongest business lever',
-      'l2.p':'The key was not technical feature delivery by itself. In seafood commerce, <strong>seasonality and freshness information</strong> was the real conversion lever.',
-      'l3.h':'The Build-Measure-Learn cycle becomes the language of persuasion and collaboration',
-      'l3.p':'We aligned operations on update processes, design on trust visualization, and external partners on real execution structure. <strong>Repeated testing became the collaboration backbone.</strong>',
-      'l4.h':'PM capability grows when the system works beyond the screen',
-      'l4.p':'This was not just a web improvement project. It was an operational ordering structure connecting online and offline stores, strengthening my perspective on <strong>building revenue-linked systems</strong>.',
       'next.label':'Next Case Study','next.title':'Explainable UX for AV →',
-      'footer.back':'← Projects'
+      'footer.back':'← Projects',
+      'hero.sub':'PickAround · Seasonal Seafood Ordering · 2024.12 – 2025.12',
+      'hero.eyebrow':'B2C Commerce · Funnel Design · A/B Testing',
+      'hero.h1':'Showing fish info at every funnel step<br><em>cut cart abandonment from 70% to 52%</em>',
+      'hero.question':'88% of new users on our own online store left before buying, so I surfaced information about each fish at every step of the funnel. An A/B test compared review-led browsing with season-led browsing, and order conversion rose from 22% to 34% (+12%p).',
+      'meta.role.l':'Role','meta.role.v':'Product Owner · 85% contribution',
+      'meta.period.l':'Period','meta.team.l':'Team','meta.team.v':'Full-stack 1 · UX Designer 1',
+      'meta.tools.l':'Tools','meta.tools.v':'SQL · Python · Amplitude · GA4 · Jira',
+      's1.title':'Background',
+      's1.lead':'<strong>88% of new users on our own store were leaving before they bought anything.</strong>',
+      's1.c1.num':'Q4 Goal','s1.c1.name':'200 orders a day on our own store',
+      's1.c1.desc':'We launched our own store to reduce the 20% delivery-app commission. The goal was to grow daily orders from 120–150. The supply chain had already been cut from 7 steps to 2.',
+      's1.c2.num':'Current State','s1.c2.name':'88% of new users left before buying',
+      's1.c2.desc':'Without season, origin, or texture information, unfamiliar fish were hard to choose. 8 of 10 UT participants asked when stock arrives and which fish are in season.',
+      's1.c3.num':'Business Risk','s1.c3.name':'Limits of relying on delivery apps',
+      's1.c3.desc':'Up to 20% of monthly net profit went to commissions. Even with more branches, delivery-zone limits meant delivery apps alone couldn&rsquo;t grow revenue.',
+      's1.flow.l':'AS-IS · Pre-purchase drop-off on our store',
+      's1.flow':'Enter store → no season, origin, or texture info → browsing drags on → leave without adding to cart → <strong>88% drop off before buying</strong>',
+      's2.title':'Goal',
+      'kpi1':'<strong>Input</strong> · Lower cart abandonment<br>Current rate (goal: reduce)',
+      'kpi2':'<strong>Output</strong> · Higher order conversion<br>Baseline · target 200 orders a day',
+      'kpi3':'<strong>Secondary</strong> · Baseline NPS<br>Home → cart lead time baseline 32 min',
+      's3.title':'Cause Analysis',
+      's3.lead':'<strong>Why don&rsquo;t users add to cart, or add and still not order?</strong> Funnel data (SQL), cohort analysis, in-depth interviews, and VOC analysis (Python) narrowed it to three causes.',
+      's3.c1.num':'Cause 1 · Test target ① Group A','s3.c1.name':'Not knowing what or how much to order',
+      's3.c1.desc':'&ldquo;I don&rsquo;t even know what&rsquo;s in season, and large/medium/small is subjective, so I worry it won&rsquo;t be enough for everyone.&rdquo; — VoC',
+      's3.c2.num':'Cause 2','s3.c2.name':'No set they liked',
+      's3.c2.desc':'&ldquo;With a platter I never know what I&rsquo;ll get, or whether it&rsquo;s just the usual flatfish, rockfish, and salmon with nothing seasonal, so I call the owner every time.&rdquo; — VoC',
+      's3.c3.num':'Cause 3 · Test target ② Group B','s3.c3.name':'Reviews didn&rsquo;t feel trustworthy',
+      's3.c3.desc':'When 48 interviewees were asked where they look for reviews before choosing sashimi, answers were scattered across delivery apps, Naver Map, friends, YouTube, and blogs. (Counts estimated from response ratios)',
+      's4.title':'Problem',
+      's4.problem':'Users leave without adding to cart<br>because they don&rsquo;t know what or how much to order.',
+      's4.target':'<strong>Target users:</strong> dinner for two (a variety of fish, a moderate amount). They make up 48% of platter sales, and their purchase rate after adding to cart is 1.5× other segments.',
+      's5.title':'Hypothesis &amp; Experiment',
+      's5.hyp':'Showing <em>whether a fish is in season and how much to order</em> across the <em>home, detail, and cart screens</em> will lower cart abandonment.',
+      'h.c1':'A/B test · 4 weeks','h.c2':'Metrics: cart abandonment · order conversion','h.c3':'54 respondents',
+      's5.lead':'<strong>Q. Which home screen makes it easier to add to cart?</strong> About 85% chose the season-led home screen.',
+      's5.a.h':'Group A · Treatment — about 85%',
+      's5.a1':'<strong>UX concept:</strong> information visualization (Predictable)',
+      's5.a2':'<strong>Fish info:</strong> in season + recently popular fish',
+      's5.a3':'<strong>Visual proof:</strong> real plating shots with plate size',
+      's5.a4':'<strong>Layout:</strong> season-led calendar',
+      's5.a5':'&ldquo;It&rsquo;s intuitive.&rdquo; &ldquo;I can tell exactly what&rsquo;s in season each month.&rdquo; &ldquo;I like that I can add to cart right away.&rdquo;',
+      's5.b.h':'Group B · Control — about 15%',
+      's5.b1':'<strong>UX concept:</strong> information list (thread)',
+      's5.b2':'<strong>Fish info:</strong> plain text list with taste/texture tags',
+      's5.b3':'<strong>Visual proof:</strong> one staged image',
+      's5.b4':'<strong>Layout:</strong> review thread list for browsing',
+      's5.b5':'&ldquo;How is this different from saving to cart?&rdquo; &ldquo;Nice to learn how to eat it, but...&rdquo; &ldquo;There&rsquo;s too much text.&rdquo;',
+      's5.concl':'<strong>Conclusion:</strong> Cause 1 was chosen as the core problem, and cause 3 (review trust) was excluded.',
+      's6.title':'Execution',
+      's6.strategy':'<strong>Solution strategy:</strong> provide fish information at every funnel step (home → detail → cart → order).',
+      's6.mvp.l':'MVP user flow',
+      's6.f1.h':'01 · Home — show season info first','s6.f1.a':'&lsquo;In season now&rsquo; badge · season calendar','s6.f1.b':'Browse seasonal fish, reviews, and picks','s6.f1.c':'Solves · uncertainty about the set',
+      's6.f2.h':'02 · Detail — taste, texture, season, origin at a glance','s6.f2.a':'Labels per fish: taste (clean, mild) · texture (soft/chewy)','s6.f2.b':'Check origin and price','s6.f2.c':'Solves · uncertainty about the set',
+      's6.f3.h':'03 · Cart — order by weight (g)','s6.f3.a':'Weight selector (g) · real photo per fish','s6.f3.b':'Portion guide: &lsquo;300g = 1–2 people&rsquo;, &lsquo;600g = 3 people&rsquo;','s6.f3.c':'Solves · vague information',
+      's6.f4.h':'04 · Order — re-check expectations before delivery','s6.f4.a':'Season info shown in the final order details','s6.f4.b':'&lsquo;Included items&rsquo; badges to re-check what will arrive','s6.f4.c':'Solves · vague information',
+      's6.collab':'<strong>Collaboration:</strong> I wrote the tracking event spec and handed it to the dev team, wrote development requirements, and managed development weekly in Jira.',
+      's6.sol.title':'Three solutions · reducing uncertainty about set, amount, and experience',
+      'sol1.tag':'01 · Uncertainty about the set','sol1.t':'Detailed fish descriptions &amp; product composition',
+      'sol1.voice':'Get to know each fish one by one','sol1.sub':'Fish descriptions help users understand what&rsquo;s in the product.',
+      'sol1.rd1':'&lsquo;In season now&rsquo; badge, best months to order, and curated seasonal imagery (e.g. cherry blossoms)',
+      'sol1.rd2':'Taste (clean, mild) and texture (soft/chewy) labels plus nutrition info (calories, protein, etc.)',
+      'sol2.tag':'02 · Vague information','sol2.t':'Order by weight &amp; choose kit options',
+      'sol2.voice':'Reduce anxiety by confirming the order before paying','sol2.sub':'The screen with the longest session duration before payment.',
+      'sol2.rd1':'Real photos and a weight (g) selector built into the cart, with portion labels such as &lsquo;1–2 people&rsquo; or &lsquo;3 people&rsquo; shown automatically from the total weight',
+      'sol2.rd2':'Season info and &lsquo;included items&rsquo; badges in the final order details to re-check expectations before delivery',
+      'sol3.tag':'03 · Inconsistent experience','sol3.t':'Help the next order with taste-based picks',
+      'sol3.voice':'Suggest new fish to try based on taste','sol3.sub':'Taste-based recommendations and detailed reviews.',
+      'sol3.rd1':'A like/dislike taste quiz for first-time users, then today&rsquo;s seasonal picks and matching drinks and sides based on the result',
+      'sol3.rd2':'Reviews collect satisfaction per fish (😊/😞) and specific feedback by occasion (meal or drinks)',
+      's7.title':'Results',
+      's7.lead':'<strong>Cart abandonment fell from 70% to 52%, and order conversion rose from 22% to 34%.</strong>',
+      'r1.d':'Input · Cart abandonment','r1.s':'70% → 52%',
+      'r2.d':'Output · Order conversion','r2.s':'22% → 34% · 120 → about 186 orders a day',
+      'r3.d':'Secondary · NPS','r3.s':'48 → 78',
+      'r4.n':'−15 min',
+      'r4.d':'Home → cart lead time','r4.s':'32 min → 17 min',
+      'r5.d':'Add-to-cart CTR','r5.s':'36% → 46%',
+      'r6.d':'Detail page view rate (secondary)','r6.s':'58% → 68%',
+      's7.note':'The 30-day repurchase rate is 32% (no before/after comparison). Abandonment, conversion, and add-to-cart CTR come from an Amplitude A/B test (review-led vs. season-led, 4 weeks); lead time was measured through funnel analysis.',
+      's8.title':'Lessons',
+      'l1.h':'Repeat the information you want to deliver throughout the journey',
+      'l1.p':'<strong>Going forward:</strong> When designing a funnel, I will plan for the key information to carry through each step.',
+      'l2.h':'One topic per screen, so it sticks in users&rsquo; memory',
+      'l2.p':'<strong>Going forward:</strong> I will focus each screen on one core topic instead of several.',
+      'l3.h':'Prevent the worst case from the customer&rsquo;s side',
+      'l3.p':'Refunds and re-payments were the final step that shaped how customers felt about the brand. <strong>Going forward:</strong> I will design exceptions first so these issues can be solved online as much as possible.'
     };
 
     const ko = {};
