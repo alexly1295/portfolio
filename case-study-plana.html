@@ -261,6 +261,17 @@
     /* ctx-label */
     .ctx-label{font-size:10px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--text-3);display:flex;align-items:center;gap:12px;margin:32px 0 16px;}
     .ctx-label::after{content:'';flex:1;height:1px;background:var(--border);}
+
+    .em-wrap{margin:8px 0 20px;padding:24px 20px;background:var(--bg-2);border:1px solid var(--border);border-radius:14px;overflow-x:auto;}
+    .em-svg{display:block;width:100%;min-width:720px;height:auto;font-family:'Inter','Pretendard',sans-serif;font-size:19px;}
+    .em-svg .em-code{fill:#E8182E;font-weight:700;}
+    .em-svg .em-lab{font-size:15px;}
+    .em-table-wrap{border:1px solid var(--border);border-radius:12px;overflow:hidden;background:var(--bg-card);margin-bottom:8px;}
+    .em-table{width:100%;border-collapse:collapse;}
+    .em-table th{font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--text-3);text-align:left;padding:12px 18px;background:rgba(255,255,255,.02);border-bottom:1px solid var(--border);}
+    .em-table td{font-size:13.5px;color:var(--text-2);line-height:1.7;padding:16px 18px;border-bottom:1px solid var(--border);vertical-align:top;}
+    .em-table td:first-child{color:var(--text);font-weight:500;width:30%;}
+    .em-table tr:last-child td{border-bottom:none;}
     .fig{margin:28px 0;}
     .fig img{width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--border);cursor:none;}
     .fig figcaption{font-size:12px;color:var(--text-3);line-height:1.65;margin-top:10px;}
@@ -501,8 +512,8 @@
         <figure class="fig" style="margin:0;"><img src="./Plana/exec-03.jpg" alt="물리·디지털 조작부 배치 다이어그램" loading="lazy" /></figure>
       </div>
       <figure class="fig">
-        <img src="./Plana/exec-02.jpg" alt="기존 드론 컨트롤 패드 기반 패널" loading="lazy" />
-        <figcaption data-i18n="s6.asis.fig"><strong>As-is</strong> — 정보 재배치 리서치(좌상), 물리·디지털 조작부 배치(우상), 기존 드론 컨트롤 패드 기반 팝업형 패널(아래).</figcaption>
+        <img src="./Plana/old-screen-asis.jpg" alt="기존 드론 컨트롤 패드 화면 (As-is)" loading="lazy" />
+        <figcaption data-i18n="s6.asis.fig"><strong>As-is</strong> — 정보 재배치 리서치(좌상), 물리·디지털 조작부 배치(우상), 기존 1:6 드론 컨트롤 패드 화면(아래). 제어 모드·FCTP·기체 정보·게이지가 한 화면에 같은 위계로 나열돼 있었습니다.</figcaption>
       </figure>
 
       <div class="ctx-label" data-i18n="s6.tobe.l">To-be · UX cockpit 패널 (반응형)</div>
@@ -514,6 +525,14 @@
         <figure class="fig" style="margin:0;"><img src="./Plana/flow-0-2a.png" alt="기체 상세 미니 모달 (FUEL)" loading="lazy" /><figcaption data-i18n="s6.tobe.fig2"><strong>공통 · 정보 재배치</strong> — 기체 상세 미니 모달</figcaption></figure>
         <figure class="fig" style="margin:0;"><img src="./Plana/flow-A1.png" alt="관제 교신 두절 모달" loading="lazy" /><figcaption data-i18n="s6.tobe.fig3"><strong>A1 · 관제 교신 두절 · 복귀형</strong> — 대표 화면</figcaption></figure>
       </div>
+
+      <div class="ctx-label" data-i18n="em.l">비상 상황 구분 · 상태 분기 처리</div>
+      <p class="cs-p" data-i18n="em.p">HMI가 비상 상태를 먼저 구분해, <strong>교신 두절은 루트 복귀</strong>로, <strong>동력 고장은 착륙</strong>으로 분기합니다. 시스템이 처리할 수 있는 단계는 자동으로 넘기고, 조종사는 확인하거나 중단합니다.</p>
+      <div class="em-wrap"><svg class="em-svg" viewBox="0 0 1500 506" role="img" aria-label="비상 상태 구분 흐름도"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9A9AA6"/></marker><marker id="ah-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#E8182E"/></marker></defs><polygon points="117,144 233,214 117,284 1,214" fill="var(--bg-card)" stroke="#E8182E" stroke-width="2"/><text x="117" y="208" text-anchor="middle" fill="var(--text)" font-weight="700" data-i18n="em.d1">비상 상태</text><text x="117" y="234" text-anchor="middle" fill="var(--text)" font-weight="700" data-i18n="em.d2">구분</text><path d="M117,144 L117,83 L302,83" fill="none" stroke="#9A9AA6" stroke-width="2" marker-end="url(#ah)"/><text x="122" y="56" text-anchor="start" class="em-lab" fill="var(--text-3)" data-i18n="em.l1">교신 두절</text><path d="M117,284 L117,347 L302,347" fill="none" stroke="#9A9AA6" stroke-width="2" marker-end="url(#ah)"/><text x="122" y="382" text-anchor="start" class="em-lab" fill="var(--text-3)" data-i18n="em.l2">동력 고장</text><path d="M508,83 L544,83" fill="none" stroke="#9A9AA6" stroke-width="2" marker-end="url(#ah)"/><path d="M752,83 L788,83" fill="none" stroke="#9A9AA6" stroke-width="2" marker-end="url(#ah)"/><path d="M996,83 L1032,83" fill="none" stroke="#9A9AA6" stroke-width="2" marker-end="url(#ah)"/><path d="M1240,83 L1276,83" fill="none" stroke="#9A9AA6" stroke-width="2" marker-end="url(#ah)"/><path d="M649,116 L649,164" fill="none" stroke="#E8182E" stroke-width="2" marker-end="url(#ah-r)"/><text x="658" y="145" text-anchor="start" class="em-lab" fill="#E8182E" data-i18n="em.l3">루트 없음</text><path d="M870,116 L870,164" fill="none" stroke="#E8182E" stroke-width="2" marker-end="url(#ah-r)"/><text x="862" y="145" text-anchor="end" class="em-lab" fill="#E8182E" data-i18n="em.l4">무응답</text><path d="M915,166 L915,118" fill="none" stroke="#9A9AA6" stroke-width="2" marker-end="url(#ah)"/><text x="924" y="145" text-anchor="start" class="em-lab" fill="var(--text-3)" data-i18n="em.l5">응답</text><path d="M996,199 L1032,199" fill="none" stroke="#E8182E" stroke-width="2" marker-end="url(#ah-r)"/><text x="1015" y="256" text-anchor="middle" class="em-lab" fill="#E8182E" data-i18n="em.l6">무응답</text><path d="M508,347 L544,347" fill="none" stroke="#E8182E" stroke-width="2" marker-end="url(#ah-r)"/><path d="M752,347 L788,347" fill="none" stroke="#E8182E" stroke-width="2" marker-end="url(#ah-r)"/><path d="M893,314 L893,285 L405,285 L405,312" fill="none" stroke="#9A9AA6" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#ah)"/><text x="649" y="274" text-anchor="middle" class="em-lab" fill="var(--text-3)" data-i18n="em.l7">[자동 처리 재개] · 중단된 항목부터</text><path d="M405,380 L405,424" fill="none" stroke="#9A9AA6" stroke-width="2" marker-end="url(#ah)"/><text x="416" y="408" text-anchor="start" class="em-lab" fill="var(--text-3)" data-i18n="em.l8">처리 완료</text><rect x="302" y="50" width="206" height="66" rx="8" fill="var(--bg-card)" stroke="rgba(255,255,255,.18)"/><text x="405.0" y="89.0" text-anchor="middle" fill="var(--text)" font-weight="500"><tspan class="em-code">A1</tspan><tspan dx="9" data-i18n="em.a1">교신 두절</tspan></text><rect x="546" y="50" width="206" height="66" rx="8" fill="var(--bg-card)" stroke="rgba(255,255,255,.18)"/><text x="649.0" y="89.0" text-anchor="middle" fill="var(--text)" font-weight="500"><tspan class="em-code">A2</tspan><tspan dx="9" data-i18n="em.a2">체크리스트</tspan></text><rect x="790" y="50" width="206" height="66" rx="8" fill="var(--bg-card)" stroke="rgba(255,255,255,.18)"/><text x="893.0" y="89.0" text-anchor="middle" fill="var(--text)" font-weight="500"><tspan class="em-code">A3</tspan><tspan dx="9" data-i18n="em.a3">루트 수신</tspan></text><rect x="1034" y="50" width="206" height="66" rx="8" fill="var(--bg-card)" stroke="rgba(255,255,255,.18)"/><text x="1137.0" y="89.0" text-anchor="middle" fill="var(--text)" font-weight="500"><tspan class="em-code">A4</tspan><tspan dx="9" data-i18n="em.a4">자동 보정</tspan></text><rect x="1278" y="50" width="206" height="66" rx="8" fill="#F0ECE6" stroke="#F0ECE6"/><text x="1381.0" y="89.0" text-anchor="middle" fill="#0B0C11" font-weight="700"><tspan data-i18n="em.ok">정상 비행 · 복귀</tspan></text><rect x="546" y="166" width="206" height="66" rx="8" fill="var(--bg-card)" stroke="rgba(255,255,255,.18)"/><text x="649.0" y="205.0" text-anchor="middle" fill="var(--text)" font-weight="500"><tspan class="em-code">A6</tspan><tspan dx="9" data-i18n="em.a6">루트 제안</tspan></text><rect x="790" y="166" width="206" height="66" rx="8" fill="var(--bg-card)" stroke="rgba(255,255,255,.18)"/><text x="893.0" y="205.0" text-anchor="middle" fill="var(--text)" font-weight="500"><tspan class="em-code">A5</tspan><tspan dx="9" data-i18n="em.a5">응답 확인</tspan></text><rect x="1034" y="166" width="206" height="66" rx="8" fill="#262731" stroke="rgba(255,255,255,.12)"/><text x="1137.0" y="205.0" text-anchor="middle" fill="var(--text)" font-weight="500"><tspan class="em-code">A7</tspan><tspan dx="9" data-i18n="em.a7">비상착륙</tspan></text><rect x="302" y="314" width="206" height="66" rx="8" fill="var(--bg-card)" stroke="rgba(255,255,255,.18)"/><text x="405.0" y="353.0" text-anchor="middle" fill="var(--text)" font-weight="500"><tspan class="em-code">B1</tspan><tspan dx="9" data-i18n="em.b1">자동 처리 중</tspan></text><rect x="546" y="314" width="206" height="66" rx="8" fill="var(--bg-card)" stroke="rgba(255,255,255,.18)"/><text x="649.0" y="353.0" text-anchor="middle" fill="var(--text)" font-weight="500"><tspan class="em-code">B2</tspan><tspan dx="9" data-i18n="em.b2">2초 누름</tspan></text><rect x="790" y="314" width="206" height="66" rx="8" fill="var(--bg-card)" stroke="rgba(255,255,255,.18)"/><text x="893.0" y="353.0" text-anchor="middle" fill="var(--text)" font-weight="500"><tspan class="em-code">B3</tspan><tspan dx="9" data-i18n="em.b3">수동 조종</tspan></text><rect x="294" y="426" width="228" height="66" rx="8" fill="#262731" stroke="rgba(255,255,255,.12)"/><text x="408.0" y="465.0" text-anchor="middle" fill="var(--text)" font-weight="500"><tspan class="em-code">B4</tspan><tspan dx="9" data-i18n="em.b4">비상 착륙 안내</tspan></text></svg></div>
+      <div class="em-table-wrap"><table class="em-table">
+        <thead><tr><th data-i18n="em.th1">카테고리</th><th data-i18n="em.th2">인터랙션 특징</th></tr></thead>
+        <tbody><tr><td data-i18n="em.t1">관제 교신 두절 · 복귀형</td><td data-i18n="em.t1d">합의 루트 수신 → Accept 대기 → 자동 루트 보정 → 정상 비행 + 루트 복귀. 무응답이면 비상착륙(보조 비행)</td></tr><tr><td data-i18n="em.t2">동력 고장 · 착륙형</td><td data-i18n="em.t2d">오류코드 전송·전력 차단·엔진 분리를 자동 처리 → 비상 착륙 안내. 2초 길게 눌러 중단하면 수동 조종, [자동 처리 재개] 시 중단된 항목부터 처리</td></tr><tr><td data-i18n="em.t3">공통</td><td data-i18n="em.t3d">상태 → 의사결정 → 처리 → 복귀·종료 4단계 모달, &ldquo;해당 매뉴얼로 가기&rdquo; 링크</td></tr></tbody>
+      </table></div>
     </section>
 
     <!-- 07 SCREEN FLOW -->
@@ -709,11 +728,43 @@
     'st3.desc':'The system sends error codes, cuts power, and corrects the route; the pilot confirms or stops it.<br><br><strong>With:</strong> Avionics team',
     's6.asis.l':'As-is · Research — based on the 1:6 drone control UI',
     's6.asis.p':'I re-laid out the information from the existing control pad and combined physical and digital controls.',
-    's6.asis.fig':'<strong>As-is</strong> — information re-layout research (top left), physical/digital control layout (top right), and the pop-up panel based on the existing drone control pad (bottom).',
+    's6.asis.fig':'<strong>As-is</strong> — information re-layout research (top left), physical/digital control layout (top right), and the existing 1:6 drone control pad screen (bottom), where control modes, FCTP, aircraft data and gauges all sat on one screen at the same level.',
     's6.tobe.l':'To-be · UX cockpit panel (responsive)',
     's6.tobe.fig1':'<strong>Home screen</strong> — flight schedule, map, and weather on top; Mode Setting, Pilot Mode, Engage Status, Notice, Route, and Checklist re-laid out below.',
     's6.tobe.fig2':'<strong>Common · Information re-layout</strong> — aircraft detail mini modal',
     's6.tobe.fig3':'<strong>A1 · Lost ATC communication · Return</strong> — key screen',
+    "em.d1":"Classify",
+    "em.d2":"emergency",
+    "em.l1":"Lost comms",
+    "em.l2":"Power failure",
+    "em.l3":"No route",
+    "em.l4":"No response",
+    "em.l5":"Response",
+    "em.l6":"No response",
+    "em.l7":"[Resume auto handling] · from the stopped item",
+    "em.l8":"Done",
+    "em.a1":"Lost comms",
+    "em.a2":"Checklist",
+    "em.a3":"Route received",
+    "em.a4":"Auto correction",
+    "em.ok":"Normal flight · return",
+    "em.a6":"Route suggestion",
+    "em.a5":"Response check",
+    "em.a7":"Emergency landing",
+    "em.b1":"Auto handling",
+    "em.b2":"Hold 2s",
+    "em.b3":"Manual control",
+    "em.b4":"Landing guidance",
+    "em.t1":"Lost ATC comms · return",
+    "em.t1d":"Receive agreed route → wait for Accept → auto route correction → normal flight + route return. No response leads to an emergency landing (assisted flight)",
+    "em.t2":"Power failure · landing",
+    "em.t2d":"Auto-handles error code transmission, power cut and engine separation → emergency landing guidance. Press and hold 2s to stop and fly manually; [Resume auto handling] continues from the stopped item",
+    "em.t3":"Common",
+    "em.t3d":"Four-step modal: state → decision → handling → return/close, with a &ldquo;Go to manual&rdquo; link",
+    "em.l":"Emergency classification · state branching",
+    "em.p":"The HMI classifies the emergency first and branches <strong>lost comms toward route return</strong> and <strong>power failure toward landing</strong>. Steps the system can handle run automatically, and the pilot confirms or stops them.",
+    "em.th1":"Category",
+    "em.th2":"Interaction",
     's7.title':'Screen Flow',
     's7.lead':'<strong>I connected the screen flows for both emergencies with a four-step modal structure.</strong> The shared structure is state → decision → handling → return/close, and every modal has a &ldquo;Go to manual&rdquo; link.',
     's7.a.h':'A · Lost ATC communication · Return',
