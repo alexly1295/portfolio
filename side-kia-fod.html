@@ -450,6 +450,9 @@
     .sub:last-child{border-bottom:0;}
     .sub-num{font-family:'Lexend',sans-serif;font-size:11px;font-weight:600;letter-spacing:.18em;color:var(--accent);margin-bottom:8px;}
     .sub-title{font-family:'Lexend',sans-serif;font-size:clamp(19px,2vw,25px);font-weight:700;letter-spacing:-.5px;line-height:1.3;color:var(--text);margin-bottom:24px;}
+    .sum-tbl td{font-size:14.5px;padding:18px 20px;}
+    .sum-tbl td:first-child{width:150px;color:var(--text-3);font-weight:500;}
+    .sum-tbl .acc{color:var(--accent);font-weight:600;}
     .panel-nav{display:flex;justify-content:space-between;gap:12px;margin-top:36px;}
     .panel-nav button{background:none;border:1px solid var(--border-h);border-radius:100px;color:var(--text-2);font-family:inherit;font-size:13px;padding:9px 18px;}
     .panel-nav button:hover{color:var(--accent);border-color:var(--accent-glow);}
@@ -576,7 +579,7 @@
 
 
   <div class="kf-layout">
-    <div class="side-nav" id="sideNav" role="tablist" aria-label="Contents"><button class="side-link active" data-tab="analysis"><span class="side-num">01</span><span data-i18n="p1.t">현황 분석</span></button><button class="side-link" data-tab="service"><span class="side-num">02</span><span data-i18n="p2.t">서비스 설계</span></button><button class="side-link" data-tab="data"><span class="side-num">03</span><span data-i18n="p3.t">데이터 구조</span></button><button class="side-link" data-tab="screens"><span class="side-num">04</span><span data-i18n="p4.t">화면 설계</span></button><button class="side-link" data-tab="kpi"><span class="side-num">05</span><span data-i18n="p5.t">KPI</span></button></div>
+    <div class="side-nav" id="sideNav" role="tablist" aria-label="Contents"><button class="side-link active" data-tab="analysis"><span class="side-num">01</span><span data-i18n="p1.t">현황 분석</span></button><button class="side-link" data-tab="service"><span class="side-num">02</span><span data-i18n="p2.t">서비스 설계</span></button><button class="side-link" data-tab="data"><span class="side-num">03</span><span data-i18n="p3.t">데이터 구조</span></button><button class="side-link" data-tab="screens"><span class="side-num">04</span><span data-i18n="p4.t">화면 설계</span></button><button class="side-link" data-tab="kpi"><span class="side-num">05</span><span data-i18n="p5.t">KPI</span></button><button class="side-link" data-tab="summary"><span class="side-num">06</span><span data-i18n="p6.t">핵심 결과 요약</span></button></div>
     <div class="kf-main">
       <section class="cs-panel" data-panel="analysis" id="analysis">
         <div class="panel-head"><div class="cs-section-num">01</div><h2 class="cs-section-title" data-i18n="p1.t">현황 분석</h2></div>
@@ -905,6 +908,22 @@
           </tbody></table></div>
       <p class="cs-p" data-i18n="s5.next"><strong>Next Action · 유관 조직 조율 및 런칭 제안:</strong> 손익분기 유료 약 429명(월 4,900원)과 최소 구독률을 가드레일로 제안하고, 효과 검증은 가설 A/B 결과를 기준으로 합니다. 구독·결제를 포함한 전체 구축비는 약 1억 2,280만 원, 구독 추가 시 운영비는 월 약 204만 원입니다.</p>
       <p class="disclaimer" data-i18n="s8.disc">개인 프로젝트로 진행한 설계안이며, 기아의 공식 서비스가 아닙니다. 수치는 공개 자료 기반 추정과 목표치이고 효과는 아직 검증되지 않았습니다.</p>
+        </div>
+      </section>
+      <section class="cs-panel" data-panel="summary" id="summary" hidden>
+        <div class="panel-head"><div class="cs-section-num">06</div><h2 class="cs-section-title" data-i18n="p6.t">핵심 결과 요약</h2></div>
+        <div class="sub" id="sub-6-1">
+          <div class="sub-num">6-1</div>
+          <h3 class="sub-title" data-i18n="sub61">중요한 일정 전, 비·눈을 피한 세차 타이밍을 먼저 알려줍니다</h3>
+      <div class="tbl-wrap sum-tbl"><table class="tbl"><tbody>
+        <tr><td data-i18n="sum.r0.l">누가</td><td data-i18n="sum.r0.v">중요한 일정이 잦은 영업직·강사 (30~40대 기아 커넥트 사용자)</td></tr>
+        <tr><td data-i18n="sum.r1.l">어디서</td><td data-i18n="sum.r1.v">기아 커넥트 앱(일정 등록·알림) + 차량 CID(일정 조회·길안내)</td></tr>
+        <tr><td data-i18n="sum.r2.l">무엇을</td><td data-i18n="sum.r2.v">일정 2일 전부터 예보를 확인해, 비·눈 없는 세차 시간대와 일정 지역 세차장을 푸시로 제안</td></tr>
+        <tr><td data-i18n="sum.r3.l">무엇으로</td><td data-i18n="sum.r3.v">기상청 예보 배치 판정 · FCM 푸시 · 카카오 로컬 세차장 조회 · 멱등성 키로 중복 발송 차단</td></tr>
+        <tr><td data-i18n="sum.r4.l">얼마 동안</td><td data-i18n="sum.r4.v">구축 12주 (평균 4명, MVP 약 1억 290만 원) · MVP 무료 → 유료 고도화 → 정비 연계 (M+12)</td></tr>
+        <tr><td data-i18n="sum.r5.l">어디서 막혔나</td><td data-i18n="sum.r5.v">예보가 자주 바뀜 → 1시간 이상 변동 시에만 변경 알림<br>기상청 장애·배치 재실행 → 틀린 알림보다 즉시 중단, 멱등성 키로 중복 차단<br>&lsquo;세차 일정 저장&rsquo;을 매장 예약으로 오인 → 버튼·완료 문구에 &lsquo;매장 예약 아님&rsquo; 명시</td></tr>
+        <tr><td data-i18n="sum.r6.l">결과</td><td data-i18n="sum.r6.v"><strong class="acc">설계안 단계 (효과 미검증) · 알림군 90일 유지율 +20%를 A/B로 검증, 손익분기 유료 429명</strong></td></tr>
+      </tbody></table></div>
         </div>
       </section>
     </div>
@@ -1337,6 +1356,22 @@
       "s5.wbs.l": "Build schedule (WBS)",
       "sub54": "Build schedule and cost",
       "p5.t": "KPI",
+      "sum.r0.l": "Who",
+      "sum.r0.v": "Sales reps and instructors with frequent important appointments (Kia Connect users in their 30s–40s)",
+      "sum.r1.l": "Where",
+      "sum.r1.v": "Kia Connect app (register appointments, alerts) + vehicle CID (view appointments, navigation)",
+      "sum.r2.l": "What",
+      "sum.r2.v": "From 2 days before an appointment, check the forecast and push a rain- and snow-free wash window and car washes near the appointment",
+      "sum.r3.l": "With what",
+      "sum.r3.v": "Batch decisions on KMA forecasts · FCM push · Kakao Local car wash lookup · idempotency keys to block duplicate sends",
+      "sum.r4.l": "How long",
+      "sum.r4.v": "12-week build (about 4 people, MVP about KRW 102.9M) · free MVP → paid upgrade → maintenance tie-in (M+12)",
+      "sum.r5.l": "Where it got stuck",
+      "sum.r5.v": "Forecasts change often → change alerts only when the window moves by 1 hour or more<br>Weather outages and batch re-runs → stop rather than send a wrong alert, block duplicates with idempotency keys<br>&lsquo;Save wash plan&rsquo; mistaken for a store booking → say &lsquo;not a store booking&rsquo; on the button and confirmation",
+      "sum.r6.l": "Result",
+      "sum.r6.v": "<strong class=\"acc\">Design stage (impact not yet validated) · validate +20% 90-day retention for the alert group by A/B; break-even at 429 paid users</strong>",
+      "sub61": "Before important appointments, tell drivers when to wash to avoid rain and snow",
+      "p6.t": "Key Summary",
       "next.label": "Next Project",
       "next.title": "Transcription Note →",
       "footer.back": "← Projects"
