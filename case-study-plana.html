@@ -272,6 +272,24 @@
     .em-table td{font-size:13.5px;color:var(--text-2);line-height:1.7;padding:16px 18px;border-bottom:1px solid var(--border);vertical-align:top;}
     .em-table td:first-child{color:var(--text);font-weight:500;width:30%;}
     .em-table tr:last-child td{border-bottom:none;}
+
+    .pg{margin:8px 0 0;}
+    .pg-view{position:relative;overflow:hidden;border-radius:14px;border:1px solid var(--border);background:#0B0C11;touch-action:pan-y;}
+    .pg-track{display:flex;transition:transform .5s cubic-bezier(.25,.8,.25,1);}
+    .pg-slide{flex:0 0 100%;margin:0;}
+    .pg-slide img{display:block;width:100%;height:auto;aspect-ratio:2403/1078;object-fit:cover;}
+    .pg-nav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(11,12,17,.55);backdrop-filter:blur(8px);color:#fff;font-size:24px;line-height:1;display:flex;align-items:center;justify-content:center;transition:background .2s,border-color .2s;}
+    .pg-nav:hover{background:var(--accent);border-color:var(--accent);}
+    .pg-prev{left:14px;} .pg-next{right:14px;}
+    .pg-count{position:absolute;right:14px;bottom:12px;font-family:'Lexend',sans-serif;font-size:11px;letter-spacing:.1em;color:#fff;background:rgba(11,12,17,.55);padding:4px 10px;border-radius:100px;}
+    .pg-foot{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;margin-top:12px;}
+    .pg-cap{display:none;font-size:12px;color:var(--text-3);line-height:1.65;}
+    .pg-cap.on{display:block;}
+    .pg-cap strong{color:var(--text-2);font-weight:500;}
+    .pg-dots{display:flex;gap:8px;padding-top:4px;flex-shrink:0;}
+    .pg-dot{width:8px;height:8px;border-radius:50%;border:0;padding:0;background:var(--border-h);transition:width .3s,background .3s;}
+    .pg-dot.on{width:22px;border-radius:4px;background:var(--accent);}
+    @media(max-width:640px){.pg-nav{width:34px;height:34px;font-size:20px;}}
     .fig{margin:28px 0;}
     .fig img{width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--border);cursor:none;}
     .fig figcaption{font-size:12px;color:var(--text-3);line-height:1.65;margin-top:10px;}
@@ -611,6 +629,15 @@
         <img src="./Plana/results.jpg" alt="VR 시뮬레이터 비행 화면" loading="lazy" />
         <figcaption data-i18n="s8.fig"><strong>VR 시뮬레이터</strong> — 목재 모형과 하드 프레임 위에서 VR로 같은 비상 상황을 비행하며 두 패널을 비교했습니다.</figcaption>
       </figure>
+
+      <div class="ctx-label" data-i18n="pg.l">Prototype · 목업과 VR 테스트 현장</div>
+      <div class="pg" id="protoGallery">
+        <div class="pg-view"><div class="pg-track"><figure class="pg-slide"><img src="./Plana/prototype-1.jpg" alt="Prototype photo 1" loading="lazy" /></figure><figure class="pg-slide"><img src="./Plana/prototype-2.jpg" alt="Prototype photo 2" loading="lazy" /></figure><figure class="pg-slide"><img src="./Plana/prototype-3.jpg" alt="Prototype photo 3" loading="lazy" /></figure></div>
+          <button class="pg-nav pg-prev" aria-label="Previous">‹</button><button class="pg-nav pg-next" aria-label="Next">›</button>
+          <div class="pg-count"><span class="pg-i">1</span> / 3</div>
+        </div>
+        <div class="pg-foot"><div class="pg-caps"><p class="pg-cap on" data-i18n="pg.c1"><strong>목업 콕핏</strong> — 조종석·컨트롤 스틱·패널 위치를 실제 크기로 배치한 목재 프로토타입</p><p class="pg-cap" data-i18n="pg.c2"><strong>VR 비행 테스트</strong> — 조종사가 목업 위에서 VR로 같은 비상 상황을 비행하며 두 패널을 비교</p><p class="pg-cap" data-i18n="pg.c3"><strong>패널 배치 리서치</strong> — 실물 크기 도면 위에서 조작부와 디스플레이 위치를 검토</p></div><div class="pg-dots"><button class="pg-dot on" aria-label="1"></button><button class="pg-dot" aria-label="2"></button><button class="pg-dot" aria-label="3"></button></div></div>
+      </div>
     </section>
 
     <!-- 09 LESSONS -->
@@ -733,6 +760,10 @@
     's6.tobe.fig1':'<strong>Home screen</strong> — flight schedule, map, and weather on top; Mode Setting, Pilot Mode, Engage Status, Notice, Route, and Checklist re-laid out below.',
     's6.tobe.fig2':'<strong>Common · Information re-layout</strong> — aircraft detail mini modal',
     's6.tobe.fig3':'<strong>A1 · Lost ATC communication · Return</strong> — key screen',
+    "pg.c1":"<strong>Mock-up cockpit</strong> — a full-scale wooden prototype placing the seat, control stick and panels",
+    "pg.c2":"<strong>VR flight test</strong> — pilots flew the same emergency in VR on the mock-up to compare the two panels",
+    "pg.c3":"<strong>Panel layout research</strong> — reviewing controls and display positions on a full-scale drawing",
+    "pg.l":"Prototype · mock-up and VR test",
     "em.d1":"Classify",
     "em.d2":"emergency",
     "em.l1":"Lost comms",
@@ -855,6 +886,22 @@
   })();
   </script>
   <div id="lb" aria-hidden="true"><img alt="" /></div>
-  <script>(function(){const lb=document.getElementById('lb');const lbi=lb.querySelector('img');document.querySelectorAll('.fig img').forEach(i=>i.addEventListener('click',()=>{lbi.src=i.src;lb.classList.add('on');}));lb.addEventListener('click',()=>lb.classList.remove('on'));addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on');});})();</script>
+  <script>(function(){const lb=document.getElementById('lb');const lbi=lb.querySelector('img');document.querySelectorAll('.fig img').forEach(i=>i.addEventListener('click',()=>{lbi.src=i.src;lb.classList.add('on');}));lb.addEventListener('click',()=>lb.classList.remove('on'));addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on');});})();
+  /* ── PROTOTYPE GALLERY ── */
+  (function(){
+    const g=document.getElementById('protoGallery'); if(!g) return;
+    const track=g.querySelector('.pg-track'), n=g.querySelectorAll('.pg-slide').length;
+    const dots=[...g.querySelectorAll('.pg-dot')], caps=[...g.querySelectorAll('.pg-cap')], idx=g.querySelector('.pg-i');
+    let i=0;
+    function go(k){ i=(k+n)%n; track.style.transform='translateX('+(-100*i)+'%)'; dots.forEach((d,j)=>d.classList.toggle('on',j===i)); caps.forEach((c,j)=>c.classList.toggle('on',j===i)); idx.textContent=i+1; }
+    g.querySelector('.pg-prev').addEventListener('click',()=>go(i-1));
+    g.querySelector('.pg-next').addEventListener('click',()=>go(i+1));
+    dots.forEach((d,j)=>d.addEventListener('click',()=>go(j)));
+    let x0=null; const v=g.querySelector('.pg-view');
+    v.addEventListener('touchstart',e=>{x0=e.touches[0].clientX;},{passive:true});
+    v.addEventListener('touchend',e=>{ if(x0===null) return; const dx=e.changedTouches[0].clientX-x0; if(Math.abs(dx)>40) go(i+(dx<0?1:-1)); x0=null; });
+    v.querySelectorAll('img').forEach(img=>img.addEventListener('click',e=>e.stopImmediatePropagation(),true));
+  })();
+</script>
 </body>
 </html>
