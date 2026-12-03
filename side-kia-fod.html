@@ -453,6 +453,24 @@
     .sum-tbl td{font-size:14.5px;padding:18px 20px;}
     .sum-tbl td:first-child{width:150px;color:var(--text-3);font-weight:500;}
     .sum-tbl .acc{color:var(--accent);font-weight:600;}
+    .gantt-wrap{overflow-x:auto;margin:20px 0 32px;border:1px solid var(--border);border-radius:12px;background:var(--bg-card);}
+    .gantt{min-width:860px;}
+    .g-row{display:grid;grid-template-columns:150px repeat(12,minmax(0,1fr)) 56px;align-items:center;border-bottom:1px solid var(--border);min-height:58px;position:relative;}
+    .g-row:last-child{border-bottom:0;}
+    .g-row>*{grid-row:1;}
+    .g-lab{grid-column:1;padding:0 16px;font-size:13px;color:var(--text);font-weight:500;white-space:nowrap;}
+    .g-head{min-height:40px;background:rgba(255,255,255,.02);}
+    .g-head .g-lab,.g-wk,.g-head .g-mm{font-size:10px;font-weight:600;letter-spacing:.1em;color:var(--text-3);}
+    .g-wk{text-align:center;}
+    .g-cell{align-self:stretch;border-left:1px solid rgba(255,255,255,.04);}
+    .g-bar{z-index:1;margin:0 3px;height:38px;border-radius:6px;background:var(--accent);color:#0B0C11;font-size:11px;font-weight:600;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.2;padding:0 6px;overflow:hidden;}
+    .g-bar{word-break:keep-all;}
+    .g-bar.narrow{font-size:10px;padding:0 2px;margin:0 2px;letter-spacing:-.02em;}
+    .g-bar.alt{background:rgba(139,195,74,.35);color:#E6F4D2;border:1px solid rgba(139,195,74,.6);}
+    .g-mm{text-align:center;font-family:'Lexend',sans-serif;font-size:13px;color:var(--text-2);}
+    .g-total{background:rgba(255,255,255,.02);}
+    .g-total .g-lab,.g-total .g-mm{color:var(--accent);font-weight:600;}
+    .g-note{font-size:12.5px;color:var(--text-2);padding-left:8px;}
     .panel-nav{display:flex;justify-content:space-between;gap:12px;margin-top:36px;}
     .panel-nav button{background:none;border:1px solid var(--border-h);border-radius:100px;color:var(--text-2);font-family:inherit;font-size:13px;padding:9px 18px;}
     .panel-nav button:hover{color:var(--accent);border-color:var(--accent-glow);}
@@ -895,17 +913,7 @@
         <div class="cs-stat"><div class="cs-stat-num" data-i18n="s8.c3n">12주</div><div class="cs-stat-label" data-i18n="s8.c3"><strong>구축 일정</strong><br>기획·설계 → 앱 UI·API·CID·연동 → QA·UT</div></div>
       </div>
       <div class="ctx-label" data-i18n="s5.wbs.l">구축 일정 (WBS)</div>
-      <div class="tbl-wrap"><table class="tbl">
-          <thead><tr><th data-i18n="s5.wbs.h0">기능 영역</th><th data-i18n="s5.wbs.h1">W1–W3</th><th data-i18n="s5.wbs.h2">W4–W8</th><th data-i18n="s5.wbs.h3">W9–W12</th><th data-i18n="s5.wbs.h4">M/M</th></tr></thead>
-          <tbody>
-            <tr><td data-i18n="s5.wbs.r0c0">기획 · 설계</td><td data-i18n="s5.wbs.r0c1">요구사항·정책 정의 → E2E·화면 설계</td><td></td><td></td><td>1.5</td></tr>
-            <tr><td data-i18n="s5.wbs.r1c0">개발 · 앱 UI</td><td></td><td data-i18n="s5.wbs.r1c2">일정 등록·세차 일정 저장 → 알림 상세·알림함</td><td></td><td>2.5</td></tr>
-            <tr><td data-i18n="s5.wbs.r2c0">개발 · API</td><td></td><td data-i18n="s5.wbs.r2c2">일정 API → 알림 판정·상태 처리 → 배치·중복 검사</td><td></td><td>3.0</td></tr>
-            <tr><td data-i18n="s5.wbs.r3c0">개발 · CID</td><td></td><td data-i18n="s5.wbs.r3c2">시동 시 확인 팝업</td><td data-i18n="s5.wbs.r3c3">길안내 연동</td><td>1.5</td></tr>
-            <tr><td data-i18n="s5.wbs.r4c0">개발 · 연동</td><td></td><td data-i18n="s5.wbs.r4c2">기상청·FCM → 카카오 로컬</td><td></td><td>1.5</td></tr>
-            <tr><td data-i18n="s5.wbs.r5c0">QA · UT</td><td></td><td></td><td data-i18n="s5.wbs.r5c3">통합 테스트 → 사용자 테스트(UT)</td><td>1.5</td></tr>
-            <tr><td data-i18n="s5.wbs.r6c0">합계</td><td data-i18n="s5.wbs.r6c1">총 12주 · 평균 약 4명 투입</td><td></td><td></td><td>11.5</td></tr>
-          </tbody></table></div>
+      <div class="gantt-wrap"><div class="gantt"><div class="g-row g-head"><div class="g-lab" data-i18n="g.h0">기능 영역</div><div class="g-wk" style="grid-column:2">W1</div><div class="g-wk" style="grid-column:3">W2</div><div class="g-wk" style="grid-column:4">W3</div><div class="g-wk" style="grid-column:5">W4</div><div class="g-wk" style="grid-column:6">W5</div><div class="g-wk" style="grid-column:7">W6</div><div class="g-wk" style="grid-column:8">W7</div><div class="g-wk" style="grid-column:9">W8</div><div class="g-wk" style="grid-column:10">W9</div><div class="g-wk" style="grid-column:11">W10</div><div class="g-wk" style="grid-column:12">W11</div><div class="g-wk" style="grid-column:13">W12</div><div class="g-mm" style="grid-column:14">M/M</div></div><div class="g-row"><div class="g-lab" data-i18n="g.r0">기획 · 설계</div><div class="g-cell" style="grid-column:2"></div><div class="g-cell" style="grid-column:3"></div><div class="g-cell" style="grid-column:4"></div><div class="g-cell" style="grid-column:5"></div><div class="g-cell" style="grid-column:6"></div><div class="g-cell" style="grid-column:7"></div><div class="g-cell" style="grid-column:8"></div><div class="g-cell" style="grid-column:9"></div><div class="g-cell" style="grid-column:10"></div><div class="g-cell" style="grid-column:11"></div><div class="g-cell" style="grid-column:12"></div><div class="g-cell" style="grid-column:13"></div><div class="g-bar narrow" style="grid-column:2 / 3" data-i18n="g.r0b0">요구사항<br>정책 정의</div><div class="g-bar alt" style="grid-column:3 / 5" data-i18n="g.r0b1">E2E · 화면 설계</div><div class="g-mm" style="grid-column:14">1.5</div></div><div class="g-row"><div class="g-lab" data-i18n="g.r1">개발 · 앱 UI</div><div class="g-cell" style="grid-column:2"></div><div class="g-cell" style="grid-column:3"></div><div class="g-cell" style="grid-column:4"></div><div class="g-cell" style="grid-column:5"></div><div class="g-cell" style="grid-column:6"></div><div class="g-cell" style="grid-column:7"></div><div class="g-cell" style="grid-column:8"></div><div class="g-cell" style="grid-column:9"></div><div class="g-cell" style="grid-column:10"></div><div class="g-cell" style="grid-column:11"></div><div class="g-cell" style="grid-column:12"></div><div class="g-cell" style="grid-column:13"></div><div class="g-bar" style="grid-column:5 / 7" data-i18n="g.r1b0">일정 등록 · 세차 일정 저장</div><div class="g-bar alt" style="grid-column:7 / 9" data-i18n="g.r1b1">알림 상세 · 알림함</div><div class="g-mm" style="grid-column:14">2.5</div></div><div class="g-row"><div class="g-lab" data-i18n="g.r2">개발 · API</div><div class="g-cell" style="grid-column:2"></div><div class="g-cell" style="grid-column:3"></div><div class="g-cell" style="grid-column:4"></div><div class="g-cell" style="grid-column:5"></div><div class="g-cell" style="grid-column:6"></div><div class="g-cell" style="grid-column:7"></div><div class="g-cell" style="grid-column:8"></div><div class="g-cell" style="grid-column:9"></div><div class="g-cell" style="grid-column:10"></div><div class="g-cell" style="grid-column:11"></div><div class="g-cell" style="grid-column:12"></div><div class="g-cell" style="grid-column:13"></div><div class="g-bar" style="grid-column:5 / 7" data-i18n="g.r2b0">일정 API</div><div class="g-bar alt" style="grid-column:7 / 9" data-i18n="g.r2b1">알림 판정 · 상태 처리</div><div class="g-bar narrow" style="grid-column:9 / 10" data-i18n="g.r2b2">배치<br>중복 검사</div><div class="g-mm" style="grid-column:14">3.0</div></div><div class="g-row"><div class="g-lab" data-i18n="g.r3">개발 · CID</div><div class="g-cell" style="grid-column:2"></div><div class="g-cell" style="grid-column:3"></div><div class="g-cell" style="grid-column:4"></div><div class="g-cell" style="grid-column:5"></div><div class="g-cell" style="grid-column:6"></div><div class="g-cell" style="grid-column:7"></div><div class="g-cell" style="grid-column:8"></div><div class="g-cell" style="grid-column:9"></div><div class="g-cell" style="grid-column:10"></div><div class="g-cell" style="grid-column:11"></div><div class="g-cell" style="grid-column:12"></div><div class="g-cell" style="grid-column:13"></div><div class="g-bar" style="grid-column:7 / 9" data-i18n="g.r3b0">시동 시 확인 팝업</div><div class="g-bar alt" style="grid-column:9 / 11" data-i18n="g.r3b1">길안내 연동</div><div class="g-mm" style="grid-column:14">1.5</div></div><div class="g-row"><div class="g-lab" data-i18n="g.r4">개발 · 연동</div><div class="g-cell" style="grid-column:2"></div><div class="g-cell" style="grid-column:3"></div><div class="g-cell" style="grid-column:4"></div><div class="g-cell" style="grid-column:5"></div><div class="g-cell" style="grid-column:6"></div><div class="g-cell" style="grid-column:7"></div><div class="g-cell" style="grid-column:8"></div><div class="g-cell" style="grid-column:9"></div><div class="g-cell" style="grid-column:10"></div><div class="g-cell" style="grid-column:11"></div><div class="g-cell" style="grid-column:12"></div><div class="g-cell" style="grid-column:13"></div><div class="g-bar" style="grid-column:6 / 8" data-i18n="g.r4b0">기상청 · FCM</div><div class="g-bar alt" style="grid-column:8 / 10" data-i18n="g.r4b1">카카오 로컬</div><div class="g-mm" style="grid-column:14">1.5</div></div><div class="g-row"><div class="g-lab" data-i18n="g.r5">QA · UT</div><div class="g-cell" style="grid-column:2"></div><div class="g-cell" style="grid-column:3"></div><div class="g-cell" style="grid-column:4"></div><div class="g-cell" style="grid-column:5"></div><div class="g-cell" style="grid-column:6"></div><div class="g-cell" style="grid-column:7"></div><div class="g-cell" style="grid-column:8"></div><div class="g-cell" style="grid-column:9"></div><div class="g-cell" style="grid-column:10"></div><div class="g-cell" style="grid-column:11"></div><div class="g-cell" style="grid-column:12"></div><div class="g-cell" style="grid-column:13"></div><div class="g-bar" style="grid-column:10 / 12" data-i18n="g.r5b0">통합 테스트</div><div class="g-bar alt" style="grid-column:12 / 14" data-i18n="g.r5b1">사용자 테스트(UT)</div><div class="g-mm" style="grid-column:14">1.5</div></div><div class="g-row g-total"><div class="g-lab" data-i18n="g.tl">합계</div><div class="g-note" style="grid-column:2 / 14" data-i18n="g.tn">총 12주 (W1 ~ W12) · 평균 약 4명 투입</div><div class="g-mm" style="grid-column:14">11.5</div></div></div></div>
       <p class="cs-p" data-i18n="s5.next"><strong>Next Action · 유관 조직 조율 및 런칭 제안:</strong> 손익분기 유료 약 429명(월 4,900원)과 최소 구독률을 가드레일로 제안하고, 효과 검증은 가설 A/B 결과를 기준으로 합니다. 구독·결제를 포함한 전체 구축비는 약 1억 2,280만 원, 구독 추가 시 운영비는 월 약 204만 원입니다.</p>
       <p class="disclaimer" data-i18n="s8.disc">개인 프로젝트로 진행한 설계안이며, 기아의 공식 서비스가 아닙니다. 수치는 공개 자료 기반 추정과 목표치이고 효과는 아직 검증되지 않았습니다.</p>
         </div>
@@ -1328,26 +1336,28 @@
       "s5.bep.r4c1": "KRW 2.1M / 25.23M",
       "s5.bep.r4c2": "KRW 2.1M / 25.23M",
       "s5.bep.r4c3": "KRW 2.1M / 25.23M",
-      "s5.wbs.h0": "Area",
-      "s5.wbs.h1": "W1–W3",
-      "s5.wbs.h2": "W4–W8",
-      "s5.wbs.h3": "W9–W12",
-      "s5.wbs.h4": "M/M",
-      "s5.wbs.r0c0": "Planning · design",
-      "s5.wbs.r0c1": "Requirements and policy → E2E and screen design",
-      "s5.wbs.r1c0": "Dev · app UI",
-      "s5.wbs.r1c2": "Registration and saving → alert detail and inbox",
-      "s5.wbs.r2c0": "Dev · API",
-      "s5.wbs.r2c2": "Schedule API → decision and state → batch and dedup",
-      "s5.wbs.r3c0": "Dev · CID",
-      "s5.wbs.r3c2": "Ignition pop-up",
-      "s5.wbs.r3c3": "Navigation hand-off",
-      "s5.wbs.r4c0": "Dev · integrations",
-      "s5.wbs.r4c2": "KMA and FCM → Kakao Local",
-      "s5.wbs.r5c0": "QA · UT",
-      "s5.wbs.r5c3": "Integration test → user test",
-      "s5.wbs.r6c0": "Total",
-      "s5.wbs.r6c1": "12 weeks · about 4 people",
+      "g.h0": "Area",
+      "g.r0b0": "Reqs ·<br>policy",
+      "g.r0b1": "E2E · screen design",
+      "g.r0": "Planning · design",
+      "g.r1b0": "Register · save plan",
+      "g.r1b1": "Alert detail · inbox",
+      "g.r1": "Dev · app UI",
+      "g.r2b0": "Schedule API",
+      "g.r2b1": "Decision · state",
+      "g.r2b2": "Batch ·<br>dedup",
+      "g.r2": "Dev · API",
+      "g.r3b0": "Ignition pop-up",
+      "g.r3b1": "Navigation hand-off",
+      "g.r3": "Dev · CID",
+      "g.r4b0": "KMA · FCM",
+      "g.r4b1": "Kakao Local",
+      "g.r4": "Dev · integrations",
+      "g.r5b0": "Integration test",
+      "g.r5b1": "User test (UT)",
+      "g.r5": "QA · UT",
+      "g.tl": "Total",
+      "g.tn": "12 weeks (W1 – W12) · about 4 people on average",
       "s5.next": "<strong>Next action · align teams and pitch the launch:</strong> propose about 429 paid users (KRW 4,900/month) and a minimum subscription rate as guardrails, with impact judged by the A/B result. The full build including subscription and payments is about KRW 122.8M, and running costs rise to about KRW 2.04M/month.",
       "sub51": "Three KPIs and a three-step funnel as quantitative targets",
       "s5.bep.l": "Break-even scenarios (KRW 4,900/mo · 3% fees · about KRW 2.04M fixed/mo)",
